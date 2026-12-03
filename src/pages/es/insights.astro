@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const meta = {
+  "lang": "es",
+  "page": "insights",
+  "title": "Perspectivas y artículos | Logiciel ZRJ",
+  "description": "Perspectivas de Logiciel ZRJ Inc: ir más allá de Excel, convertir los datos empresariales en mejores decisiones y reemplazar los procesos manuales por flujos de trabajo más inteligentes."
+};
+---
+<BaseLayout lang={meta.lang} page={meta.page} title={meta.title} description={meta.description} cta strings={{"topbar_head_office": "Sede central: Montréal, Canada", "topbar_head_office_2": "Sede central · Montréal, Canada"}}>
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="../images/insights/data-decisions-800.webp" srcset="../images/insights/data-decisions-800.webp 800w, ../images/insights/data-decisions-1200.webp 1200w, ../images/insights/data-decisions-1600.webp 1600w" sizes="100vw" width="800" height="570" alt="Computadora portátil que muestra un panel de análisis con gráficos" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Ruta de navegación"><li><a href="index.html">Inicio</a></li><li aria-current="page">Perspectivas</li></ol>
+        <p class="eyebrow">Perspectivas</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>Ideas para unas operaciones</span></span>
+          <span class="line"><span class="text-accent">empresariales más inteligentes.</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">Perspectivas sobre los datos, la automatización y la transición de los procesos manuales a formas de trabajar más inteligentes.</p>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="latest-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>Recientes</p>
+            <h2 id="latest-title" data-split>Artículos</h2>
+          </div>
+          <!-- CONTENIDO PROVISIONAL: reemplazar los artículos de ejemplo por artículos aprobados y luego eliminar este aviso. -->
+          <p class="notice" data-reveal><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>Los artículos a continuación son contenido de ejemplo y se reemplazarán por artículos publicados por Logiciel ZRJ.</span></p>
+        </div>
+
+        <div class="insight-grid insight-grid--featured">
+          <article class="insight-card insight-feature" data-reveal>
+            <div class="insight-media">
+              <span class="sample-badge">Artículo de ejemplo</span>
+              <img src="../images/insights/beyond-excel-800.webp" srcset="../images/insights/beyond-excel-800.webp 800w, ../images/insights/beyond-excel-1200.webp 1200w, ../images/insights/beyond-excel-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 55vw" width="800" height="530" alt="Computadora portátil sobre un sofá que muestra gráficos y tablas de datos" loading="lazy" decoding="async">
+            </div>
+            <div class="insight-body">
+              <p class="insight-meta"><span class="cat">Gestión de datos</span><span>Fecha por confirmar</span></p>
+              <h3>Por qué las empresas están yendo más allá de Excel</h3>
+              <p>Las hojas de cálculo son un excelente punto de partida, pero a medida que los datos crecen se vuelven fragmentadas, propensas a errores y dependientes del trabajo manual. Así es como puede reconocer cuándo un enfoque más estructurado resulta valioso.</p>
+              <a class="link-arrow" href="#article-beyond-excel">Leer más <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden">: Por qué las empresas están yendo más allá de Excel</span></a>
+            </div>
+          </article>
+          <article class="insight-card" data-reveal style="--i:1">
+            <div class="insight-media">
+              <span class="sample-badge">Artículo de ejemplo</span>
+              <img src="../images/insights/data-decisions-800.webp" srcset="../images/insights/data-decisions-800.webp 800w, ../images/insights/data-decisions-1200.webp 1200w, ../images/insights/data-decisions-1600.webp 1600w" sizes="(max-width: 679px) 100vw, 50vw" width="800" height="570" alt="Computadora portátil que muestra un panel de análisis con gráficos" loading="lazy" decoding="async">
+            </div>
+            <div class="insight-body">
+              <p class="insight-meta"><span class="cat">Toma de decisiones</span><span>Fecha por confirmar</span></p>
+              <h3>Convertir los datos empresariales en mejores decisiones</h3>
+              <p>La información solo es útil cuando las personas pueden encontrarla y confiar en ella. Organizar los datos y hacerlos accesibles reduce los plazos entre una pregunta y una decisión.</p>
+              <a class="link-arrow" href="#article-better-decisions">Leer más <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden">: Convertir los datos empresariales en mejores decisiones</span></a>
+            </div>
+          </article>
+          <article class="insight-card" data-reveal style="--i:2">
+            <div class="insight-media">
+              <span class="sample-badge">Artículo de ejemplo</span>
+              <img src="../images/insights/smarter-workflows-800.webp" srcset="../images/insights/smarter-workflows-800.webp 800w, ../images/insights/smarter-workflows-1200.webp 1200w, ../images/insights/smarter-workflows-1600.webp 1600w" sizes="(max-width: 679px) 100vw, 50vw" width="800" height="450" alt="Reunión de equipo en una oficina moderna de planta abierta con un presentador" loading="lazy" decoding="async">
+            </div>
+            <div class="insight-body">
+              <p class="insight-meta"><span class="cat">Automatización</span><span>Fecha por confirmar</span></p>
+              <h3>De los procesos manuales a flujos de trabajo más inteligentes</h3>
+              <p>En toda organización se esconden pasos repetitivos. Identificarlos y estandarizarlos es el primer paso hacia una automatización con sentido.</p>
+              <a class="link-arrow" href="#article-smarter-workflows">Leer más <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden">: De los procesos manuales a flujos de trabajo más inteligentes</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Artículos de ejemplo completos ===== -->
+    <section class="container" aria-label="Artículos de ejemplo">
+      <article class="article" id="article-beyond-excel" aria-labelledby="a1-title">
+        <aside class="article-aside">
+          <span class="sample-badge sample-badge--inline">Artículo de ejemplo</span>
+          <p class="insight-meta"><span class="cat">Gestión de datos</span><span>Fecha por confirmar</span><span>Lectura de 4 min</span></p>
+        </aside>
+        <div class="article-body">
+          <h2 id="a1-title">Por qué las empresas están yendo más allá de Excel</h2>
+          <p class="article-lede">Excel es una de las herramientas empresariales más útiles jamás creadas. Pero para muchas organizaciones se ha convertido silenciosamente en el sistema que lo gestiona todo, y ahí es donde empiezan los problemas.</p>
+          <h3>Los límites de las hojas de cálculo</h3>
+          <p>Las hojas de cálculo son flexibles, y eso es precisamente lo que las hace difíciles de controlar a gran escala. Las versiones se multiplican, las fórmulas fallan sin aviso y resulta difícil saber qué archivo contiene la información más reciente y correcta.</p>
+          <h3>Datos fragmentados, esfuerzo manual</h3>
+          <p>Cuando la información está repartida entre muchos archivos y carpetas, alguien tiene que reunirla. Eso suele implicar copiar, pegar y verificar a mano: un trabajo lento, repetitivo y propenso a errores.</p>
+          <ul>
+            <li>El conocimiento crítico depende de unas pocas personas que saben dónde está todo.</li>
+            <li>Los informes deben armarse manualmente cada vez.</li>
+            <li>Las decisiones esperan hasta que se concilien las cifras.</li>
+          </ul>
+          <h3>Cuándo una solución estructurada resulta valiosa</h3>
+          <p>Si sus equipos dedican más tiempo a mantener hojas de cálculo que a utilizar la información que contienen, o si las verificaciones y los informes se repiten a mano en cada ciclo, quizá sea momento de considerar un enfoque más estructurado y automatizado.</p>
+          <a class="link-arrow back-link" href="#latest-title">Volver a los artículos <span class="arrow" aria-hidden="true">&uarr;</span></a>
+        </div>
+      </article>
+
+      <article class="article" id="article-better-decisions" aria-labelledby="a2-title">
+        <aside class="article-aside">
+          <span class="sample-badge sample-badge--inline">Artículo de ejemplo</span>
+          <p class="insight-meta"><span class="cat">Toma de decisiones</span><span>Fecha por confirmar</span><span>Lectura de 3 min</span></p>
+        </aside>
+        <div class="article-body">
+          <h2 id="a2-title">Convertir los datos empresariales en mejores decisiones</h2>
+          <p class="article-lede">A la mayoría de las organizaciones no les faltan datos. Les faltan datos organizados, accesibles y disponibles en el momento en que hay que tomar una decisión.</p>
+          <h3>Primero, organizar</h3>
+          <p>Antes de que la información pueda respaldar las decisiones, necesita estructura: fuentes coherentes, responsables claros y una comprensión compartida de lo que significa cada dato.</p>
+          <h3>Hacer accesible la información</h3>
+          <p>Cuando las personas adecuadas pueden encontrar la información pertinente sin esperar a otros, las preguntas se responden más rápido y menos decisiones quedan estancadas.</p>
+          <h3>Reducir los retrasos en las decisiones y aumentar la visibilidad</h3>
+          <p>Automatizar los informes rutinarios y reunir la información de sistemas distintos ofrece a los equipos una visión más clara y actualizada de lo que ocurre, para que puedan actuar con confianza.</p>
+          <a class="link-arrow back-link" href="#latest-title">Volver a los artículos <span class="arrow" aria-hidden="true">&uarr;</span></a>
+        </div>
+      </article>
+
+      <article class="article" id="article-smarter-workflows" aria-labelledby="a3-title">
+        <aside class="article-aside">
+          <span class="sample-badge sample-badge--inline">Artículo de ejemplo</span>
+          <p class="insight-meta"><span class="cat">Automatización</span><span>Fecha por confirmar</span><span>Lectura de 3 min</span></p>
+        </aside>
+        <div class="article-body">
+          <h2 id="a3-title">De los procesos manuales a flujos de trabajo más inteligentes</h2>
+          <p class="article-lede">Toda organización tiene procesos que se realizan de la misma manera, a mano, una y otra vez. Ese es el mejor punto de partida para la automatización.</p>
+          <h3>Detectar las ineficiencias</h3>
+          <p>Busque tareas repetitivas, basadas en reglas y que consumen mucho tiempo: revisar documentos con una lista de verificación, trasladar información entre sistemas o compilar el mismo informe cada semana.</p>
+          <h3>Estandarizar antes de automatizar</h3>
+          <p>Un proceso que cada persona realiza de forma distinta es difícil de automatizar. Definir una forma de trabajar clara y coherente es lo que hace que la automatización sea fiable.</p>
+          <h3>Automatizar con propósito</h3>
+          <p>La automatización debe sentirse útil, no complicada. Empezar por tareas bien comprendidas y de gran esfuerzo permite que las personas se concentren en el trabajo que requiere su criterio, lo que mejora la productividad general.</p>
+          <a class="link-arrow back-link" href="#latest-title">Volver a los artículos <span class="arrow" aria-hidden="true">&uarr;</span></a>
+        </div>
+      </article>
+    </section>
+</BaseLayout>

@@ -1,0 +1,173 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const meta = {
+  "lang": "ar",
+  "page": "contact",
+  "title": "اتصل بنا | اطلب عرضًا توضيحيًا | Logiciel ZRJ",
+  "description": "تواصل مع Logiciel ZRJ Inc أو اطلب عرضًا توضيحيًا. المقر الرئيسي: مونتريال، كندا. الهاتف: +1 514-416-9098. مواقع في أمريكا الشمالية وأوروبا والمغرب والهند."
+};
+---
+<BaseLayout lang={meta.lang} page={meta.page} title={meta.title} description={meta.description} scripts={["contact"]} strings={{"skip_to_content": "تخطَّ إلى المحتوى", "nav_main_label": "التنقل الرئيسي"}}>
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="../images/general/office-corridor-800.webp" srcset="../images/general/office-corridor-800.webp 800w, ../images/general/office-corridor-1200.webp 1200w, ../images/general/office-corridor-1600.webp 1600w" sizes="100vw" width="800" height="534" alt="ممر مكتبي حديث ومضيء" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="مسار التنقل"><li><a href="index.html">الرئيسية</a></li><li aria-current="page">اتصل بنا</li></ol>
+        <p class="eyebrow">اتصل بنا</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>لنتحدث عن</span></span>
+          <span class="line"><span class="text-accent">الخطوة التالية.</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">هل لديك تحدٍّ، أو عملية تحتاج إلى تحسين، أو تريد ببساطة أن تعرف ما يمكن أن تقدمه Logiciel ZRJ لأعمالك؟ لنبدأ الحوار.</p>
+        <div class="btn-row" data-reveal style="--i:3">
+          <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">اطلب عرضًا توضيحيًا <span class="arrow" aria-hidden="true">&larr;</span></a>
+          <a class="btn btn-ghost-light" href="tel:+15144169098">اتصل على <span dir="ltr">+1 514-416-9098</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="المقر الرئيسي ونموذج الاتصال">
+      <div class="container contact-top">
+        <div class="office-card" data-reveal="left">
+          <p class="eyebrow">المقر الرئيسي</p>
+          <h2>Logiciel ZRJ Inc</h2>
+          <ul class="contact-lines">
+            <li>
+              <span class="ci"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <div><span class="lbl">العنوان</span><address class="val">مونتريال، كندا</address></div>
+            </li>
+            <li>
+              <span class="ci"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+              <div><span class="lbl">الهاتف</span><a class="val" href="tel:+15144169098"><span dir="ltr">+1 514-416-9098</span></a></div>
+            </li>
+            <li>
+              <span class="ci"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+              <div><span class="lbl">البريد الإلكتروني</span><a class="val" href="mailto:services@logicielzrj.com">services@logicielzrj.com</a></div>
+            </li>
+          </ul>
+          <div class="region-contacts">
+            <p class="lbl">جهات الاتصال الإقليمية</p>
+            <ul>
+              <li><span class="rc-region">أوروبا</span><a href="tel:+33761485100"><span dir="ltr">+33 7 61 48 51 00</span></a><a href="mailto:europe@logicielzrj.com">europe@logicielzrj.com</a></li>
+              <li><span class="rc-region">المغرب</span><a href="tel:+212624165074"><span dir="ltr">+212 6 24 16 50 74</span></a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="form-card" id="contact-form-card" data-reveal="right" style="--i:1">
+          <h2 id="form-title">أرسل لنا رسالة</h2>
+          <p>الحقول المميزة بعلامة <span class="req" aria-hidden="true">*</span><span class="visually-hidden">النجمة</span> إلزامية. لطلب عرض توضيحي، اختر «اطلب عرضًا توضيحيًا» سببًا للتواصل.</p>
+          <form id="contact-form" class="form-grid" novalidate aria-labelledby="form-title">
+            <div class="field">
+              <label for="firstName">الاسم الأول <span class="req" aria-hidden="true">*</span></label>
+              <input id="firstName" name="firstName" type="text" autocomplete="given-name" required aria-describedby="firstName-err" data-required-msg="يرجى إدخال اسمك الأول.">
+              <span class="field-error" id="firstName-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="lastName">اسم العائلة <span class="req" aria-hidden="true">*</span></label>
+              <input id="lastName" name="lastName" type="text" autocomplete="family-name" required aria-describedby="lastName-err" data-required-msg="يرجى إدخال اسم العائلة.">
+              <span class="field-error" id="lastName-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="company">الشركة <span class="opt">(اختياري)</span></label>
+              <input id="company" name="company" type="text" autocomplete="organization" aria-describedby="company-err">
+              <span class="field-error" id="company-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="email">البريد الإلكتروني <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-err" data-required-msg="يرجى إدخال عنوان بريدك الإلكتروني.">
+              <span class="field-error" id="email-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="phone">الهاتف <span class="opt">(اختياري)</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-err">
+              <span class="field-error" id="phone-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="subject">سبب التواصل <span class="req" aria-hidden="true">*</span></label>
+              <select id="subject" name="subject" required aria-describedby="subject-err" data-required-msg="يرجى اختيار سبب التواصل.">
+                <option value="">اختر سببًا…</option>
+                <option value="demo">اطلب عرضًا توضيحيًا</option>
+                <option value="compliance-checks">التحقق الآلي من الامتثال</option>
+                <option value="workflow-automation">أتمتة سير العمل</option>
+                <option value="custom-integrations">التكاملات المخصصة</option>
+                <option value="projects">المشاريع</option>
+                <option value="general">استفسار عام</option>
+              </select>
+              <span class="field-error" id="subject-err" aria-live="polite"></span>
+            </div>
+            <div class="field field--full">
+              <label for="message">الرسالة <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" required aria-describedby="message-err" data-required-msg="يرجى إدخال رسالة."></textarea>
+              <span class="field-error" id="message-err" aria-live="polite"></span>
+            </div>
+            <div class="form-foot">
+              <small>لن نستخدم بياناتك إلا للرد على استفسارك.</small>
+              <button class="btn btn-primary" type="submit">إرسال الرسالة <span class="arrow" aria-hidden="true">&larr;</span></button>
+            </div>
+          </form>
+          <div class="form-status" id="form-status" role="status" tabindex="-1"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark grid-backdrop" aria-labelledby="locations-title">
+      <div class="container">
+        <div class="section-head section-head--wide">
+          <p class="eyebrow" data-reveal>حضور عالمي</p>
+          <h2 id="locations-title" data-split>مواقعنا</h2>
+          <p class="lead" data-reveal>سبعة مواقع في أربع قارات: أمريكا الشمالية وأوروبا وأفريقيا (المغرب) وآسيا (الهند)، تُدار من مقرنا الرئيسي في مونتريال.</p>
+        </div>
+
+        <div class="locations-layout">
+          <div class="world-map" data-reveal="fade">
+            <img src="../images/general/world-dots.svg" width="1000" height="414" alt="" loading="lazy">
+            <svg class="map-lines" viewBox="0 0 1000 414" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <button class="map-marker map-marker--hq" type="button" data-loc="montreal" data-city="مونتريال · المقر الرئيسي" data-region="أمريكا الشمالية · كندا" style="--x:21.18%;--y:22.08%;--i:0" aria-label="مونتريال، كندا (المقر الرئيسي)"></button>
+            <button class="map-marker" type="button" data-loc="gatineau" data-city="غاتينو" data-region="أمريكا الشمالية · كندا" style="--x:19.6%;--y:20.2%;--i:1" aria-label="غاتينو، كندا"></button>
+            <button class="map-marker" type="button" data-loc="rhode-island" data-city="رود آيلاند" data-region="أمريكا الشمالية · الولايات المتحدة" style="--x:22.6%;--y:26.8%;--i:2" aria-label="رود آيلاند، الولايات المتحدة"></button>
+            <button class="map-marker" type="button" data-loc="orlando" data-city="أورلاندو" data-region="أمريكا الشمالية · الولايات المتحدة" style="--x:18.49%;--y:36.22%;--i:3" aria-label="أورلاندو، الولايات المتحدة"></button>
+            <button class="map-marker" type="button" data-loc="marseille" data-city="مرسيليا" data-region="أوروبا · فرنسا" style="--x:48.4%;--y:23.92%;--i:4" aria-label="مرسيليا، فرنسا"></button>
+            <button class="map-marker" type="button" data-loc="tangier" data-city="طنجة" data-region="أفريقيا · المغرب" style="--x:44.55%;--y:30.2%;--i:5" aria-label="طنجة، المغرب"></button>
+            <button class="map-marker" type="button" data-loc="hyderabad" data-city="حيدر آباد" data-region="آسيا · الهند" style="--x:73.62%;--y:45.51%;--i:6" aria-label="حيدر آباد، الهند"></button>
+            <div class="map-tip" aria-hidden="true"></div>
+          </div>
+
+          <div class="loc-region">
+            <ul class="loc-grid">
+              <li class="loc-card loc-card--hq" data-loc="montreal" data-reveal style="--i:0">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">أمريكا الشمالية</span><span class="loc-city">مونتريال <span class="loc-badge">المقر الرئيسي</span></span><span class="loc-country">كندا</span></div>
+              </li>
+              <li class="loc-card" data-loc="gatineau" data-reveal style="--i:1">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">أمريكا الشمالية</span><span class="loc-city">غاتينو</span><span class="loc-country">كندا</span></div>
+              </li>
+              <li class="loc-card" data-loc="rhode-island" data-reveal style="--i:2">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">أمريكا الشمالية</span><span class="loc-city">رود آيلاند</span><span class="loc-country">الولايات المتحدة</span></div>
+              </li>
+              <li class="loc-card" data-loc="orlando" data-reveal style="--i:3">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">أمريكا الشمالية</span><span class="loc-city">أورلاندو</span><span class="loc-country">الولايات المتحدة</span></div>
+              </li>
+              <li class="loc-card" data-loc="marseille" data-reveal style="--i:4">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">أوروبا</span><span class="loc-city">مرسيليا</span><span class="loc-country">فرنسا</span><span class="loc-contact"><a href="tel:+33761485100"><span dir="ltr">+33 7 61 48 51 00</span></a><a href="mailto:europe@logicielzrj.com">europe@logicielzrj.com</a></span></div>
+              </li>
+              <li class="loc-card" data-loc="tangier" data-reveal style="--i:5">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">أفريقيا</span><span class="loc-city">طنجة</span><span class="loc-country">المغرب</span><span class="loc-contact"><a href="tel:+212624165074"><span dir="ltr">+212 6 24 16 50 74</span></a></span></div>
+              </li>
+              <li class="loc-card" data-loc="hyderabad" data-reveal style="--i:6">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">آسيا</span><span class="loc-city">حيدر آباد</span><span class="loc-country">الهند</span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+</BaseLayout>

@@ -1,0 +1,162 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const meta = {
+  "lang": "en",
+  "page": "services",
+  "title": "Services & Solutions | Logiciel ZRJ",
+  "description": "Automated compliance checks, workflow automation and custom integrations from Logiciel ZRJ Inc, helping organizations replace manual work with reliable automation."
+};
+---
+<BaseLayout lang={meta.lang} page={meta.page} title={meta.title} description={meta.description}>
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="images/services/services-hero-800.webp" srcset="images/services/services-hero-800.webp 800w, images/services/services-hero-1200.webp 1200w, images/services/services-hero-1600.webp 1600w" sizes="100vw" width="800" height="533" alt="Professional presenting data on a large wall-mounted screen" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Services &amp; Solutions</li></ol>
+        <p class="eyebrow">Services &amp; Solutions</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>Less manual work.</span></span>
+          <span class="line"><span class="text-accent">More reliable processes.</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">We help organizations automate flows, integrations and operational tasks using rule-based AI agents. Three services, one goal: let your data and processes work for you.</p>
+        <nav class="svc-index" aria-label="Services on this page" data-reveal style="--i:3">
+          <a href="#compliance-checks"><span>01</span>Automated Compliance Checks</a>
+          <a href="#workflow-automation"><span>02</span>Workflow Automation</a>
+          <a href="#custom-integrations"><span>03</span>Custom Integrations</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Our services">
+      <div class="container">
+
+        <article class="svc-row" id="compliance-checks" aria-labelledby="svc1-title">
+          <div class="svc-media">
+            <figure data-reveal="mask">
+              <img src="images/services/compliance-checks-800.webp" srcset="images/services/compliance-checks-800.webp 800w, images/services/compliance-checks-1200.webp 1200w, images/services/compliance-checks-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" width="800" height="533" alt="Person reviewing a structured document list on a laptop" loading="lazy" decoding="async">
+            </figure>
+            <span class="svc-bignum" aria-hidden="true">01</span>
+          </div>
+          <div class="svc-copy">
+            <p class="eyebrow" data-reveal>Service 01</p>
+            <h2 id="svc1-title" data-split>Automated Compliance Checks</h2>
+            <p data-reveal>Run automated rule-based assessments on documents. Instead of checking every policy, procedure and record by hand, documents are analyzed against the requirements that apply to you.</p>
+            <div class="svc-blocks">
+              <div class="svc-block" data-reveal style="--i:0">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg></span>
+                <div><h3>The problem</h3><p>Compliance assessments mean reading large volumes of documentation and manually searching for evidence against each requirement, a slow and repetitive process.</p></div>
+              </div>
+              <div class="svc-block svc-block--solution" data-reveal style="--i:1">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                <div><h3>The solution</h3><p>Automated, rule-based assessments that analyze documents, identify relevant evidence and help present findings and potential compliance gaps, with human review of the results.</p></div>
+              </div>
+            </div>
+            <div class="btn-row" data-reveal>
+              <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Request a Demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+              <a class="btn btn-outline" href="projects.html">See related projects</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc-row svc-row--reverse" id="workflow-automation" aria-labelledby="svc2-title">
+          <div class="svc-media">
+            <figure data-reveal="mask">
+              <img src="images/services/workflow-automation-800.webp" srcset="images/services/workflow-automation-800.webp 800w, images/services/workflow-automation-1200.webp 1200w, images/services/workflow-automation-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" width="800" height="534" alt="Engineer working on a laptop in an automation lab" loading="lazy" decoding="async">
+            </figure>
+            <span class="svc-bignum" aria-hidden="true">02</span>
+          </div>
+          <div class="svc-copy">
+            <p class="eyebrow" data-reveal>Service 02</p>
+            <h2 id="svc2-title" data-split>Workflow Automation</h2>
+            <p data-reveal>Automate repetitive processes with reliable AI agents, integrations and scheduled reports, so recurring operational tasks run consistently without being handled by hand every time.</p>
+            <div class="svc-blocks">
+              <div class="svc-block" data-reveal style="--i:0">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg></span>
+                <div><h3>The problem</h3><p>Repetitive tasks, spreadsheet updates and manually assembled reports consume time and depend on people remembering every step.</p></div>
+              </div>
+              <div class="svc-block svc-block--solution" data-reveal style="--i:1">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                <div><h3>The solution</h3><p>Rule-based AI agents that automate flows and operational tasks, combined with integrations and scheduled reports that keep information moving.</p></div>
+              </div>
+            </div>
+            <div class="btn-row" data-reveal>
+              <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Request a Demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc-row" id="custom-integrations" aria-labelledby="svc3-title">
+          <div class="svc-media">
+            <figure data-reveal="mask">
+              <img src="images/services/custom-integrations-800.webp" srcset="images/services/custom-integrations-800.webp 800w, images/services/custom-integrations-1200.webp 1200w, images/services/custom-integrations-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" width="800" height="534" alt="Two IT professionals with a tablet in a server room" loading="lazy" decoding="async">
+            </figure>
+            <span class="svc-bignum" aria-hidden="true">03</span>
+          </div>
+          <div class="svc-copy">
+            <p class="eyebrow" data-reveal>Service 03</p>
+            <h2 id="svc3-title" data-split>Custom Integrations</h2>
+            <p data-reveal>Connect to SIEMs, ticketing systems, and cloud platforms to centralize your security workflows.</p>
+            <div class="svc-blocks">
+              <div class="svc-block" data-reveal style="--i:0">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg></span>
+                <div><h3>The problem</h3><p>When security tools, tickets and cloud platforms are disconnected, information is fragmented and teams switch between systems to get the full picture.</p></div>
+              </div>
+              <div class="svc-block svc-block--solution" data-reveal style="--i:1">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                <div><h3>The solution</h3><p>Custom integrations that connect these systems so security workflows are centralized in one place.</p></div>
+              </div>
+            </div>
+            <div class="btn-row" data-reveal>
+              <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Request a Demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>How it fits together</p>
+          <h2 id="approach-title" data-split>From scattered information to clear decisions</h2>
+        </div>
+        <div class="approach">
+          <div class="approach-step" data-observe style="--i:0">
+            <span class="step-num">01 · Connect</span>
+            <h3>Bring information together</h3>
+            <p>Custom integrations connect the systems your teams already use.</p>
+          </div>
+          <div class="approach-step" data-observe style="--i:1">
+            <span class="step-num">02 · Automate</span>
+            <h3>Remove repetitive work</h3>
+            <p>AI agents and scheduled reports handle recurring tasks and assessments.</p>
+          </div>
+          <div class="approach-step" data-observe style="--i:2">
+            <span class="step-num">03 · Decide</span>
+            <h3>Review with confidence</h3>
+            <p>People review the findings and act on clearer, better-organized information.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="cta-band-bg" aria-hidden="true">
+        <img src="images/general/cta-meeting-800.webp" srcset="images/general/cta-meeting-800.webp 800w, images/general/cta-meeting-1200.webp 1200w, images/general/cta-meeting-1600.webp 1600w" sizes="100vw" width="800" height="533" alt="" loading="lazy" decoding="async">
+        <video class="live-video" muted loop playsinline preload="none" data-src-sm="images/video/meeting-m.mp4" data-src-lg="images/video/meeting-1280.mp4" aria-hidden="true"></video>
+      </div>
+      <div class="container">
+        <div>
+          <p class="eyebrow on-dark" data-reveal>See it in action</p>
+          <h2 id="cta-title" data-split>Find out which service fits your organization.</h2>
+          <p data-reveal>Tell us about the process you want to improve, and we'll show you what's possible.</p>
+        </div>
+        <div class="btn-row" data-reveal>
+          <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Request a Demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+</BaseLayout>

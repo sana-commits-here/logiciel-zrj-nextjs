@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const meta = {
+  "lang": "ar",
+  "page": "insights",
+  "title": "رؤى ومقالات | Logiciel ZRJ",
+  "description": "رؤى Logiciel ZRJ Inc: تجاوز Excel، وتحويل بيانات الأعمال إلى قرارات أفضل، واستبدال العمليات اليدوية بسير عمل أكثر ذكاءً."
+};
+---
+<BaseLayout lang={meta.lang} page={meta.page} title={meta.title} description={meta.description} cta strings={{"skip_to_content": "تخطَّ إلى المحتوى", "nav_main_label": "التنقل الرئيسي"}}>
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="../images/insights/data-decisions-800.webp" srcset="../images/insights/data-decisions-800.webp 800w, ../images/insights/data-decisions-1200.webp 1200w, ../images/insights/data-decisions-1600.webp 1600w" sizes="100vw" width="800" height="570" alt="حاسوب محمول يعرض لوحة معلومات تحليلية مع رسوم بيانية" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="مسار التنقل"><li><a href="index.html">الرئيسية</a></li><li aria-current="page">رؤى</li></ol>
+        <p class="eyebrow">رؤى</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>أفكار لعمليات أعمال</span></span>
+          <span class="line"><span class="text-accent">أكثر ذكاءً.</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">وجهات نظر حول البيانات والأتمتة والانتقال من العمليات اليدوية إلى أساليب عمل أكثر ذكاءً.</p>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="latest-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>الأحدث</p>
+            <h2 id="latest-title" data-split>المقالات</h2>
+          </div>
+          <!-- محتوى مؤقت: استبدل المقالات النموذجية بمقالات معتمدة من العميل، ثم احذف هذا التنبيه. -->
+          <p class="notice" data-reveal><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>المقالات أدناه محتوى نموذجي وسيتم استبدالها بمقالات تنشرها Logiciel ZRJ.</span></p>
+        </div>
+
+        <div class="insight-grid insight-grid--featured">
+          <article class="insight-card insight-feature" data-reveal>
+            <div class="insight-media">
+              <span class="sample-badge">مقال نموذجي</span>
+              <img src="../images/insights/beyond-excel-800.webp" srcset="../images/insights/beyond-excel-800.webp 800w, ../images/insights/beyond-excel-1200.webp 1200w, ../images/insights/beyond-excel-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 55vw" width="800" height="530" alt="حاسوب محمول على أريكة يعرض رسومًا بيانية وجداول بيانات" loading="lazy" decoding="async">
+            </div>
+            <div class="insight-body">
+              <p class="insight-meta"><span class="cat">إدارة البيانات</span><span>التاريخ قيد التأكيد</span></p>
+              <h3>لماذا تتجاوز الشركات Excel</h3>
+              <p>تُعد جداول البيانات نقطة انطلاق ممتازة، لكنها مع نمو البيانات تصبح مجزأة وعرضة للأخطاء ومعتمدة على العمل اليدوي. إليك كيف تدرك اللحظة التي يصبح فيها النهج الأكثر تنظيمًا ذا قيمة.</p>
+              <a class="link-arrow" href="#article-beyond-excel">اقرأ المزيد <span class="arrow" aria-hidden="true">&larr;</span><span class="visually-hidden">: لماذا تتجاوز الشركات Excel</span></a>
+            </div>
+          </article>
+          <article class="insight-card" data-reveal style="--i:1">
+            <div class="insight-media">
+              <span class="sample-badge">مقال نموذجي</span>
+              <img src="../images/insights/data-decisions-800.webp" srcset="../images/insights/data-decisions-800.webp 800w, ../images/insights/data-decisions-1200.webp 1200w, ../images/insights/data-decisions-1600.webp 1600w" sizes="(max-width: 679px) 100vw, 50vw" width="800" height="570" alt="حاسوب محمول يعرض لوحة معلومات تحليلية مع رسوم بيانية" loading="lazy" decoding="async">
+            </div>
+            <div class="insight-body">
+              <p class="insight-meta"><span class="cat">اتخاذ القرار</span><span>التاريخ قيد التأكيد</span></p>
+              <h3>تحويل بيانات الأعمال إلى قرارات أفضل</h3>
+              <p>لا تكون المعلومات مفيدة إلا عندما يستطيع الناس العثور عليها والوثوق بها. فتنظيم البيانات وإتاحتها يقلّصان الوقت بين طرح السؤال واتخاذ القرار.</p>
+              <a class="link-arrow" href="#article-better-decisions">اقرأ المزيد <span class="arrow" aria-hidden="true">&larr;</span><span class="visually-hidden">: تحويل بيانات الأعمال إلى قرارات أفضل</span></a>
+            </div>
+          </article>
+          <article class="insight-card" data-reveal style="--i:2">
+            <div class="insight-media">
+              <span class="sample-badge">مقال نموذجي</span>
+              <img src="../images/insights/smarter-workflows-800.webp" srcset="../images/insights/smarter-workflows-800.webp 800w, ../images/insights/smarter-workflows-1200.webp 1200w, ../images/insights/smarter-workflows-1600.webp 1600w" sizes="(max-width: 679px) 100vw, 50vw" width="800" height="450" alt="اجتماع فريق في مكتب حديث مفتوح مع مقدّم عرض" loading="lazy" decoding="async">
+            </div>
+            <div class="insight-body">
+              <p class="insight-meta"><span class="cat">الأتمتة</span><span>التاريخ قيد التأكيد</span></p>
+              <h3>من العمليات اليدوية إلى سير عمل أذكى</h3>
+              <p>تختبئ الخطوات المتكررة في كل مؤسسة، وتحديدها وتوحيدها هو الخطوة الأولى نحو أتمتة ذات معنى.</p>
+              <a class="link-arrow" href="#article-smarter-workflows">اقرأ المزيد <span class="arrow" aria-hidden="true">&larr;</span><span class="visually-hidden">: من العمليات اليدوية إلى سير عمل أذكى</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== المقالات النموذجية الكاملة ===== -->
+    <section class="container" aria-label="مقالات نموذجية">
+      <article class="article" id="article-beyond-excel" aria-labelledby="a1-title">
+        <aside class="article-aside">
+          <span class="sample-badge sample-badge--inline">مقال نموذجي</span>
+          <p class="insight-meta"><span class="cat">إدارة البيانات</span><span>التاريخ قيد التأكيد</span><span>قراءة في 4 دقائق</span></p>
+        </aside>
+        <div class="article-body">
+          <h2 id="a1-title">لماذا تتجاوز الشركات Excel</h2>
+          <p class="article-lede">يُعد Excel من أكثر أدوات الأعمال فائدةً على الإطلاق. لكنه أصبح بهدوء، لدى كثير من المؤسسات، النظام الذي يدير كل شيء، وهنا تبدأ المشكلات.</p>
+          <h3>حدود جداول البيانات</h3>
+          <p>تتميز جداول البيانات بالمرونة، وهذا تحديدًا ما يجعل التحكم فيها صعبًا على نطاق واسع. فتتكاثر النسخ، وتتعطل الصيغ دون أي تنبيه، ويصعب معرفة أي ملف يحتوي على أحدث المعلومات وأدقها.</p>
+          <h3>بيانات مجزأة وجهد يدوي</h3>
+          <p>عندما تتوزع المعلومات على ملفات ومجلدات كثيرة، لا بد أن يتولى أحدهم جمعها. ويعني ذلك عادةً النسخ واللصق والتحقق يدويًا: وهو عمل بطيء ومتكرر وعرضة للأخطاء.</p>
+          <ul>
+            <li>تعتمد المعرفة الحيوية على عدد قليل من الأشخاص الذين يعرفون مكان كل شيء.</li>
+            <li>يتطلب إعداد التقارير تجميعًا يدويًا في كل مرة.</li>
+            <li>تنتظر القرارات إلى أن تتم مطابقة الأرقام.</li>
+          </ul>
+          <h3>متى يصبح الحل المنظم ذا قيمة</h3>
+          <p>إذا كانت فرقك تقضي في صيانة جداول البيانات وقتًا أطول مما تقضيه في استخدام المعلومات التي تحتويها، أو إذا كانت عمليات التحقق والتقارير تُعاد يدويًا في كل دورة، فربما حان الوقت للتفكير في نهج أكثر تنظيمًا وأتمتة.</p>
+          <a class="link-arrow back-link" href="#latest-title">العودة إلى المقالات <span class="arrow" aria-hidden="true">&uarr;</span></a>
+        </div>
+      </article>
+
+      <article class="article" id="article-better-decisions" aria-labelledby="a2-title">
+        <aside class="article-aside">
+          <span class="sample-badge sample-badge--inline">مقال نموذجي</span>
+          <p class="insight-meta"><span class="cat">اتخاذ القرار</span><span>التاريخ قيد التأكيد</span><span>قراءة في 3 دقائق</span></p>
+        </aside>
+        <div class="article-body">
+          <h2 id="a2-title">تحويل بيانات الأعمال إلى قرارات أفضل</h2>
+          <p class="article-lede">لا تفتقر معظم المؤسسات إلى البيانات، بل تفتقر إلى بيانات منظمة ومتاحة وجاهزة عندما يحين وقت اتخاذ القرار.</p>
+          <h3>التنظيم أولًا</h3>
+          <p>قبل أن تتمكن المعلومات من دعم القرارات، فإنها تحتاج إلى هيكلة: مصادر متسقة، ومسؤوليات واضحة، وفهم مشترك لما تعنيه كل معلومة.</p>
+          <h3>إتاحة المعلومات</h3>
+          <p>عندما يتمكن الأشخاص المناسبون من العثور على المعلومات ذات الصلة دون انتظار أحد، تُجاب الأسئلة بشكل أسرع ويقل عدد القرارات المعلّقة.</p>
+          <h3>تقليص تأخر القرارات وتعزيز وضوح الرؤية</h3>
+          <p>إن أتمتة التقارير الروتينية وتجميع المعلومات من أنظمة منفصلة يمنحان الفرق رؤية أوضح وأحدث لما يجري، فتتمكن من التصرف بثقة.</p>
+          <a class="link-arrow back-link" href="#latest-title">العودة إلى المقالات <span class="arrow" aria-hidden="true">&uarr;</span></a>
+        </div>
+      </article>
+
+      <article class="article" id="article-smarter-workflows" aria-labelledby="a3-title">
+        <aside class="article-aside">
+          <span class="sample-badge sample-badge--inline">مقال نموذجي</span>
+          <p class="insight-meta"><span class="cat">الأتمتة</span><span>التاريخ قيد التأكيد</span><span>قراءة في 3 دقائق</span></p>
+        </aside>
+        <div class="article-body">
+          <h2 id="a3-title">من العمليات اليدوية إلى سير عمل أذكى</h2>
+          <p class="article-lede">لدى كل مؤسسة عمليات تُنجز بالطريقة نفسها، يدويًا، مرارًا وتكرارًا. وهذه هي أفضل نقطة للبدء في الأتمتة.</p>
+          <h3>رصد مواطن عدم الكفاءة</h3>
+          <p>ابحث عن المهام المتكررة والقائمة على قواعد محددة والمستهلكة للوقت: مراجعة المستندات وفق قائمة تحقق، أو نقل المعلومات بين الأنظمة، أو إعداد التقرير نفسه كل أسبوع.</p>
+          <h3>التوحيد قبل الأتمتة</h3>
+          <p>يصعب أتمتة عملية ينفذها كل شخص بطريقة مختلفة. فتحديد طريقة عمل واضحة ومتسقة هو ما يجعل الأتمتة موثوقة.</p>
+          <h3>الأتمتة الهادفة</h3>
+          <p>ينبغي أن تكون الأتمتة هادفة لا معقدة. فالبدء بمهام مفهومة جيدًا وتتطلب جهدًا كبيرًا يتيح للأشخاص التفرغ للعمل الذي يتطلب حسن تقديرهم، مما يحسّن الإنتاجية الإجمالية.</p>
+          <a class="link-arrow back-link" href="#latest-title">العودة إلى المقالات <span class="arrow" aria-hidden="true">&uarr;</span></a>
+        </div>
+      </article>
+    </section>
+</BaseLayout>

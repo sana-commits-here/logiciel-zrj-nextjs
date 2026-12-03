@@ -1,0 +1,162 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const meta = {
+  "lang": "es",
+  "page": "services",
+  "title": "Servicios y soluciones | Logiciel ZRJ",
+  "description": "Controles de cumplimiento automatizados, automatización de flujos de trabajo e integraciones personalizadas: Logiciel ZRJ Inc ayuda a las organizaciones a reemplazar el trabajo manual por una automatización fiable."
+};
+---
+<BaseLayout lang={meta.lang} page={meta.page} title={meta.title} description={meta.description} strings={{"montr_al_canada": "Montréal, Canadá", "europe": "Europe", "marseille": "Marseille"}}>
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="../images/services/services-hero-800.webp" srcset="../images/services/services-hero-800.webp 800w, ../images/services/services-hero-1200.webp 1200w, ../images/services/services-hero-1600.webp 1600w" sizes="100vw" width="800" height="533" alt="Profesional presentando datos en una gran pantalla mural" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Ruta de navegación"><li><a href="index.html">Inicio</a></li><li aria-current="page">Servicios y soluciones</li></ol>
+        <p class="eyebrow">Servicios y soluciones</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>Menos trabajo manual.</span></span>
+          <span class="line"><span class="text-accent">Procesos más fiables.</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">Ayudamos a las organizaciones a automatizar flujos, integraciones y tareas operativas mediante agentes de IA basados en reglas. Tres servicios, un solo objetivo: que sus datos y procesos trabajen para usted.</p>
+        <nav class="svc-index" aria-label="Servicios en esta página" data-reveal style="--i:3">
+          <a href="#compliance-checks"><span>01</span>Controles de cumplimiento automatizados</a>
+          <a href="#workflow-automation"><span>02</span>Automatización de flujos de trabajo</a>
+          <a href="#custom-integrations"><span>03</span>Integraciones personalizadas</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Nuestros servicios">
+      <div class="container">
+
+        <article class="svc-row" id="compliance-checks" aria-labelledby="svc1-title">
+          <div class="svc-media">
+            <figure data-reveal="mask">
+              <img src="../images/services/compliance-checks-800.webp" srcset="../images/services/compliance-checks-800.webp 800w, ../images/services/compliance-checks-1200.webp 1200w, ../images/services/compliance-checks-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" width="800" height="533" alt="Persona consultando una lista estructurada de documentos en un portátil" loading="lazy" decoding="async">
+            </figure>
+            <span class="svc-bignum" aria-hidden="true">01</span>
+          </div>
+          <div class="svc-copy">
+            <p class="eyebrow" data-reveal>Servicio 01</p>
+            <h2 id="svc1-title" data-split>Controles de cumplimiento automatizados</h2>
+            <p data-reveal>Realice evaluaciones documentales automatizadas basadas en reglas. En lugar de revisar a mano cada política, procedimiento y registro, los documentos se analizan frente a los requisitos que le son aplicables.</p>
+            <div class="svc-blocks">
+              <div class="svc-block" data-reveal style="--i:0">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg></span>
+                <div><h3>El problema</h3><p>Las evaluaciones de cumplimiento exigen leer grandes volúmenes de documentación y buscar manualmente evidencias para cada requisito: un proceso lento y repetitivo.</p></div>
+              </div>
+              <div class="svc-block svc-block--solution" data-reveal style="--i:1">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                <div><h3>La solución</h3><p>Evaluaciones automatizadas basadas en reglas que analizan los documentos, identifican las evidencias pertinentes y ayudan a presentar los hallazgos y las posibles brechas de cumplimiento, con revisión humana de los resultados.</p></div>
+              </div>
+            </div>
+            <div class="btn-row" data-reveal>
+              <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+              <a class="btn btn-outline" href="projects.html">Ver proyectos relacionados</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc-row svc-row--reverse" id="workflow-automation" aria-labelledby="svc2-title">
+          <div class="svc-media">
+            <figure data-reveal="mask">
+              <img src="../images/services/workflow-automation-800.webp" srcset="../images/services/workflow-automation-800.webp 800w, ../images/services/workflow-automation-1200.webp 1200w, ../images/services/workflow-automation-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" width="800" height="534" alt="Ingeniera trabajando en un portátil en un laboratorio de automatización" loading="lazy" decoding="async">
+            </figure>
+            <span class="svc-bignum" aria-hidden="true">02</span>
+          </div>
+          <div class="svc-copy">
+            <p class="eyebrow" data-reveal>Servicio 02</p>
+            <h2 id="svc2-title" data-split>Automatización de flujos de trabajo</h2>
+            <p data-reveal>Automatice los procesos repetitivos con agentes de IA fiables, integraciones e informes programados, para que las tareas operativas recurrentes se ejecuten de forma constante sin tener que gestionarse a mano cada vez.</p>
+            <div class="svc-blocks">
+              <div class="svc-block" data-reveal style="--i:0">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg></span>
+                <div><h3>El problema</h3><p>Las tareas repetitivas, las actualizaciones de hojas de cálculo y los informes compilados manualmente consumen tiempo y dependen de la memoria de cada persona.</p></div>
+              </div>
+              <div class="svc-block svc-block--solution" data-reveal style="--i:1">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                <div><h3>La solución</h3><p>Agentes de IA basados en reglas que automatizan flujos y tareas operativas, combinados con integraciones e informes programados que mantienen la información en movimiento.</p></div>
+              </div>
+            </div>
+            <div class="btn-row" data-reveal>
+              <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc-row" id="custom-integrations" aria-labelledby="svc3-title">
+          <div class="svc-media">
+            <figure data-reveal="mask">
+              <img src="../images/services/custom-integrations-800.webp" srcset="../images/services/custom-integrations-800.webp 800w, ../images/services/custom-integrations-1200.webp 1200w, ../images/services/custom-integrations-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" width="800" height="534" alt="Dos profesionales de TI con una tableta en una sala de servidores" loading="lazy" decoding="async">
+            </figure>
+            <span class="svc-bignum" aria-hidden="true">03</span>
+          </div>
+          <div class="svc-copy">
+            <p class="eyebrow" data-reveal>Servicio 03</p>
+            <h2 id="svc3-title" data-split>Integraciones personalizadas</h2>
+            <p data-reveal>Conecte sistemas SIEM, herramientas de gestión de tickets y plataformas en la nube para centralizar sus flujos de seguridad.</p>
+            <div class="svc-blocks">
+              <div class="svc-block" data-reveal style="--i:0">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg></span>
+                <div><h3>El problema</h3><p>Cuando las herramientas de seguridad, los tickets y las plataformas en la nube están desconectados, la información se fragmenta y los equipos tienen que pasar de un sistema a otro para obtener una visión de conjunto.</p></div>
+              </div>
+              <div class="svc-block svc-block--solution" data-reveal style="--i:1">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                <div><h3>La solución</h3><p>Integraciones personalizadas que conectan estos sistemas para centralizar los flujos de seguridad en un solo lugar.</p></div>
+              </div>
+            </div>
+            <div class="btn-row" data-reveal>
+              <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>Un enfoque coherente</p>
+          <h2 id="approach-title" data-split>De la información dispersa a decisiones claras</h2>
+        </div>
+        <div class="approach">
+          <div class="approach-step" data-observe style="--i:0">
+            <span class="step-num">01 · Conectar</span>
+            <h3>Reunir la información</h3>
+            <p>Las integraciones personalizadas conectan los sistemas que sus equipos ya utilizan.</p>
+          </div>
+          <div class="approach-step" data-observe style="--i:1">
+            <span class="step-num">02 · Automatizar</span>
+            <h3>Eliminar el trabajo repetitivo</h3>
+            <p>Los agentes de IA y los informes programados se encargan de las tareas y evaluaciones recurrentes.</p>
+          </div>
+          <div class="approach-step" data-observe style="--i:2">
+            <span class="step-num">03 · Decidir</span>
+            <h3>Revisar con confianza</h3>
+            <p>Las personas revisan los hallazgos y actúan a partir de información más clara y mejor organizada.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="cta-band-bg" aria-hidden="true">
+        <img src="../images/general/cta-meeting-800.webp" srcset="../images/general/cta-meeting-800.webp 800w, ../images/general/cta-meeting-1200.webp 1200w, ../images/general/cta-meeting-1600.webp 1600w" sizes="100vw" width="800" height="533" alt="" loading="lazy" decoding="async">
+        <video class="live-video" muted loop playsinline preload="none" data-src-sm="../images/video/meeting-m.mp4" data-src-lg="../images/video/meeting-1280.mp4" aria-hidden="true"></video>
+      </div>
+      <div class="container">
+        <div>
+          <p class="eyebrow on-dark" data-reveal>Véalo en acción</p>
+          <h2 id="cta-title" data-split>Descubra qué servicio se adapta a su organización.</h2>
+          <p data-reveal>Cuéntenos qué proceso desea mejorar y le mostraremos lo que es posible.</p>
+        </div>
+        <div class="btn-row" data-reveal>
+          <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+</BaseLayout>

@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const meta = {
+  "lang": "es",
+  "page": "about",
+  "title": "Acerca de Logiciel ZRJ | Tecnología y soluciones empresariales",
+  "description": "Logiciel ZRJ Inc es una empresa tecnológica especializada que combina un diseño elegante con una automatización fiable para impulsar a las organizaciones mediante la inteligencia y la automatización."
+};
+---
+<BaseLayout lang={meta.lang} page={meta.page} title={meta.title} description={meta.description} strings={{"montr_al_canada": "Montréal, Canadá", "europe": "Europe", "marseille": "Marseille"}}>
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="../images/about/about-hero-team-800.webp" srcset="../images/about/about-hero-team-800.webp 800w, ../images/about/about-hero-team-1200.webp 1200w, ../images/about/about-hero-team-1600.webp 1600w" sizes="100vw" width="800" height="534" alt="Equipo colaborando con portátiles en torno a una mesa compartida" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Ruta de navegación"><li><a href="index.html">Inicio</a></li><li aria-current="page">Quiénes somos</li></ol>
+        <p class="eyebrow">Acerca de Logiciel ZRJ</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>Tecnología diseñada</span></span>
+          <span class="line"><span class="text-accent">en torno a su empresa.</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">Una empresa tecnológica especializada que combina un diseño elegante con una automatización fiable, al servicio de las organizaciones mediante la inteligencia y la automatización.</p>
+        <div class="btn-row" data-reveal style="--i:3">
+          <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn-ghost-light" href="services.html">Descubra nuestras soluciones</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nuestra historia -->
+    <section class="section" aria-labelledby="story-title">
+      <div class="container story-grid">
+        <div class="story-aside">
+          <p class="eyebrow" data-reveal>Nuestra historia</p>
+          <h2 id="story-title" data-split>Donde la inteligencia humana se une a la automatización</h2>
+        </div>
+        <div class="story-body">
+          <p class="story-lede" data-reveal>Logiciel ZRJ Inc es una empresa tecnológica especializada que combina un diseño elegante con una automatización fiable. Nuestras soluciones ayudan a las empresas a prosperar.</p>
+          <p data-reveal>Combinamos inteligencia y automatización. Ayudamos a las organizaciones a automatizar flujos, integraciones y tareas operativas mediante agentes de IA basados en reglas, para que el tiempo dedicado al trabajo repetitivo y manual pueda reinvertirse en la gestión del negocio.</p>
+          <p data-reveal>Nuestro trabajo se centra en los procesos que frenan a las organizaciones: la evaluación de documentos frente a requisitos, la coordinación de tareas repetitivas y la consolidación de información procedente de sistemas distintos. Nuestras soluciones aplican este enfoque a tres ámbitos: la gestión de la calidad automotriz (Autoxia), el derecho (Judixia), y la certificación sanitaria y los seguros (Santixia).</p>
+          <p data-reveal>Creemos que la automatización debe tener un propósito y estar bien pensada. Por eso diseñamos soluciones de cumplimiento adaptadas a los requisitos de cada sector, en las que las personas mantienen el control gracias a la revisión humana de los resultados.</p>
+          <figure data-reveal="mask">
+            <img src="../images/about/about-story-800.webp" srcset="../images/about/about-story-800.webp 800w, ../images/about/about-story-1200.webp 1200w, ../images/about/about-story-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 55vw" width="800" height="533" alt="Dos colegas chocando las manos en un escritorio cubierto de documentos y con un portátil" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lo que hacemos -->
+    <section class="section section--muted" aria-labelledby="solve-title">
+      <div class="container about-split">
+        <figure data-reveal="mask-x">
+          <img data-parallax="0.05" src="../images/about/about-office-800.webp" srcset="../images/about/about-office-800.webp 800w, ../images/about/about-office-1200.webp 1200w, ../images/about/about-office-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" width="800" height="533" alt="Oficina moderna de planta abierta con personas trabajando en sus puestos" loading="lazy" decoding="async">
+        </figure>
+        <div class="copy">
+          <p class="eyebrow" data-reveal>Lo que hacemos</p>
+          <h2 id="solve-title" data-split>Del esfuerzo manual a procesos automatizados y fiables</h2>
+          <p class="lead" data-reveal>Nuestros servicios responden a tres desafíos recurrentes.</p>
+          <ul class="pillars">
+            <li data-reveal style="--i:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Evaluaciones documentales automatizadas basadas en reglas</li>
+            <li data-reveal style="--i:1"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M6 9v4a2 2 0 0 0 2 2h7"/><path d="m12 12 3 3-3 3"/></svg>Procesos repetitivos automatizados con agentes de IA fiables e informes programados</li>
+            <li data-reveal style="--i:2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 2v6M15 2v6M6 8h12v3a6 6 0 0 1-12 0zM12 17v5"/></svg>Integraciones que centralizan los flujos de seguridad</li>
+          </ul>
+          <a class="link-arrow" href="services.html" data-reveal>Ver nuestros servicios <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Misión y visión -->
+    <section class="section section--dark grid-backdrop" aria-labelledby="mv-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>Misión y visión</p>
+          <h2 id="mv-title" data-split>Lo que nos impulsa</h2>
+        </div>
+        <div class="mv-grid" data-reveal>
+          <div class="mv-item">
+            <p class="eyebrow">Misión</p>
+            <blockquote>Impulsamos a las organizaciones mediante la inteligencia y la automatización.</blockquote>
+            <p>Ayudamos a las organizaciones a automatizar flujos, integraciones y tareas operativas, reduciendo el esfuerzo manual para que los equipos se concentren en lo esencial.</p>
+          </div>
+          <div class="mv-item">
+            <p class="eyebrow">Visión</p>
+            <blockquote>Inteligencia humana, tecnología y automatización, unidas.</blockquote>
+            <p>Una automatización con propósito y bien pensada, que ayuda a las empresas a prosperar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Valores -->
+    <section class="section" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>Nuestros valores</p>
+          <h2 id="values-title" data-split>Los principios detrás de cada solución</h2>
+        </div>
+        <ol class="values-list">
+          <li class="value-row" data-reveal>
+            <span class="value-num">01</span>
+            <h3>Una automatización con propósito</h3>
+            <p>La automatización debe servir a un objetivo claro y estar bien pensada, no ser complicada.</p>
+          </li>
+          <li class="value-row" data-reveal>
+            <span class="value-num">02</span>
+            <h3>Fiabilidad desde el diseño</h3>
+            <p>Combinamos un diseño elegante con una automatización fiable y agentes de IA dignos de confianza.</p>
+          </li>
+          <li class="value-row" data-reveal>
+            <span class="value-num">03</span>
+            <h3>La inteligencia humana, primero</h3>
+            <p>La tecnología está al servicio de las personas. Los revisores pueden examinar y validar los resultados de evaluación.</p>
+          </li>
+          <li class="value-row" data-reveal>
+            <span class="value-num">04</span>
+            <h3>Diseñado para cada sector</h3>
+            <p>Soluciones de cumplimiento diseñadas para los requisitos de cada sector.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Llamada a la acción -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="cta-band-bg" aria-hidden="true">
+        <img src="../images/general/cta-meeting-800.webp" srcset="../images/general/cta-meeting-800.webp 800w, ../images/general/cta-meeting-1200.webp 1200w, ../images/general/cta-meeting-1600.webp 1600w" sizes="100vw" width="800" height="533" alt="" loading="lazy" decoding="async">
+        <video class="live-video" muted loop playsinline preload="none" data-src-sm="../images/video/meeting-m.mp4" data-src-lg="../images/video/meeting-1280.mp4" aria-hidden="true"></video>
+      </div>
+      <div class="container">
+        <div>
+          <p class="eyebrow on-dark" data-reveal>Siguiente paso</p>
+          <h2 id="cta-title" data-split>¿Listo para descubrir lo que Logiciel ZRJ puede hacer por su empresa?</h2>
+        </div>
+        <div class="btn-row" data-reveal>
+          <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+</BaseLayout>

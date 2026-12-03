@@ -1,0 +1,173 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const meta = {
+  "lang": "en",
+  "page": "contact",
+  "title": "Contact Logiciel ZRJ | Request a Demo",
+  "description": "Contact Logiciel ZRJ Inc or request a demo. Head office: Montréal, Canada. Phone: +1 514-416-9098. Locations in North America, Europe, Morocco and India."
+};
+---
+<BaseLayout lang={meta.lang} page={meta.page} title={meta.title} description={meta.description} scripts={["contact"]}>
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="images/general/office-corridor-800.webp" srcset="images/general/office-corridor-800.webp 800w, images/general/office-corridor-1200.webp 1200w, images/general/office-corridor-1600.webp 1600w" sizes="100vw" width="800" height="534" alt="Bright, modern office corridor" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Contact Us</li></ol>
+        <p class="eyebrow">Contact us</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>Let's talk about</span></span>
+          <span class="line"><span class="text-accent">what's next.</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">Have a challenge, a process that needs improving, or simply want to understand what Logiciel ZRJ can do for your business? Let's start the conversation.</p>
+        <div class="btn-row" data-reveal style="--i:3">
+          <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Request a Demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn-ghost-light" href="tel:+15144169098">Call +1 514-416-9098</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Head office and contact form">
+      <div class="container contact-top">
+        <div class="office-card" data-reveal="left">
+          <p class="eyebrow">Head Office</p>
+          <h2>Logiciel ZRJ Inc</h2>
+          <ul class="contact-lines">
+            <li>
+              <span class="ci"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <div><span class="lbl">Address</span><address class="val">Montréal, Canada</address></div>
+            </li>
+            <li>
+              <span class="ci"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+              <div><span class="lbl">Phone</span><a class="val" href="tel:+15144169098">+1 514-416-9098</a></div>
+            </li>
+            <li>
+              <span class="ci"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+              <div><span class="lbl">Email</span><a class="val" href="mailto:services@logicielzrj.com">services@logicielzrj.com</a></div>
+            </li>
+          </ul>
+          <div class="region-contacts">
+            <p class="lbl">Regional contacts</p>
+            <ul>
+              <li><span class="rc-region">Europe</span><a href="tel:+33761485100">+33 7 61 48 51 00</a><a href="mailto:europe@logicielzrj.com">europe@logicielzrj.com</a></li>
+              <li><span class="rc-region">Morocco</span><a href="tel:+212624165074">+212 6 24 16 50 74</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="form-card" id="contact-form-card" data-reveal="right" style="--i:1">
+          <h2 id="form-title">Send us a message</h2>
+          <p>Fields marked <span class="req" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required. To request a demo, choose “Request a demo” as the reason for contact.</p>
+          <form id="contact-form" class="form-grid" novalidate aria-labelledby="form-title">
+            <div class="field">
+              <label for="firstName">First name <span class="req" aria-hidden="true">*</span></label>
+              <input id="firstName" name="firstName" type="text" autocomplete="given-name" required aria-describedby="firstName-err" data-required-msg="Please enter your first name.">
+              <span class="field-error" id="firstName-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="lastName">Last name <span class="req" aria-hidden="true">*</span></label>
+              <input id="lastName" name="lastName" type="text" autocomplete="family-name" required aria-describedby="lastName-err" data-required-msg="Please enter your last name.">
+              <span class="field-error" id="lastName-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="company">Company <span class="opt">(optional)</span></label>
+              <input id="company" name="company" type="text" autocomplete="organization" aria-describedby="company-err">
+              <span class="field-error" id="company-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-err" data-required-msg="Please enter your email address.">
+              <span class="field-error" id="email-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="phone">Phone <span class="opt">(optional)</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-err">
+              <span class="field-error" id="phone-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="subject">Reason for contact <span class="req" aria-hidden="true">*</span></label>
+              <select id="subject" name="subject" required aria-describedby="subject-err" data-required-msg="Please choose a reason for contact.">
+                <option value="">Select a reason…</option>
+                <option value="demo">Request a demo</option>
+                <option value="compliance-checks">Automated Compliance Checks</option>
+                <option value="workflow-automation">Workflow Automation</option>
+                <option value="custom-integrations">Custom Integrations</option>
+                <option value="projects">Projects</option>
+                <option value="general">General inquiry</option>
+              </select>
+              <span class="field-error" id="subject-err" aria-live="polite"></span>
+            </div>
+            <div class="field field--full">
+              <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" required aria-describedby="message-err" data-required-msg="Please enter a message."></textarea>
+              <span class="field-error" id="message-err" aria-live="polite"></span>
+            </div>
+            <div class="form-foot">
+              <small>We'll only use your details to respond to your inquiry.</small>
+              <button class="btn btn-primary" type="submit">Send Message <span class="arrow" aria-hidden="true">&rarr;</span></button>
+            </div>
+          </form>
+          <div class="form-status" id="form-status" role="status" tabindex="-1"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark grid-backdrop" aria-labelledby="locations-title">
+      <div class="container">
+        <div class="section-head section-head--wide">
+          <p class="eyebrow" data-reveal>Global presence</p>
+          <h2 id="locations-title" data-split>Our locations</h2>
+          <p class="lead" data-reveal>Seven locations across four continents: North America, Europe, Africa (Morocco) and Asia (India), led from our head office in Montréal.</p>
+        </div>
+
+        <div class="locations-layout">
+          <div class="world-map" data-reveal="fade">
+            <img src="images/general/world-dots.svg" width="1000" height="414" alt="" loading="lazy">
+            <svg class="map-lines" viewBox="0 0 1000 414" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <button class="map-marker map-marker--hq" type="button" data-loc="montreal" data-city="Montréal · Head Office" data-region="North America · Canada" style="--x:21.18%;--y:22.08%;--i:0" aria-label="Montréal, Canada (head office)"></button>
+            <button class="map-marker" type="button" data-loc="gatineau" data-city="Gatineau" data-region="North America · Canada" style="--x:19.6%;--y:20.2%;--i:1" aria-label="Gatineau, Canada"></button>
+            <button class="map-marker" type="button" data-loc="rhode-island" data-city="Rhode Island" data-region="North America · United States" style="--x:22.6%;--y:26.8%;--i:2" aria-label="Rhode Island, United States"></button>
+            <button class="map-marker" type="button" data-loc="orlando" data-city="Orlando" data-region="North America · United States" style="--x:18.49%;--y:36.22%;--i:3" aria-label="Orlando, United States"></button>
+            <button class="map-marker" type="button" data-loc="marseille" data-city="Marseille" data-region="Europe · France" style="--x:48.4%;--y:23.92%;--i:4" aria-label="Marseille, France"></button>
+            <button class="map-marker" type="button" data-loc="tangier" data-city="Tangier" data-region="Africa · Morocco" style="--x:44.55%;--y:30.2%;--i:5" aria-label="Tangier, Morocco"></button>
+            <button class="map-marker" type="button" data-loc="hyderabad" data-city="Hyderabad" data-region="Asia · India" style="--x:73.62%;--y:45.51%;--i:6" aria-label="Hyderabad, India"></button>
+            <div class="map-tip" aria-hidden="true"></div>
+          </div>
+
+          <div class="loc-region">
+            <ul class="loc-grid">
+              <li class="loc-card loc-card--hq" data-loc="montreal" data-reveal style="--i:0">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">North America</span><span class="loc-city">Montréal <span class="loc-badge">Head Office</span></span><span class="loc-country">Canada</span></div>
+              </li>
+              <li class="loc-card" data-loc="gatineau" data-reveal style="--i:1">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">North America</span><span class="loc-city">Gatineau</span><span class="loc-country">Canada</span></div>
+              </li>
+              <li class="loc-card" data-loc="rhode-island" data-reveal style="--i:2">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">North America</span><span class="loc-city">Rhode Island</span><span class="loc-country">United States</span></div>
+              </li>
+              <li class="loc-card" data-loc="orlando" data-reveal style="--i:3">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">North America</span><span class="loc-city">Orlando</span><span class="loc-country">United States</span></div>
+              </li>
+              <li class="loc-card" data-loc="marseille" data-reveal style="--i:4">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">Europe</span><span class="loc-city">Marseille</span><span class="loc-country">France</span><span class="loc-contact"><a href="tel:+33761485100">+33 7 61 48 51 00</a><a href="mailto:europe@logicielzrj.com">europe@logicielzrj.com</a></span></div>
+              </li>
+              <li class="loc-card" data-loc="tangier" data-reveal style="--i:5">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">Africa</span><span class="loc-city">Tangier</span><span class="loc-country">Morocco</span><span class="loc-contact"><a href="tel:+212624165074">+212 6 24 16 50 74</a></span></div>
+              </li>
+              <li class="loc-card" data-loc="hyderabad" data-reveal style="--i:6">
+                <span class="loc-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><span class="loc-region-name">Asia</span><span class="loc-city">Hyderabad</span><span class="loc-country">India</span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+</BaseLayout>

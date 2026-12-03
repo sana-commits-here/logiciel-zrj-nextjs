@@ -1,0 +1,166 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const meta = {
+  "lang": "es",
+  "page": "projects",
+  "title": "Proyectos | Logiciel ZRJ",
+  "description": "Autoxia, Judixia y Santixia: soluciones de IA de Logiciel ZRJ Inc para la calidad automotriz (IATF 16949), el ámbito jurídico, y la salud y los seguros."
+};
+---
+<BaseLayout lang={meta.lang} page={meta.page} title={meta.title} description={meta.description} credit scripts={["projects"]} strings={{"montr_al_canada": "Montréal, Canadá", "europe": "Europe", "marseille": "Marseille"}}>
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="../images/projects/quality-dashboard-800.webp" srcset="../images/projects/quality-dashboard-800.webp 800w, ../images/projects/quality-dashboard-1200.webp 1200w, ../images/projects/quality-dashboard-1600.webp 1600w" sizes="100vw" width="800" height="576" alt="Pantalla que muestra una puntuación de calidad e indicadores de rendimiento" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Ruta de navegación"><li><a href="index.html">Inicio</a></li><li aria-current="page">Proyectos</li></ol>
+        <p class="eyebrow">Portafolio de proyectos</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>Nuestros proyectos</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">Descubra nuestras soluciones de IA. Cada una es un producto independiente, diseñado para su propio ámbito: la calidad automotriz, el derecho, y la salud y los seguros.</p>
+        <nav class="svc-index" aria-label="Proyectos en esta página" data-reveal style="--i:3">
+          <a href="#autoxia"><span>01</span>AUTOXIA</a>
+          <a href="#judixia"><span>02</span>JUDIXIA</a>
+          <a href="#santixia"><span>03</span>SANTIXIA</a>
+        </nav>
+      </div>
+    </section>
+
+    <nav class="project-rail" aria-label="Progreso de los proyectos">
+      <a href="#autoxia"><span class="rail-num">01</span><span class="rail-name">AUTOXIA</span><span class="rail-track"><span class="rail-fill"></span></span></a>
+      <a href="#judixia"><span class="rail-num">02</span><span class="rail-name">JUDIXIA</span><span class="rail-track"><span class="rail-fill"></span></span></a>
+      <a href="#santixia"><span class="rail-num">03</span><span class="rail-name">SANTIXIA</span><span class="rail-track"><span class="rail-fill"></span></span></a>
+    </nav>
+
+    <!-- ===== PROYECTO 01 — AUTOXIA ===== -->
+    <article class="project-chapter proj-a" id="autoxia" aria-labelledby="p1-title">
+      <div class="container">
+        <header class="chapter-head">
+          <span class="chapter-num" data-reveal="fade" aria-hidden="true">01</span>
+          <div class="chapter-tags" data-reveal style="--i:1">
+            <span class="chip chip--accent">Calidad automotriz</span>
+            <span class="chip chip--status">Instalador de Windows generado · Validación en curso</span>
+          </div>
+          <h2 id="p1-title" class="reveal-lines"><span class="line"><span>AUTOXIA</span></span></h2>
+          <p class="chapter-sub" data-reveal style="--i:2">Sistema de gestión de la calidad asistido por IA</p>
+        </header>
+
+        <div class="comp-a">
+          <figure class="comp-media mask-reveal" data-reveal="mask">
+            <img data-parallax="0.05" src="../images/projects/autoxia-1600.webp" srcset="../images/projects/autoxia-800.webp 800w, ../images/projects/autoxia-1200.webp 1200w, ../images/projects/autoxia-1600.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Dacia Jogger gris y otros modelos Dacia en el stand de Dacia del Salón del Automóvil de Ginebra 2024" loading="lazy" decoding="async">
+          </figure>
+          <div class="comp-body">
+            <div class="brief">
+              <p class="brief-lede" data-reveal>Una aplicación de escritorio inteligente para la gestión de la calidad y la evaluación del cumplimiento de los requisitos de IATF 16949.</p>
+              <p data-reveal>Autoxia es una aplicación de escritorio inteligente diseñada para simplificar y automatizar la gestión de la calidad y la evaluación del cumplimiento según los requisitos de gestión de la calidad automotriz de IATF 16949.</p>
+              <p data-reveal>Combina inteligencia artificial, procesamiento del lenguaje natural (PLN) y generación aumentada por recuperación (RAG) para analizar documentos de gestión de la calidad, identificar evidencias pertinentes y evaluar el cumplimiento de los requisitos de calidad definidos.</p>
+              <div class="objective" data-reveal>
+                <h3>Objetivo</h3>
+                <p>Reducir el esfuerzo manual en las evaluaciones de gestión de la calidad, mejorar la identificación de evidencias y ayudar a las organizaciones a evaluar su sistema de gestión de la calidad de forma más eficiente.</p>
+              </div>
+            </div>
+            <div>
+              <details class="features" data-reveal open><summary class="feature-title">Funcionalidades principales<span class="features-count" aria-hidden="true">6</span></summary>
+              <ul class="feature-list">
+                <li data-reveal style="--i:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Análisis documental con IA:</strong> analiza los documentos de gestión de la calidad cargados.</span></li>
+                <li data-reveal style="--i:1"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Evaluación del cumplimiento:</strong> evalúa las evidencias frente a los requisitos de IATF 16949.</span></li>
+                <li data-reveal style="--i:2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Búsqueda semántica:</strong> encuentra información pertinente mediante coincidencias de similitud basadas en IA.</span></li>
+                <li data-reveal style="--i:3"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Identificación de evidencias:</strong> vincula el contenido de los documentos con los requisitos de calidad aplicables.</span></li>
+                <li data-reveal style="--i:4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Informes automatizados:</strong> ayuda a presentar los hallazgos de evaluación y las posibles brechas de cumplimiento.</span></li>
+                <li data-reveal style="--i:5"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Aplicación de escritorio:</strong> diseñada para su implementación en Windows.</span></li>
+              </ul></details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ===== PROYECTO 02 — JUDIXIA ===== -->
+    <article class="project-chapter project-chapter--dark proj-b" id="judixia" aria-labelledby="p2-title">
+      <div class="container comp-b">
+        <div>
+          <header class="chapter-head">
+            <span class="chapter-num" data-reveal="fade" aria-hidden="true">02</span>
+            <div class="chapter-tags" data-reveal style="--i:1">
+              <span class="chip chip--accent">Inteligencia jurídica</span>
+            </div>
+            <h2 id="p2-title" class="reveal-lines"><span class="line"><span>JUDIXIA</span></span></h2>
+            <p class="chapter-sub" data-reveal style="--i:2">Asistente jurídico con IA para jueces, abogados y asistentes jurídicos</p>
+          </header>
+          <div class="brief">
+            <p class="brief-lede" data-reveal>Una plataforma jurídica con IA que relaciona los hechos de un caso con la legislación y la jurisprudencia aplicables, y ofrece asesoramiento y una propuesta de sentencia motivada.</p>
+            <p data-reveal>Judixia es una solución jurídica impulsada por IA que actúa como asistente de jueces, abogados y asistentes jurídicos. Analiza los expedientes, identifica las leyes y los reglamentos aplicables, localiza casos anteriores similares y elabora un asesoramiento jurídico y una propuesta de sentencia motivada.</p>
+            <p data-reveal>Utiliza inteligencia artificial, procesamiento del lenguaje natural (PLN) y generación aumentada por recuperación (RAG) para leer documentos jurídicos, extraer los hechos y las cuestiones clave, y vincular cada conclusión con las disposiciones legales y los precedentes que la respaldan.</p>
+            <details class="features" data-reveal open><summary class="feature-title">Funcionalidades principales<span class="features-count" aria-hidden="true">6</span></summary>
+            <ul class="feature-list">
+              <li data-reveal style="--i:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Análisis del expediente:</strong> lee demandas, contratos, pruebas y demás documentos del caso en PDF, DOCX y TXT.</span></li>
+              <li data-reveal style="--i:1"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Correspondencia con la ley:</strong> identifica las leyes, reglamentos y artículos aplicables a los hechos del caso.</span></li>
+              <li data-reveal style="--i:2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Búsqueda de jurisprudencia:</strong> localiza casos y resoluciones anteriores similares mediante búsqueda semántica con IA.</span></li>
+              <li data-reveal style="--i:3"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Asesoramiento jurídico:</strong> expone las cuestiones jurídicas, los argumentos de cada parte y el resultado probable.</span></li>
+              <li data-reveal style="--i:4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Propuesta de sentencia:</strong> redacta una resolución motivada que cita las normas y los precedentes en que se apoya.</span></li>
+              <li data-reveal style="--i:5"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Revisión humana:</strong> el juez, el abogado o el asistente jurídico revisa, modifica y valida cada resultado.</span></li>
+            </ul></details>
+            <div class="objective" data-reveal>
+              <h3>Objetivo</h3>
+              <p>Ahorrar tiempo de investigación y redacción a los profesionales del derecho, hacer el razonamiento jurídico más coherente y trazable, y ayudar a jueces, abogados y asistentes jurídicos a tomar decisiones bien fundamentadas con mayor rapidez.</p>
+            </div>
+          </div>
+        </div>
+        <figure class="comp-media mask-reveal" data-reveal="mask-x">
+          <img src="../images/projects/judixia-800.webp" srcset="../images/projects/judixia-800.webp 800w, ../images/projects/judixia-1200.webp 1200w, ../images/projects/judixia-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 45vw" width="800" height="533" alt="Mazo de juez sobre un escritorio de tribunal junto a una pila de libros de derecho" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+
+    <!-- ===== PROYECTO 03 — SANTIXIA ===== -->
+    <article class="project-chapter proj-c" id="santixia" aria-labelledby="p3-title">
+      <div class="container">
+        <header class="chapter-head">
+          <span class="chapter-num" data-reveal="fade" aria-hidden="true">03</span>
+          <div class="chapter-tags" data-reveal style="--i:1">
+            <span class="chip chip--accent">Salud y seguros</span>
+          </div>
+          <h2 id="p3-title" class="reveal-lines"><span class="line"><span>SANTIXIA</span></span></h2>
+          <p class="chapter-sub" data-reveal style="--i:2">Sistema de IA para la certificación sanitaria y las decisiones sobre expedientes de pacientes</p>
+        </header>
+        <div class="comp-c">
+          <figure class="comp-media mask-reveal" data-reveal="mask">
+            <img src="../images/projects/santixia-800.webp" srcset="../images/projects/santixia-800.webp 800w, ../images/projects/santixia-1200.webp 1200w, ../images/projects/santixia-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 78vw" width="800" height="533" alt="Profesional de la salud con estetoscopio usando un teléfono inteligente" loading="lazy" decoding="async">
+          </figure>
+          <div class="comp-card" data-reveal>
+            <p class="brief-lede">Una plataforma asistida por IA para la certificación sanitaria y para las decisiones sobre expedientes de pacientes y reclamaciones de seguros.</p>
+            <div class="brief">
+              <p>Santixia es una plataforma impulsada por IA para los sectores de la salud y los seguros. Ayuda a evaluar políticas, procedimientos y registros sanitarios frente a los requisitos de certificación y calidad aplicables, y apoya la toma de decisiones sobre los expedientes de los pacientes.</p>
+            </div>
+          </div>
+          <div class="comp-extra">
+            <div class="brief">
+              <p data-reveal>El sistema utiliza inteligencia artificial, procesamiento del lenguaje natural (PLN) y generación aumentada por recuperación (RAG) para analizar expedientes de pacientes y documentos sanitarios, identificar las evidencias pertinentes y proponer decisiones justificadas, por ejemplo sobre la cobertura y las reclamaciones de seguros, que después revisan profesionales cualificados.</p>
+            </div>
+            <div class="objective" data-reveal style="--i:1">
+              <h3>Objetivo</h3>
+              <p>Ayudar a hospitales, clínicas y aseguradoras a prepararse para la certificación sanitaria, tomar decisiones más rápidas y coherentes sobre los expedientes de pacientes y las reclamaciones de seguros, y reducir el trabajo de revisión manual.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="cta-band-bg" aria-hidden="true">
+        <img src="../images/general/cta-meeting-800.webp" srcset="../images/general/cta-meeting-800.webp 800w, ../images/general/cta-meeting-1200.webp 1200w, ../images/general/cta-meeting-1600.webp 1600w" sizes="100vw" width="800" height="533" alt="" loading="lazy" decoding="async">
+        <video class="live-video" muted loop playsinline preload="none" data-src-sm="../images/video/meeting-m.mp4" data-src-lg="../images/video/meeting-1280.mp4" aria-hidden="true"></video>
+      </div>
+      <div class="container">
+        <div>
+          <p class="eyebrow on-dark" data-reveal>Su próximo proyecto</p>
+          <h2 id="cta-title" data-split>¿Tiene un proceso de calidad o cumplimiento que necesita un enfoque más inteligente?</h2>
+        </div>
+        <div class="btn-row" data-reveal>
+          <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+</BaseLayout>
