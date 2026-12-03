@@ -18,6 +18,10 @@
     es: { choose: "Elegir un proyecto", prev: "Proyecto anterior", next: "Proyecto siguiente", project: "Proyecto ", region: "Proyectos — use las flechas para desplazarse" }
   };
   var T = I18N[LANG] || I18N.en;
+  /* The home page has its own motion (src/scripts/home-motion.js). */
+  // The "chaos to clarity" scripts (src/scripts/) replace the word splits,
+  // spotlight, ripple and cursor trail on every page.
+  var MOTION = !reduceMotion;
   var HEADER_OFFSET = 96;
   var INTRO_MS = root.classList.contains("show-intro") ? (reduceMotion ? 500 : 1500) : 0;
 
@@ -144,6 +148,7 @@
   /* ---------- Split headings into words ---------- */
   function initSplit() {
     document.querySelectorAll("[data-split]").forEach(function (el) {
+      if (MOTION) return; // scan-line headings instead of word splits
       var count = 0, nodes = [];
       var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
       while (walker.nextNode()) nodes.push(walker.currentNode);
@@ -593,14 +598,14 @@
   initSplit();
   initReveals();
   initCounters();
-  initPointerEffects();
-  initRipple();
+  if (!MOTION) initPointerEffects();
+  if (!MOTION) initRipple();
   initProjectCarousel();
   initDeck();
   initFeatures();
   initLangMenu();
   initOnscreen();
-  initCursor();
+  if (!MOTION) initCursor();
   initYear();
   window.__scrollTasks = scrollTasks;
   window.__requestFrame = requestFrame;

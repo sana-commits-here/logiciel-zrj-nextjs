@@ -110,7 +110,7 @@ const htmlAttrs = {"en": {"lang": "en"}, "fr": {"lang": "fr-CA"}, "es": {"lang":
 
   {isHome && <script type="application/ld+json" set:html={ldJson}></script>}
 </head>
-<body>
+<body data-page={page}>
   <div class="intro" aria-hidden="true">
     <div class="intro-flash"></div>
     <div class="intro-inner">
@@ -258,5 +258,6 @@ const htmlAttrs = {"en": {"lang": "en"}, "fr": {"lang": "fr-CA"}, "es": {"lang":
 
   <script is:inline src={P + 'js/main.js'} defer></script>
   {scripts.map((s) => <script is:inline src={P + 'js/' + s + '.js'} defer></script>)}
+  {isHome ? <script src="../scripts/home-motion.js"></script> : <script src="../scripts/site-motion.js"></script>}
 </body>
 </html>

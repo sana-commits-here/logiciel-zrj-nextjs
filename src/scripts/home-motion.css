@@ -1,0 +1,121 @@
+/* ==========================================================================
+   Home page motion: "chaos to clarity"
+   Scattered data and documents snap into order as the visitor scrolls.
+   Loaded on the home page only (see src/scripts/home-motion.js).
+   ========================================================================== */
+
+/* ---------- Hero: the dashboard assembles itself ---------- */
+.hx-on .hero-visual { isolation: isolate; z-index: 1; }
+.hx-on .hero-copy { position: relative; z-index: 2; }
+/* the headline stays put while the picture assembles (no generic scroll fade) */
+.hx-on .hero-copy { animation: none !important; will-change: auto; }
+.hx-on .hero-visual,
+.hx-on .hero-visual.is-visible { opacity: 1; transform: none; }
+
+.hx-tiles {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  display: grid;
+}
+.hx-tile { position: relative; will-change: transform, opacity; }
+.hx-tile-push { position: absolute; inset: 0; will-change: transform; }
+.hx-tile-img {
+  position: absolute;
+  inset: -0.5px;
+  background-repeat: no-repeat;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(149, 200, 56, 0.18), 0 18px 40px -18px rgba(0, 0, 0, 0.7);
+  transition: border-radius 0.4s, box-shadow 0.4s;
+}
+.hx-assembled .hx-tile-img { border-radius: 0; box-shadow: none; }
+.hx-on .hero-media { opacity: 0; }
+.hx-on.hx-done .hero-media { opacity: 1; transition: opacity 0.35s; }
+.hx-on.hx-done .hx-tiles { opacity: 0; transition: opacity 0.35s 0.1s; }
+
+/* scan line that "reads" the finished dashboard */
+.hx-scan {
+  position: absolute;
+  z-index: 3;
+  left: -4%;
+  right: -4%;
+  height: 2px;
+  top: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, var(--lime) 18%, #e9ffc4 50%, var(--lime) 82%, transparent);
+  box-shadow: 0 0 18px 2px rgba(149, 200, 56, 0.55), 0 0 60px 8px rgba(149, 200, 56, 0.18);
+}
+
+/* floating data fragments */
+.hx-frags { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.hx-frag { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+.hx-frag-push { will-change: transform; }
+.hx-frag-float {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  font: 600 0.75rem/1 ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.82);
+  padding: 7px 10px;
+  border-radius: 6px;
+  background: rgba(17, 24, 39, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(6px);
+  animation: hx-drift var(--d, 7s) ease-in-out var(--dl, 0s) infinite alternate;
+}
+.hx-frag--cell .hx-frag-float {
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.18);
+  min-width: 54px;
+  justify-content: flex-end;
+}
+.hx-frag--err .hx-frag-float { color: #ffb4a8; border-color: rgba(255, 120, 100, 0.35); }
+.hx-frag--ok .hx-frag-float { color: var(--lime); border-color: rgba(149, 200, 56, 0.45); }
+.hx-frag--file .hx-frag-float::before {
+  content: "";
+  width: 9px; height: 11px;
+  border-radius: 1.5px;
+  background: linear-gradient(135deg, transparent 30%, rgba(255,255,255,0.25) 30% 40%, rgba(255,255,255,0.7) 40%);
+}
+@keyframes hx-drift {
+  from { transform: translate3d(0, 0, 0) rotate(0deg); }
+  to { transform: translate3d(var(--fx, 6px), var(--fy, -10px), 0) rotate(var(--fr, 2deg)); }
+}
+.hx-assembled .hx-frag-float { animation-play-state: paused; }
+
+/* "scroll to make sense of it" hint: uses the existing scroll cue */
+.hx-on .scroll-cue { transition: opacity 0.4s; }
+.hx-on.hx-progress .scroll-cue { opacity: 0; }
+
+/* ---------- Problem -> solution: the mess gets sorted ---------- */
+.hx-ps .ps-list li { position: relative; will-change: transform, opacity; }
+.hx-ps .ps-panel--problem .ps-list li::after {
+  content: "";
+  position: absolute;
+  left: 34px;
+  right: 0;
+  top: 0.78em;
+  height: 1.5px;
+  background: var(--gray-400);
+  transform: scaleX(var(--strike, 0));
+  transform-origin: left;
+}
+[dir="rtl"] .hx-ps .ps-panel--problem .ps-list li::after { left: 0; right: 34px; transform-origin: right; }
+.hx-ps .ps-panel--solution .ps-list svg path { stroke-dasharray: 30; stroke-dashoffset: var(--draw, 30); }
+.hx-ps .ps-panel--solution .ps-list svg circle { opacity: calc(1 - var(--draw, 30) / 40); }
+/* the arrow becomes a progress ring that fills as the list is sorted */
+.hx-ps .ps-arrow {
+  background:
+    radial-gradient(circle, var(--emerald) 0 58%, transparent 59%),
+    conic-gradient(var(--teal) calc(var(--p, 0) * 360deg), rgba(45, 212, 191, 0.2) 0);
+}
+.section--muted .hx-ps .ps-arrow { box-shadow: 0 0 0 calc(var(--p, 0) * 8px) rgba(52, 211, 153, 0.12), var(--shadow-md); }
+
+/* ---------- Projects: cards dealt from a stack ---------- */
+.hx-deal .pp-card { will-change: transform; }
+
