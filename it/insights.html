@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Approfondimenti e articoli | Logiciel ZRJ</title>
+  <meta name="description" content="Gli approfondimenti di Logiciel ZRJ Inc: andare oltre Excel, trasformare i dati aziendali in decisioni migliori e sostituire i processi manuali con flussi di lavoro più intelligenti.">
+  <link rel="canonical" href="https://www.logicielzrj.com/it/insights.html">
+  <link rel="alternate" hreflang="en" href="https://www.logicielzrj.com/insights.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://www.logicielzrj.com/fr/insights.html">
+  <link rel="alternate" hreflang="ar" href="https://www.logicielzrj.com/ar/insights.html">
+  <link rel="alternate" hreflang="it" href="https://www.logicielzrj.com/it/insights.html">
+  <link rel="alternate" hreflang="es" href="https://www.logicielzrj.com/es/insights.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.logicielzrj.com/insights.html">
+  <meta name="theme-color" content="#1c232b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Logiciel ZRJ Inc">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Approfondimenti e articoli | Logiciel ZRJ">
+  <meta property="og:description" content="Gli approfondimenti di Logiciel ZRJ Inc: andare oltre Excel, trasformare i dati aziendali in decisioni migliori e sostituire i processi manuali con flussi di lavoro più intelligenti.">
+  <meta property="og:url" content="https://www.logicielzrj.com/it/insights.html">
+  <meta property="og:image" content="https://www.logicielzrj.com/images/general/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo di Logiciel ZRJ Inc su una dashboard analitica">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/styles.css">
+  <script>
+    (function () {
+      var html = document.documentElement;
+      html.classList.add("js");
+      var nav = null, reload = false, store = null;
+      try { nav = performance.getEntriesByType("navigation")[0]; reload = !!nav && nav.type === "reload"; } catch (e) {}
+      try { store = window.sessionStorage; } catch (e) {}
+
+      /* Refresh on desktop always lands on the top of the home page (same language). */
+      if (reload && window.matchMedia("(min-width: 1024px) and (pointer: fine)").matches) {
+        if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+        var onHome = /(^|\/)(index\.html)?$/.test(location.pathname);
+        if (!onHome || location.search || location.hash) {
+          try { store && store.setItem("zrj-intro", "1"); } catch (e) {}
+          location.replace("index.html");
+          return;
+        }
+        var toTop = function () { window.scrollTo(0, 0); };
+        toTop();
+        window.addEventListener("load", function () { toTop(); setTimeout(toTop, 60); });
+      }
+
+      /* Intro banner: on opening the site (new visit) and on every refresh. */
+      var show = reload && !window.matchMedia("(max-width: 767px)").matches;
+      try {
+        if (store) {
+          if (!store.getItem("zrj-visited")) show = true;
+          if (store.getItem("zrj-intro")) { show = true; store.removeItem("zrj-intro"); }
+          store.setItem("zrj-visited", "1");
+        } else if (!document.referrer || document.referrer.indexOf(location.host) === -1) {
+          show = true;
+        }
+      } catch (e) {}
+      if (show) html.classList.add("show-intro");
+    })();
+  </script>
+</head>
+<body>
+  <div class="intro" aria-hidden="true">
+    <div class="intro-flash"></div>
+    <div class="intro-inner">
+      <img class="intro-mark" src="../assets/logo-mark.png" alt="" width="84" height="84">
+      <p class="intro-word"><span>Logiciel</span> <span>ZRJ</span></p>
+      <p class="intro-tag">Intelligenza e automazione</p>
+      <span class="intro-bar"><span></span></span>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-group">
+        <span class="topbar-item topbar-hide-sm"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Sede centrale: Montréal, Canada</span>
+        <a class="topbar-item" href="tel:+15144169098"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+1 514-416-9098</a>
+      </div>
+      <div class="topbar-group">
+        <a class="topbar-item topbar-hide-sm" href="mailto:services@logicielzrj.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>services@logicielzrj.com</a>
+        <span class="topbar-item topbar-langs"><a href="../insights.html" hreflang="en" lang="en">EN</a><a href="../fr/insights.html" hreflang="fr-CA" lang="fr-CA">FR</a><a href="../ar/insights.html" hreflang="ar" lang="ar" dir="rtl">AR</a><a href="../it/insights.html" hreflang="it" lang="it" aria-current="true">IT</a><a href="../es/insights.html" hreflang="es" lang="es">ES</a></span>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home">
+        <img src="../assets/logo-mark.png" alt="" width="42" height="42">
+        <span class="brand-name">Logiciel ZRJ Inc<small>Intelligenza e automazione</small></span>
+      </a>
+      <nav aria-label="Principale">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">Chi siamo</a></li>
+          <li><a class="nav-link" href="services.html">Servizi e soluzioni</a></li>
+          <li><a class="nav-link" href="projects.html">Progetti</a></li>
+          <li><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li><a class="nav-link" href="insights.html" aria-current="page">Approfondimenti</a></li>
+          <li><a class="nav-link" href="contact.html">Contattaci</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <details class="lang-menu"><summary class="lang-switch" aria-label="Lingua: Italiano"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>IT</span><svg class="lang-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="lang-list"><li><a href="../insights.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/insights.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="../ar/insights.html" hreflang="ar" lang="ar" dir="rtl">العربية</a></li><li><a href="../it/insights.html" hreflang="it" lang="it" aria-current="true">Italiano</a></li><li><a href="../es/insights.html" hreflang="es" lang="es">Español</a></li></ul></details>
+        <a class="btn btn-primary nav-cta" href="contact.html?reason=demo#contact-form">Richiedi una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Apri il menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+    <span class="scroll-progress" aria-hidden="true"></span>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu del sito" hidden>
+    <div class="container mobile-menu-head">
+      <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home">
+        <img src="../assets/logo-mark.png" alt="" width="42" height="42">
+        <span class="brand-name">Logiciel ZRJ Inc<small>Intelligenza e automazione</small></span>
+      </a>
+      <button class="menu-close" type="button" aria-label="Chiudi il menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="container">
+      <nav aria-label="Mobile">
+        <ul class="mobile-links">
+          <li><a href="index.html" style="--i:0">Home<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="about.html" style="--i:1">Chi siamo<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="services.html" style="--i:2">Servizi e soluzioni<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="projects.html" style="--i:3">Progetti<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="faq.html" style="--i:4">FAQ<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="insights.html" aria-current="page" style="--i:5">Approfondimenti<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="contact.html" style="--i:6">Contattaci<span aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container mobile-menu-foot">
+      <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Richiedi una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      <nav class="lang-pills" aria-label="Lingua"><a href="../insights.html" hreflang="en" lang="en">English</a><a href="../fr/insights.html" hreflang="fr-CA" lang="fr-CA">Français</a><a href="../ar/insights.html" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="../it/insights.html" hreflang="it" lang="it" aria-current="true">Italiano</a><a href="../es/insights.html" hreflang="es" lang="es">Español</a></nav>
+      <div>Sede centrale · Montréal, Canada<br><a href="tel:+15144169098">+1 514-416-9098</a> · <a href="mailto:services@logicielzrj.com">services@logicielzrj.com</a></div>
+    </div>
+  </div>
+
+  <main id="main">
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="../images/insights/data-decisions-800.webp" srcset="../images/insights/data-decisions-800.webp 800w, ../images/insights/data-decisions-1200.webp 1200w, ../images/insights/data-decisions-1600.webp 1600w" sizes="100vw" width="800" height="570" alt="Computer portatile che mostra una dashboard analitica con grafici" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Percorso di navigazione"><li><a href="index.html">Home</a></li><li aria-current="page">Approfondimenti</li></ol>
+        <p class="eyebrow">Approfondimenti</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>Idee per operazioni</span></span>
+          <span class="line"><span class="text-accent">più intelligenti.</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">Riflessioni su dati, automazione e sul passaggio dai processi manuali a modalità di lavoro più intelligenti.</p>
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="latest-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>Più recenti</p>
+            <h2 id="latest-title" data-split>Articoli</h2>
+          </div>
+          <!-- CONTENUTO PROVVISORIO: sostituire gli articoli di esempio con articoli approvati, quindi rimuovere questo avviso. -->
+          <p class="notice" data-reveal><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>Gli articoli seguenti sono esempi e saranno sostituiti da articoli pubblicati da Logiciel ZRJ.</span></p>
+        </div>
+
+        <div class="insight-grid insight-grid--featured">
+          <article class="insight-card insight-feature" data-reveal>
+            <div class="insight-media">
+              <span class="sample-badge">Articolo di esempio</span>
+              <img src="../images/insights/beyond-excel-800.webp" srcset="../images/insights/beyond-excel-800.webp 800w, ../images/insights/beyond-excel-1200.webp 1200w, ../images/insights/beyond-excel-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 55vw" width="800" height="530" alt="Computer portatile su un divano che mostra grafici e tabelle di dati" loading="lazy" decoding="async">
+            </div>
+            <div class="insight-body">
+              <p class="insight-meta"><span class="cat">Gestione dei dati</span><span>Data da confermare</span></p>
+              <h3>Perché le aziende superano Excel</h3>
+              <p>I fogli di calcolo sono un ottimo punto di partenza, ma con la crescita dei dati diventano frammentati, soggetti a errori e dipendenti dal lavoro manuale. Ecco come riconoscere il momento in cui un approccio più strutturato diventa utile.</p>
+              <a class="link-arrow" href="#article-beyond-excel">Continua a leggere <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden">: Perché le aziende superano Excel</span></a>
+            </div>
+          </article>
+          <article class="insight-card" data-reveal style="--i:1">
+            <div class="insight-media">
+              <span class="sample-badge">Articolo di esempio</span>
+              <img src="../images/insights/data-decisions-800.webp" srcset="../images/insights/data-decisions-800.webp 800w, ../images/insights/data-decisions-1200.webp 1200w, ../images/insights/data-decisions-1600.webp 1600w" sizes="(max-width: 679px) 100vw, 50vw" width="800" height="570" alt="Computer portatile che mostra una dashboard analitica con grafici" loading="lazy" decoding="async">
+            </div>
+            <div class="insight-body">
+              <p class="insight-meta"><span class="cat">Processo decisionale</span><span>Data da confermare</span></p>
+              <h3>Trasformare i dati aziendali in decisioni migliori</h3>
+              <p>Le informazioni sono utili solo se le persone riescono a trovarle e a fidarsene. Organizzare i dati e renderli accessibili riduce il tempo che intercorre tra una domanda e una decisione.</p>
+              <a class="link-arrow" href="#article-better-decisions">Continua a leggere <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden">: Trasformare i dati aziendali in decisioni migliori</span></a>
+            </div>
+          </article>
+          <article class="insight-card" data-reveal style="--i:2">
+            <div class="insight-media">
+              <span class="sample-badge">Articolo di esempio</span>
+              <img src="../images/insights/smarter-workflows-800.webp" srcset="../images/insights/smarter-workflows-800.webp 800w, ../images/insights/smarter-workflows-1200.webp 1200w, ../images/insights/smarter-workflows-1600.webp 1600w" sizes="(max-width: 679px) 100vw, 50vw" width="800" height="450" alt="Riunione di team in un moderno ufficio open space con un relatore" loading="lazy" decoding="async">
+            </div>
+            <div class="insight-body">
+              <p class="insight-meta"><span class="cat">Automazione</span><span>Data da confermare</span></p>
+              <h3>Dai processi manuali a flussi di lavoro più intelligenti</h3>
+              <p>Ogni organizzazione nasconde passaggi ripetitivi. Individuarli e standardizzarli è il primo passo verso un’automazione sensata.</p>
+              <a class="link-arrow" href="#article-smarter-workflows">Continua a leggere <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden">: Dai processi manuali a flussi di lavoro più intelligenti</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Articoli di esempio completi ===== -->
+    <section class="container" aria-label="Articoli di esempio">
+      <article class="article" id="article-beyond-excel" aria-labelledby="a1-title">
+        <aside class="article-aside">
+          <span class="sample-badge sample-badge--inline">Articolo di esempio</span>
+          <p class="insight-meta"><span class="cat">Gestione dei dati</span><span>Data da confermare</span><span>Lettura di 4 min</span></p>
+        </aside>
+        <div class="article-body">
+          <h2 id="a1-title">Perché le aziende superano Excel</h2>
+          <p class="article-lede">Excel è uno degli strumenti aziendali più utili mai creati. Ma per molte organizzazioni è diventato silenziosamente il sistema su cui si regge tutto, ed è proprio lì che iniziano i problemi.</p>
+          <h3>I limiti dei fogli di calcolo</h3>
+          <p>I fogli di calcolo sono flessibili, ed è proprio questo che li rende difficili da controllare su larga scala. Le versioni si moltiplicano, le formule si interrompono senza preavviso e diventa difficile sapere quale file contenga le informazioni più aggiornate e accurate.</p>
+          <h3>Dati frammentati, lavoro manuale</h3>
+          <p>Quando le informazioni sono distribuite tra numerosi file e cartelle, qualcuno deve raccoglierle. Questo significa di solito copiare, incollare e verificare a mano: un lavoro lento, ripetitivo e soggetto a errori.</p>
+          <ul>
+            <li>Le conoscenze essenziali dipendono da poche persone che sanno dove si trova ogni cosa.</li>
+            <li>I report devono essere compilati manualmente ogni volta.</li>
+            <li>Le decisioni restano in attesa che i numeri vengano riconciliati.</li>
+          </ul>
+          <h3>Quando una soluzione strutturata diventa utile</h3>
+          <p>Se i vostri team dedicano più tempo a gestire fogli di calcolo che a utilizzare le informazioni che contengono, o se verifiche e report vengono rifatti a mano a ogni ciclo, potrebbe essere il momento di valutare un approccio più strutturato e automatizzato.</p>
+          <a class="link-arrow back-link" href="#latest-title">Torna agli articoli <span class="arrow" aria-hidden="true">&uarr;</span></a>
+        </div>
+      </article>
+
+      <article class="article" id="article-better-decisions" aria-labelledby="a2-title">
+        <aside class="article-aside">
+          <span class="sample-badge sample-badge--inline">Articolo di esempio</span>
+          <p class="insight-meta"><span class="cat">Processo decisionale</span><span>Data da confermare</span><span>Lettura di 3 min</span></p>
+        </aside>
+        <div class="article-body">
+          <h2 id="a2-title">Trasformare i dati aziendali in decisioni migliori</h2>
+          <p class="article-lede">Alla maggior parte delle organizzazioni non mancano i dati. Mancano dati organizzati, accessibili e pronti nel momento in cui occorre prendere una decisione.</p>
+          <h3>Prima di tutto, organizzare</h3>
+          <p>Prima che le informazioni possano supportare le decisioni, hanno bisogno di struttura: fonti coerenti, responsabilità chiare e una comprensione condivisa del significato di ciascun dato.</p>
+          <h3>Rendere le informazioni accessibili</h3>
+          <p>Quando le persone giuste possono trovare le informazioni pertinenti senza dover aspettare qualcun altro, le domande trovano risposta più rapidamente e meno decisioni restano in sospeso.</p>
+          <h3>Ridurre i ritardi e aumentare la visibilità</h3>
+          <p>Automatizzare i report ricorrenti e riunire le informazioni provenienti da sistemi separati offre ai team una visione più chiara e aggiornata della situazione, per agire con fiducia.</p>
+          <a class="link-arrow back-link" href="#latest-title">Torna agli articoli <span class="arrow" aria-hidden="true">&uarr;</span></a>
+        </div>
+      </article>
+
+      <article class="article" id="article-smarter-workflows" aria-labelledby="a3-title">
+        <aside class="article-aside">
+          <span class="sample-badge sample-badge--inline">Articolo di esempio</span>
+          <p class="insight-meta"><span class="cat">Automazione</span><span>Data da confermare</span><span>Lettura di 3 min</span></p>
+        </aside>
+        <div class="article-body">
+          <h2 id="a3-title">Dai processi manuali a flussi di lavoro più intelligenti</h2>
+          <p class="article-lede">Ogni organizzazione ha processi eseguiti sempre allo stesso modo, a mano, più e più volte. È il miglior punto di partenza per l’automazione.</p>
+          <h3>Individuare le inefficienze</h3>
+          <p>Cercate le attività ripetitive, basate su regole e dispendiose in termini di tempo: esaminare documenti con una checklist, trasferire informazioni da un sistema all’altro o compilare lo stesso report ogni settimana.</p>
+          <h3>Standardizzare prima di automatizzare</h3>
+          <p>Un processo che ognuno esegue in modo diverso è difficile da automatizzare. Definire un modo di operare chiaro e costante è ciò che rende affidabile l’automazione.</p>
+          <h3>Automatizzare in modo mirato</h3>
+          <p>L’automazione deve essere utile, non complicata. Partire da attività ben comprese e onerose libera le persone per il lavoro che richiede il loro giudizio, migliorando la produttività complessiva.</p>
+          <a class="link-arrow back-link" href="#latest-title">Torna agli articoli <span class="arrow" aria-hidden="true">&uarr;</span></a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-cta">
+      <div>
+        <p class="eyebrow on-dark">Parliamone</p>
+        <h2 data-split>Pronti a scoprire cosa può fare Logiciel ZRJ per la vostra azienda?</h2>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Richiedi una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-ghost-light" href="contact.html">Contattaci</a>
+      </div>
+    </div>
+    <div class="container footer-main" data-observe>
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home">
+          <img src="../assets/logo-mark.png" alt="" width="42" height="42" loading="lazy">
+          <span class="brand-name">Logiciel ZRJ Inc<small>Intelligenza e automazione</small></span>
+        </a>
+        <p>Al servizio delle organizzazioni attraverso l’intelligenza e l’automazione.</p>
+        <div class="footer-quick">
+          <a class="quick-chip" href="tel:+15144169098"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><small>Chiamaci</small>+1 514-416-9098</span></a>
+          <a class="quick-chip" href="mailto:services@logicielzrj.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Scrivici</small>services@logicielzrj.com</span></a>
+        </div>
+      </div>
+      <nav class="footer-col footer-links" aria-label="Azienda">
+        <h3>Azienda</h3>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Chi siamo</a></li>
+            <li><a href="services.html">Servizi e soluzioni</a></li>
+            <li><a href="projects.html">Progetti</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="insights.html">Approfondimenti</a></li>
+            <li><a href="contact.html">Contattaci</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col footer-office">
+        <h3>Sede centrale</h3>
+        <address>
+          <span class="office-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <span>Montréal, Canada</span>
+        </address>
+        <a class="footer-demo-link" href="contact.html?reason=demo#contact-form">Richiedi una demo <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="footer-col footer-presence">
+        <h3>Presenza globale <span class="presence-count">4 continenti · 7 sedi</span></h3>
+        <div class="presence-grid">
+            <div class="presence-group"><h4>Nord America</h4><ul><li><span class="pc-city">Montréal</span><span class="pc-country">Canada · Sede centrale</span></li><li><span class="pc-city">Gatineau</span><span class="pc-country">Canada</span></li><li><span class="pc-city">Rhode Island</span><span class="pc-country">Stati Uniti</span></li><li><span class="pc-city">Orlando</span><span class="pc-country">Stati Uniti</span></li></ul></div>
+            <div class="presence-group"><h4>Europe</h4><ul><li><span class="pc-city">Marseille</span><span class="pc-country">France</span><a class="pc-contact" href="tel:+33761485100">+33 7 61 48 51 00</a></li></ul></div>
+            <div class="presence-group"><h4>Africa</h4><ul><li><span class="pc-city">Tangeri</span><span class="pc-country">Marocco</span><a class="pc-contact" href="tel:+212624165074">+212 6 24 16 50 74</a></li></ul></div>
+            <div class="presence-group"><h4>Asia</h4><ul><li><span class="pc-city">Hyderabad</span><span class="pc-country">India</span></li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-wordmark" aria-hidden="true">Logiciel ZRJ</div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Logiciel ZRJ Inc. Tutti i diritti riservati.</span>
+      <div class="footer-bottom-actions">
+        <nav class="footer-langs" aria-label="Lingua"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><a href="../insights.html" hreflang="en" lang="en">English</a><a href="../fr/insights.html" hreflang="fr-CA" lang="fr-CA">Français</a><a href="../ar/insights.html" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="../it/insights.html" hreflang="it" lang="it" aria-current="true">Italiano</a><a href="../es/insights.html" hreflang="es" lang="es">Español</a></nav>
+        <a class="footer-top" href="#main">Torna su <span aria-hidden="true">&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Torna su"><svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><circle class="to-top-progress" cx="24" cy="24" r="21"/></svg><span aria-hidden="true">&uarr;</span></a>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

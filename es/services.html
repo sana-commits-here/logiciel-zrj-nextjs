@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Servicios y soluciones | Logiciel ZRJ</title>
+  <meta name="description" content="Controles de cumplimiento automatizados, automatización de flujos de trabajo e integraciones personalizadas: Logiciel ZRJ Inc ayuda a las organizaciones a reemplazar el trabajo manual por una automatización fiable.">
+  <link rel="canonical" href="https://www.logicielzrj.com/es/services.html">
+  <link rel="alternate" hreflang="en" href="https://www.logicielzrj.com/services.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://www.logicielzrj.com/fr/services.html">
+  <link rel="alternate" hreflang="ar" href="https://www.logicielzrj.com/ar/services.html">
+  <link rel="alternate" hreflang="it" href="https://www.logicielzrj.com/it/services.html">
+  <link rel="alternate" hreflang="es" href="https://www.logicielzrj.com/es/services.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.logicielzrj.com/services.html">
+  <meta name="theme-color" content="#1c232b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Logiciel ZRJ Inc">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Servicios y soluciones | Logiciel ZRJ">
+  <meta property="og:description" content="Controles de cumplimiento automatizados, automatización de flujos de trabajo e integraciones personalizadas: Logiciel ZRJ Inc ayuda a las organizaciones a reemplazar el trabajo manual por una automatización fiable.">
+  <meta property="og:url" content="https://www.logicielzrj.com/es/services.html">
+  <meta property="og:image" content="https://www.logicielzrj.com/images/general/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo de Logiciel ZRJ Inc sobre un panel de análisis">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/styles.css">
+  <script>
+    (function () {
+      var html = document.documentElement;
+      html.classList.add("js");
+      var nav = null, reload = false, store = null;
+      try { nav = performance.getEntriesByType("navigation")[0]; reload = !!nav && nav.type === "reload"; } catch (e) {}
+      try { store = window.sessionStorage; } catch (e) {}
+
+      /* Refresh on desktop always lands on the top of the home page (same language). */
+      if (reload && window.matchMedia("(min-width: 1024px) and (pointer: fine)").matches) {
+        if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+        var onHome = /(^|\/)(index\.html)?$/.test(location.pathname);
+        if (!onHome || location.search || location.hash) {
+          try { store && store.setItem("zrj-intro", "1"); } catch (e) {}
+          location.replace("index.html");
+          return;
+        }
+        var toTop = function () { window.scrollTo(0, 0); };
+        toTop();
+        window.addEventListener("load", function () { toTop(); setTimeout(toTop, 60); });
+      }
+
+      /* Intro banner: on opening the site (new visit) and on every refresh. */
+      var show = reload && !window.matchMedia("(max-width: 767px)").matches;
+      try {
+        if (store) {
+          if (!store.getItem("zrj-visited")) show = true;
+          if (store.getItem("zrj-intro")) { show = true; store.removeItem("zrj-intro"); }
+          store.setItem("zrj-visited", "1");
+        } else if (!document.referrer || document.referrer.indexOf(location.host) === -1) {
+          show = true;
+        }
+      } catch (e) {}
+      if (show) html.classList.add("show-intro");
+    })();
+  </script>
+</head>
+<body>
+  <div class="intro" aria-hidden="true">
+    <div class="intro-flash"></div>
+    <div class="intro-inner">
+      <img class="intro-mark" src="../assets/logo-mark.png" alt="" width="84" height="84">
+      <p class="intro-word"><span>Logiciel</span> <span>ZRJ</span></p>
+      <p class="intro-tag">Inteligencia y automatización</p>
+      <span class="intro-bar"><span></span></span>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-group">
+        <span class="topbar-item topbar-hide-sm"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Sede central: Montréal, Canadá</span>
+        <a class="topbar-item" href="tel:+15144169098"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+1 514-416-9098</a>
+      </div>
+      <div class="topbar-group">
+        <a class="topbar-item topbar-hide-sm" href="mailto:services@logicielzrj.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>services@logicielzrj.com</a>
+        <span class="topbar-item topbar-langs"><a href="../services.html" hreflang="en" lang="en">EN</a><a href="../fr/services.html" hreflang="fr-CA" lang="fr-CA">FR</a><a href="../ar/services.html" hreflang="ar" lang="ar" dir="rtl">AR</a><a href="../it/services.html" hreflang="it" lang="it">IT</a><a href="../es/services.html" hreflang="es" lang="es" aria-current="true">ES</a></span>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — inicio">
+        <img src="../assets/logo-mark.png" alt="" width="42" height="42">
+        <span class="brand-name">Logiciel ZRJ Inc<small>Inteligencia y automatización</small></span>
+      </a>
+      <nav aria-label="Principal">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="about.html">Quiénes somos</a></li>
+          <li><a class="nav-link" href="services.html" aria-current="page">Servicios y soluciones</a></li>
+          <li><a class="nav-link" href="projects.html">Proyectos</a></li>
+          <li><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li><a class="nav-link" href="insights.html">Perspectivas</a></li>
+          <li><a class="nav-link" href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <details class="lang-menu"><summary class="lang-switch" aria-label="Idioma: Español"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>ES</span><svg class="lang-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="lang-list"><li><a href="../services.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/services.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="../ar/services.html" hreflang="ar" lang="ar" dir="rtl">العربية</a></li><li><a href="../it/services.html" hreflang="it" lang="it">Italiano</a></li><li><a href="../es/services.html" hreflang="es" lang="es" aria-current="true">Español</a></li></ul></details>
+        <a class="btn btn-primary nav-cta" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir el menú">
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+    <span class="scroll-progress" aria-hidden="true"></span>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menú del sitio" hidden>
+    <div class="container mobile-menu-head">
+      <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — inicio">
+        <img src="../assets/logo-mark.png" alt="" width="42" height="42">
+        <span class="brand-name">Logiciel ZRJ Inc<small>Inteligencia y automatización</small></span>
+      </a>
+      <button class="menu-close" type="button" aria-label="Cerrar el menú"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="container">
+      <nav aria-label="Mobile">
+        <ul class="mobile-links">
+          <li><a href="index.html" style="--i:0">Inicio<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="about.html" style="--i:1">Quiénes somos<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="services.html" aria-current="page" style="--i:2">Servicios y soluciones<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="projects.html" style="--i:3">Proyectos<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="faq.html" style="--i:4">FAQ<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="insights.html" style="--i:5">Perspectivas<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="contact.html" style="--i:6">Contacto<span aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container mobile-menu-foot">
+      <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      <nav class="lang-pills" aria-label="Idioma"><a href="../services.html" hreflang="en" lang="en">English</a><a href="../fr/services.html" hreflang="fr-CA" lang="fr-CA">Français</a><a href="../ar/services.html" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="../it/services.html" hreflang="it" lang="it">Italiano</a><a href="../es/services.html" hreflang="es" lang="es" aria-current="true">Español</a></nav>
+      <div>Sede central · Montréal, Canadá<br><a href="tel:+15144169098">+1 514-416-9098</a> · <a href="mailto:services@logicielzrj.com">services@logicielzrj.com</a></div>
+    </div>
+  </div>
+
+  <main id="main">
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="../images/services/services-hero-800.webp" srcset="../images/services/services-hero-800.webp 800w, ../images/services/services-hero-1200.webp 1200w, ../images/services/services-hero-1600.webp 1600w" sizes="100vw" width="800" height="533" alt="Profesional presentando datos en una gran pantalla mural" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Ruta de navegación"><li><a href="index.html">Inicio</a></li><li aria-current="page">Servicios y soluciones</li></ol>
+        <p class="eyebrow">Servicios y soluciones</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>Menos trabajo manual.</span></span>
+          <span class="line"><span class="text-accent">Procesos más fiables.</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">Ayudamos a las organizaciones a automatizar flujos, integraciones y tareas operativas mediante agentes de IA basados en reglas. Tres servicios, un solo objetivo: que sus datos y procesos trabajen para usted.</p>
+        <nav class="svc-index" aria-label="Servicios en esta página" data-reveal style="--i:3">
+          <a href="#compliance-checks"><span>01</span>Controles de cumplimiento automatizados</a>
+          <a href="#workflow-automation"><span>02</span>Automatización de flujos de trabajo</a>
+          <a href="#custom-integrations"><span>03</span>Integraciones personalizadas</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Nuestros servicios">
+      <div class="container">
+
+        <article class="svc-row" id="compliance-checks" aria-labelledby="svc1-title">
+          <div class="svc-media">
+            <figure data-reveal="mask">
+              <img src="../images/services/compliance-checks-800.webp" srcset="../images/services/compliance-checks-800.webp 800w, ../images/services/compliance-checks-1200.webp 1200w, ../images/services/compliance-checks-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" width="800" height="533" alt="Persona consultando una lista estructurada de documentos en un portátil" loading="lazy" decoding="async">
+            </figure>
+            <span class="svc-bignum" aria-hidden="true">01</span>
+          </div>
+          <div class="svc-copy">
+            <p class="eyebrow" data-reveal>Servicio 01</p>
+            <h2 id="svc1-title" data-split>Controles de cumplimiento automatizados</h2>
+            <p data-reveal>Realice evaluaciones documentales automatizadas basadas en reglas. En lugar de revisar a mano cada política, procedimiento y registro, los documentos se analizan frente a los requisitos que le son aplicables.</p>
+            <div class="svc-blocks">
+              <div class="svc-block" data-reveal style="--i:0">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg></span>
+                <div><h3>El problema</h3><p>Las evaluaciones de cumplimiento exigen leer grandes volúmenes de documentación y buscar manualmente evidencias para cada requisito: un proceso lento y repetitivo.</p></div>
+              </div>
+              <div class="svc-block svc-block--solution" data-reveal style="--i:1">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                <div><h3>La solución</h3><p>Evaluaciones automatizadas basadas en reglas que analizan los documentos, identifican las evidencias pertinentes y ayudan a presentar los hallazgos y las posibles brechas de cumplimiento, con revisión humana de los resultados.</p></div>
+              </div>
+            </div>
+            <div class="btn-row" data-reveal>
+              <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+              <a class="btn btn-outline" href="projects.html">Ver proyectos relacionados</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc-row svc-row--reverse" id="workflow-automation" aria-labelledby="svc2-title">
+          <div class="svc-media">
+            <figure data-reveal="mask">
+              <img src="../images/services/workflow-automation-800.webp" srcset="../images/services/workflow-automation-800.webp 800w, ../images/services/workflow-automation-1200.webp 1200w, ../images/services/workflow-automation-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" width="800" height="534" alt="Ingeniera trabajando en un portátil en un laboratorio de automatización" loading="lazy" decoding="async">
+            </figure>
+            <span class="svc-bignum" aria-hidden="true">02</span>
+          </div>
+          <div class="svc-copy">
+            <p class="eyebrow" data-reveal>Servicio 02</p>
+            <h2 id="svc2-title" data-split>Automatización de flujos de trabajo</h2>
+            <p data-reveal>Automatice los procesos repetitivos con agentes de IA fiables, integraciones e informes programados, para que las tareas operativas recurrentes se ejecuten de forma constante sin tener que gestionarse a mano cada vez.</p>
+            <div class="svc-blocks">
+              <div class="svc-block" data-reveal style="--i:0">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg></span>
+                <div><h3>El problema</h3><p>Las tareas repetitivas, las actualizaciones de hojas de cálculo y los informes compilados manualmente consumen tiempo y dependen de la memoria de cada persona.</p></div>
+              </div>
+              <div class="svc-block svc-block--solution" data-reveal style="--i:1">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                <div><h3>La solución</h3><p>Agentes de IA basados en reglas que automatizan flujos y tareas operativas, combinados con integraciones e informes programados que mantienen la información en movimiento.</p></div>
+              </div>
+            </div>
+            <div class="btn-row" data-reveal>
+              <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="svc-row" id="custom-integrations" aria-labelledby="svc3-title">
+          <div class="svc-media">
+            <figure data-reveal="mask">
+              <img src="../images/services/custom-integrations-800.webp" srcset="../images/services/custom-integrations-800.webp 800w, ../images/services/custom-integrations-1200.webp 1200w, ../images/services/custom-integrations-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" width="800" height="534" alt="Dos profesionales de TI con una tableta en una sala de servidores" loading="lazy" decoding="async">
+            </figure>
+            <span class="svc-bignum" aria-hidden="true">03</span>
+          </div>
+          <div class="svc-copy">
+            <p class="eyebrow" data-reveal>Servicio 03</p>
+            <h2 id="svc3-title" data-split>Integraciones personalizadas</h2>
+            <p data-reveal>Conecte sistemas SIEM, herramientas de gestión de tickets y plataformas en la nube para centralizar sus flujos de seguridad.</p>
+            <div class="svc-blocks">
+              <div class="svc-block" data-reveal style="--i:0">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg></span>
+                <div><h3>El problema</h3><p>Cuando las herramientas de seguridad, los tickets y las plataformas en la nube están desconectados, la información se fragmenta y los equipos tienen que pasar de un sistema a otro para obtener una visión de conjunto.</p></div>
+              </div>
+              <div class="svc-block svc-block--solution" data-reveal style="--i:1">
+                <span class="svc-block-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                <div><h3>La solución</h3><p>Integraciones personalizadas que conectan estos sistemas para centralizar los flujos de seguridad en un solo lugar.</p></div>
+              </div>
+            </div>
+            <div class="btn-row" data-reveal>
+              <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section section--muted" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>Un enfoque coherente</p>
+          <h2 id="approach-title" data-split>De la información dispersa a decisiones claras</h2>
+        </div>
+        <div class="approach">
+          <div class="approach-step" data-observe style="--i:0">
+            <span class="step-num">01 · Conectar</span>
+            <h3>Reunir la información</h3>
+            <p>Las integraciones personalizadas conectan los sistemas que sus equipos ya utilizan.</p>
+          </div>
+          <div class="approach-step" data-observe style="--i:1">
+            <span class="step-num">02 · Automatizar</span>
+            <h3>Eliminar el trabajo repetitivo</h3>
+            <p>Los agentes de IA y los informes programados se encargan de las tareas y evaluaciones recurrentes.</p>
+          </div>
+          <div class="approach-step" data-observe style="--i:2">
+            <span class="step-num">03 · Decidir</span>
+            <h3>Revisar con confianza</h3>
+            <p>Las personas revisan los hallazgos y actúan a partir de información más clara y mejor organizada.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="cta-band-bg" aria-hidden="true">
+        <img src="../images/general/cta-meeting-800.webp" srcset="../images/general/cta-meeting-800.webp 800w, ../images/general/cta-meeting-1200.webp 1200w, ../images/general/cta-meeting-1600.webp 1600w" sizes="100vw" width="800" height="533" alt="" loading="lazy" decoding="async">
+        <video class="live-video" muted loop playsinline preload="none" data-src-sm="../images/video/meeting-m.mp4" data-src-lg="../images/video/meeting-1280.mp4" aria-hidden="true"></video>
+      </div>
+      <div class="container">
+        <div>
+          <p class="eyebrow on-dark" data-reveal>Véalo en acción</p>
+          <h2 id="cta-title" data-split>Descubra qué servicio se adapta a su organización.</h2>
+          <p data-reveal>Cuéntenos qué proceso desea mejorar y le mostraremos lo que es posible.</p>
+        </div>
+        <div class="btn-row" data-reveal>
+          <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Solicitar una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main" data-observe>
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — inicio">
+          <img src="../assets/logo-mark.png" alt="" width="42" height="42" loading="lazy">
+          <span class="brand-name">Logiciel ZRJ Inc<small>Inteligencia y automatización</small></span>
+        </a>
+        <p>Impulsamos a las organizaciones mediante la inteligencia y la automatización.</p>
+        <div class="footer-quick">
+          <a class="quick-chip" href="tel:+15144169098"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><small>Llámenos</small>+1 514-416-9098</span></a>
+          <a class="quick-chip" href="mailto:services@logicielzrj.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Escríbanos</small>services@logicielzrj.com</span></a>
+        </div>
+      </div>
+      <nav class="footer-col footer-links" aria-label="Empresa">
+        <h3>Empresa</h3>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Quiénes somos</a></li>
+            <li><a href="services.html">Servicios y soluciones</a></li>
+            <li><a href="projects.html">Proyectos</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="insights.html">Perspectivas</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col footer-office">
+        <h3>Sede central</h3>
+        <address>
+          <span class="office-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <span>Montréal, Canadá</span>
+        </address>
+        <a class="footer-demo-link" href="contact.html?reason=demo#contact-form">Solicitar una demo <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="footer-col footer-presence">
+        <h3>Presencia global <span class="presence-count">4 continentes · 7 ubicaciones</span></h3>
+        <div class="presence-grid">
+            <div class="presence-group"><h4>América del Norte</h4><ul><li><span class="pc-city">Montréal</span><span class="pc-country">Canadá · Sede central</span></li><li><span class="pc-city">Gatineau</span><span class="pc-country">Canadá</span></li><li><span class="pc-city">Rhode Island</span><span class="pc-country">Estados Unidos</span></li><li><span class="pc-city">Orlando</span><span class="pc-country">Estados Unidos</span></li></ul></div>
+            <div class="presence-group"><h4>Europe</h4><ul><li><span class="pc-city">Marseille</span><span class="pc-country">Francia</span><a class="pc-contact" href="tel:+33761485100">+33 7 61 48 51 00</a></li></ul></div>
+            <div class="presence-group"><h4>África</h4><ul><li><span class="pc-city">Tánger</span><span class="pc-country">Marruecos</span><a class="pc-contact" href="tel:+212624165074">+212 6 24 16 50 74</a></li></ul></div>
+            <div class="presence-group"><h4>Asia</h4><ul><li><span class="pc-city">Hyderabad</span><span class="pc-country">India</span></li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-wordmark" aria-hidden="true">Logiciel ZRJ</div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Logiciel ZRJ Inc. Todos los derechos reservados.</span>
+      <div class="footer-bottom-actions">
+        <nav class="footer-langs" aria-label="Idioma"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><a href="../services.html" hreflang="en" lang="en">English</a><a href="../fr/services.html" hreflang="fr-CA" lang="fr-CA">Français</a><a href="../ar/services.html" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="../it/services.html" hreflang="it" lang="it">Italiano</a><a href="../es/services.html" hreflang="es" lang="es" aria-current="true">Español</a></nav>
+        <a class="footer-top" href="#main">Volver arriba <span aria-hidden="true">&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Volver arriba"><svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><circle class="to-top-progress" cx="24" cy="24" r="21"/></svg><span aria-hidden="true">&uarr;</span></a>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

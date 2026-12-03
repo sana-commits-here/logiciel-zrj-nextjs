@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ | Logiciel ZRJ</title>
+  <meta name="description" content="Frequently asked questions about Logiciel ZRJ Inc: automated compliance checks, workflow automation, custom integrations and how to request a demo.">
+  <link rel="canonical" href="https://www.logicielzrj.com/faq.html">
+  <link rel="alternate" hreflang="en" href="https://www.logicielzrj.com/faq.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://www.logicielzrj.com/fr/faq.html">
+  <link rel="alternate" hreflang="ar" href="https://www.logicielzrj.com/ar/faq.html">
+  <link rel="alternate" hreflang="it" href="https://www.logicielzrj.com/it/faq.html">
+  <link rel="alternate" hreflang="es" href="https://www.logicielzrj.com/es/faq.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.logicielzrj.com/faq.html">
+  <meta name="theme-color" content="#1c232b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Logiciel ZRJ Inc">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:title" content="FAQ | Logiciel ZRJ">
+  <meta property="og:description" content="Frequently asked questions about Logiciel ZRJ Inc: automated compliance checks, workflow automation, custom integrations and how to request a demo.">
+  <meta property="og:url" content="https://www.logicielzrj.com/faq.html">
+  <meta property="og:image" content="https://www.logicielzrj.com/images/general/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logiciel ZRJ Inc logo over an analytics dashboard">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function () {
+      var html = document.documentElement;
+      html.classList.add("js");
+      var nav = null, reload = false, store = null;
+      try { nav = performance.getEntriesByType("navigation")[0]; reload = !!nav && nav.type === "reload"; } catch (e) {}
+      try { store = window.sessionStorage; } catch (e) {}
+
+      /* Refresh on desktop always lands on the top of the home page (same language). */
+      if (reload && window.matchMedia("(min-width: 1024px) and (pointer: fine)").matches) {
+        if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+        var onHome = /(^|\/)(index\.html)?$/.test(location.pathname);
+        if (!onHome || location.search || location.hash) {
+          try { store && store.setItem("zrj-intro", "1"); } catch (e) {}
+          location.replace("index.html");
+          return;
+        }
+        var toTop = function () { window.scrollTo(0, 0); };
+        toTop();
+        window.addEventListener("load", function () { toTop(); setTimeout(toTop, 60); });
+      }
+
+      /* Intro banner: on opening the site (new visit) and on every refresh. */
+      var show = reload && !window.matchMedia("(max-width: 767px)").matches;
+      try {
+        if (store) {
+          if (!store.getItem("zrj-visited")) show = true;
+          if (store.getItem("zrj-intro")) { show = true; store.removeItem("zrj-intro"); }
+          store.setItem("zrj-visited", "1");
+        } else if (!document.referrer || document.referrer.indexOf(location.host) === -1) {
+          show = true;
+        }
+      } catch (e) {}
+      if (show) html.classList.add("show-intro");
+    })();
+  </script>
+</head>
+<body>
+  <div class="intro" aria-hidden="true">
+    <div class="intro-flash"></div>
+    <div class="intro-inner">
+      <img class="intro-mark" src="assets/logo-mark.png" alt="" width="84" height="84">
+      <p class="intro-word"><span>Logiciel</span> <span>ZRJ</span></p>
+      <p class="intro-tag">Intelligence &amp; Automation</p>
+      <span class="intro-bar"><span></span></span>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-group">
+        <span class="topbar-item topbar-hide-sm"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Head Office: Montréal, Canada</span>
+        <a class="topbar-item" href="tel:+15144169098"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+1 514-416-9098</a>
+      </div>
+      <div class="topbar-group">
+        <a class="topbar-item topbar-hide-sm" href="mailto:services@logicielzrj.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>services@logicielzrj.com</a>
+        <span class="topbar-item topbar-langs"><a href="faq.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="fr/faq.html" hreflang="fr-CA" lang="fr-CA">FR</a><a href="ar/faq.html" hreflang="ar" lang="ar" dir="rtl">AR</a><a href="it/faq.html" hreflang="it" lang="it">IT</a><a href="es/faq.html" hreflang="es" lang="es">ES</a></span>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home">
+        <img src="assets/logo-mark.png" alt="" width="42" height="42">
+        <span class="brand-name">Logiciel ZRJ Inc<small>Intelligence &amp; Automation</small></span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About Us</a></li>
+          <li><a class="nav-link" href="services.html">Services &amp; Solutions</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="faq.html" aria-current="page">FAQ</a></li>
+          <li><a class="nav-link" href="insights.html">Insights</a></li>
+          <li><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <details class="lang-menu"><summary class="lang-switch" aria-label="Language: English"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>EN</span><svg class="lang-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="lang-list"><li><a href="faq.html" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="fr/faq.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="ar/faq.html" hreflang="ar" lang="ar" dir="rtl">العربية</a></li><li><a href="it/faq.html" hreflang="it" lang="it">Italiano</a></li><li><a href="es/faq.html" hreflang="es" lang="es">Español</a></li></ul></details>
+        <a class="btn btn-primary nav-cta" href="contact.html?reason=demo#contact-form">Request a Demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+    <span class="scroll-progress" aria-hidden="true"></span>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+    <div class="container mobile-menu-head">
+      <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home">
+        <img src="assets/logo-mark.png" alt="" width="42" height="42">
+        <span class="brand-name">Logiciel ZRJ Inc<small>Intelligence &amp; Automation</small></span>
+      </a>
+      <button class="menu-close" type="button" aria-label="Close menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="container">
+      <nav aria-label="Mobile">
+        <ul class="mobile-links">
+          <li><a href="index.html" style="--i:0">Home<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="about.html" style="--i:1">About Us<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="services.html" style="--i:2">Services &amp; Solutions<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="projects.html" style="--i:3">Projects<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="faq.html" aria-current="page" style="--i:4">FAQ<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="insights.html" style="--i:5">Insights<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="contact.html" style="--i:6">Contact Us<span aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container mobile-menu-foot">
+      <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Request a Demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      <nav class="lang-pills" aria-label="Language"><a href="faq.html" hreflang="en" lang="en" aria-current="true">English</a><a href="fr/faq.html" hreflang="fr-CA" lang="fr-CA">Français</a><a href="ar/faq.html" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="it/faq.html" hreflang="it" lang="it">Italiano</a><a href="es/faq.html" hreflang="es" lang="es">Español</a></nav>
+      <div>Head Office · Montréal, Canada<br><a href="tel:+15144169098">+1 514-416-9098</a> · <a href="mailto:services@logicielzrj.com">services@logicielzrj.com</a></div>
+    </div>
+  </div>
+
+  <main id="main">
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="images/general/team-collaboration-800.webp" srcset="images/general/team-collaboration-800.webp 800w, images/general/team-collaboration-1200.webp 1200w, images/general/team-collaboration-1600.webp 1600w" sizes="100vw" width="800" height="533" alt="Two colleagues reviewing work together on a laptop" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">FAQ</li></ol>
+        <p class="eyebrow">FAQ</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>Questions, answered.</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">Everything you need to know about how Logiciel ZRJ works with organizations, and how to get started.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div class="faq-aside">
+          <p class="eyebrow" data-reveal>Frequently asked</p>
+          <h2 id="faq-title" data-split>Common questions</h2>
+          <p class="lead" data-reveal>Can't find what you're looking for? Our team is happy to help.</p>
+          <div class="btn-row" data-reveal>
+            <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Request a Demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn-outline" href="contact.html">Contact Us</a>
+          </div>
+          <!-- EDITABLE PLACEHOLDER CONTENT: replace these FAQs with client-approved answers, then remove this notice. -->
+          <p class="notice" data-reveal><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>These answers are placeholder content pending review and approval by Logiciel ZRJ.</span></p>
+        </div>
+
+        <!-- EDITABLE PLACEHOLDER FAQ LIST -->
+        <ol class="faq-list" data-observe>
+          <li class="faq-item is-open">
+            <h3 class="faq-q">
+              <button class="faq-trigger" type="button" aria-expanded="true" aria-controls="faq-a1" id="faq-q1">
+                <span class="faq-num">01</span><span>What does Logiciel ZRJ help businesses with?</span><span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <div class="faq-panel-inner"><div class="faq-answer">
+                <p>We help organizations reduce manual work through intelligence and automation. Our services cover automated compliance checks on documents, workflow automation with AI agents and scheduled reports, and custom integrations that connect systems such as SIEMs, ticketing tools and cloud platforms.</p>
+              </div></div>
+            </div>
+          </li>
+          <li class="faq-item">
+            <h3 class="faq-q">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+                <span class="faq-num">02</span><span>How does the process begin?</span><span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a2" role="region" aria-labelledby="faq-q2">
+              <div class="faq-panel-inner"><div class="faq-answer">
+                <p>It starts with a conversation. <a href="contact.html?reason=demo#contact-form">Request a demo</a> or contact us, tell us about the process or challenge you want to improve, and we'll discuss how our solutions could apply to it.</p>
+              </div></div>
+            </div>
+          </li>
+          <li class="faq-item">
+            <h3 class="faq-q">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+                <span class="faq-num">03</span><span>Can solutions be adapted to our existing workflows?</span><span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a3" role="region" aria-labelledby="faq-q3">
+              <div class="faq-panel-inner"><div class="faq-answer">
+                <p>Our approach is to design solutions around the requirements of each organization and industry rather than forcing a one-size-fits-all process. The best fit for your workflows is something we would explore together during an initial discussion.</p>
+              </div></div>
+            </div>
+          </li>
+          <li class="faq-item">
+            <h3 class="faq-q">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+                <span class="faq-num">04</span><span>How does Logiciel ZRJ help reduce manual work?</span><span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a4" role="region" aria-labelledby="faq-q4">
+              <div class="faq-panel-inner"><div class="faq-answer">
+                <p>By automating repetitive tasks such as rule-based document assessments, recurring operational steps and scheduled reporting. In our compliance projects, for example, documents are analyzed automatically to identify relevant evidence, while reviewers stay in control of validating the findings.</p>
+              </div></div>
+            </div>
+          </li>
+          <li class="faq-item">
+            <h3 class="faq-q">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+                <span class="faq-num">05</span><span>Can the solution work with our existing business data?</span><span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a5" role="region" aria-labelledby="faq-q5">
+              <div class="faq-panel-inner"><div class="faq-answer">
+                <p>Working with the documents and systems organizations already have is central to what we do, through document analysis and custom integrations. Which specific data sources and systems are involved depends on your environment and is best confirmed in a direct conversation.</p>
+              </div></div>
+            </div>
+          </li>
+          <li class="faq-item">
+            <h3 class="faq-q">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+                <span class="faq-num">06</span><span>How long does implementation typically take?</span><span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a6" role="region" aria-labelledby="faq-q6">
+              <div class="faq-panel-inner"><div class="faq-answer">
+                <p>Timelines depend on the scope of the process, the systems involved and your organization's requirements. We'll be able to give a realistic picture once we understand your needs.</p>
+              </div></div>
+            </div>
+          </li>
+          <li class="faq-item">
+            <h3 class="faq-q">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">
+                <span class="faq-num">07</span><span>Can we request a demonstration?</span><span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a7" role="region" aria-labelledby="faq-q7">
+              <div class="faq-panel-inner"><div class="faq-answer">
+                <p>Yes. Use the <a href="contact.html?reason=demo#contact-form">Request a Demo</a> form, call our head office at <a href="tel:+15144169098">+1 514-416-9098</a>, or email <a href="mailto:services@logicielzrj.com">services@logicielzrj.com</a>.</p>
+              </div></div>
+            </div>
+          </li>
+          <li class="faq-item">
+            <h3 class="faq-q">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-a8" id="faq-q8">
+                <span class="faq-num">08</span><span>Which types of organizations can benefit?</span><span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a8" role="region" aria-labelledby="faq-q8">
+              <div class="faq-panel-inner"><div class="faq-answer">
+                <p>Any organization that spends significant time on manual checks, repetitive processes or disconnected systems. Our solutions so far cover automotive quality management (Autoxia), legal work for judges, lawyers and paralegals (Judixia), and healthcare certification, patient files and insurance (Santixia).</p>
+              </div></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-cta">
+      <div>
+        <p class="eyebrow on-dark">Let’s talk</p>
+        <h2 data-split>Ready to see what Logiciel ZRJ can do for your business?</h2>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Request a Demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-ghost-light" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="container footer-main" data-observe>
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home">
+          <img src="assets/logo-mark.png" alt="" width="42" height="42" loading="lazy">
+          <span class="brand-name">Logiciel ZRJ Inc<small>Intelligence &amp; Automation</small></span>
+        </a>
+        <p>Empowering organizations through Intelligence and Automation.</p>
+        <div class="footer-quick">
+          <a class="quick-chip" href="tel:+15144169098"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><small>Call us</small>+1 514-416-9098</span></a>
+          <a class="quick-chip" href="mailto:services@logicielzrj.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Email us</small>services@logicielzrj.com</span></a>
+        </div>
+      </div>
+      <nav class="footer-col footer-links" aria-label="Company">
+        <h3>Company</h3>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services &amp; Solutions</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col footer-office">
+        <h3>Head Office</h3>
+        <address>
+          <span class="office-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <span>Montréal, Canada</span>
+        </address>
+        <a class="footer-demo-link" href="contact.html?reason=demo#contact-form">Request a Demo <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="footer-col footer-presence">
+        <h3>Global presence <span class="presence-count">4 continents · 7 locations</span></h3>
+        <div class="presence-grid">
+            <div class="presence-group"><h4>North America</h4><ul><li><span class="pc-city">Montréal</span><span class="pc-country">Canada · Head Office</span></li><li><span class="pc-city">Gatineau</span><span class="pc-country">Canada</span></li><li><span class="pc-city">Rhode Island</span><span class="pc-country">United States</span></li><li><span class="pc-city">Orlando</span><span class="pc-country">United States</span></li></ul></div>
+            <div class="presence-group"><h4>Europe</h4><ul><li><span class="pc-city">Marseille</span><span class="pc-country">France</span><a class="pc-contact" href="tel:+33761485100">+33 7 61 48 51 00</a></li></ul></div>
+            <div class="presence-group"><h4>Africa</h4><ul><li><span class="pc-city">Tangier</span><span class="pc-country">Morocco</span><a class="pc-contact" href="tel:+212624165074">+212 6 24 16 50 74</a></li></ul></div>
+            <div class="presence-group"><h4>Asia</h4><ul><li><span class="pc-city">Hyderabad</span><span class="pc-country">India</span></li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-wordmark" aria-hidden="true">Logiciel ZRJ</div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year>2026</span> Logiciel ZRJ Inc. All rights reserved.</span>
+      <div class="footer-bottom-actions">
+        <nav class="footer-langs" aria-label="Language"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><a href="faq.html" hreflang="en" lang="en" aria-current="true">English</a><a href="fr/faq.html" hreflang="fr-CA" lang="fr-CA">Français</a><a href="ar/faq.html" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="it/faq.html" hreflang="it" lang="it">Italiano</a><a href="es/faq.html" hreflang="es" lang="es">Español</a></nav>
+        <a class="footer-top" href="#main">Back to top <span aria-hidden="true">&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Back to top"><svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><circle class="to-top-progress" cx="24" cy="24" r="21"/></svg><span aria-hidden="true">&uarr;</span></a>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/faq.js" defer></script>
+</body>
+</html>

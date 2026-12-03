@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Progetti | Logiciel ZRJ</title>
+  <meta name="description" content="Autoxia, Judixia e Santixia: soluzioni di IA di Logiciel ZRJ Inc per la qualità automotive (IATF 16949), il diritto, la sanità e le assicurazioni.">
+  <link rel="canonical" href="https://www.logicielzrj.com/it/projects.html">
+  <link rel="alternate" hreflang="en" href="https://www.logicielzrj.com/projects.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://www.logicielzrj.com/fr/projects.html">
+  <link rel="alternate" hreflang="ar" href="https://www.logicielzrj.com/ar/projects.html">
+  <link rel="alternate" hreflang="it" href="https://www.logicielzrj.com/it/projects.html">
+  <link rel="alternate" hreflang="es" href="https://www.logicielzrj.com/es/projects.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.logicielzrj.com/projects.html">
+  <meta name="theme-color" content="#1c232b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Logiciel ZRJ Inc">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Progetti | Logiciel ZRJ">
+  <meta property="og:description" content="Autoxia, Judixia e Santixia: soluzioni di IA di Logiciel ZRJ Inc per la qualità automotive (IATF 16949), il diritto, la sanità e le assicurazioni.">
+  <meta property="og:url" content="https://www.logicielzrj.com/it/projects.html">
+  <meta property="og:image" content="https://www.logicielzrj.com/images/general/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo di Logiciel ZRJ Inc su una dashboard analitica">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/styles.css">
+  <script>
+    (function () {
+      var html = document.documentElement;
+      html.classList.add("js");
+      var nav = null, reload = false, store = null;
+      try { nav = performance.getEntriesByType("navigation")[0]; reload = !!nav && nav.type === "reload"; } catch (e) {}
+      try { store = window.sessionStorage; } catch (e) {}
+
+      /* Refresh on desktop always lands on the top of the home page (same language). */
+      if (reload && window.matchMedia("(min-width: 1024px) and (pointer: fine)").matches) {
+        if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+        var onHome = /(^|\/)(index\.html)?$/.test(location.pathname);
+        if (!onHome || location.search || location.hash) {
+          try { store && store.setItem("zrj-intro", "1"); } catch (e) {}
+          location.replace("index.html");
+          return;
+        }
+        var toTop = function () { window.scrollTo(0, 0); };
+        toTop();
+        window.addEventListener("load", function () { toTop(); setTimeout(toTop, 60); });
+      }
+
+      /* Intro banner: on opening the site (new visit) and on every refresh. */
+      var show = reload && !window.matchMedia("(max-width: 767px)").matches;
+      try {
+        if (store) {
+          if (!store.getItem("zrj-visited")) show = true;
+          if (store.getItem("zrj-intro")) { show = true; store.removeItem("zrj-intro"); }
+          store.setItem("zrj-visited", "1");
+        } else if (!document.referrer || document.referrer.indexOf(location.host) === -1) {
+          show = true;
+        }
+      } catch (e) {}
+      if (show) html.classList.add("show-intro");
+    })();
+  </script>
+</head>
+<body>
+  <div class="intro" aria-hidden="true">
+    <div class="intro-flash"></div>
+    <div class="intro-inner">
+      <img class="intro-mark" src="../assets/logo-mark.png" alt="" width="84" height="84">
+      <p class="intro-word"><span>Logiciel</span> <span>ZRJ</span></p>
+      <p class="intro-tag">Intelligenza e automazione</p>
+      <span class="intro-bar"><span></span></span>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-group">
+        <span class="topbar-item topbar-hide-sm"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Sede centrale: Montréal, Canada</span>
+        <a class="topbar-item" href="tel:+15144169098"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+1 514-416-9098</a>
+      </div>
+      <div class="topbar-group">
+        <a class="topbar-item topbar-hide-sm" href="mailto:services@logicielzrj.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>services@logicielzrj.com</a>
+        <span class="topbar-item topbar-langs"><a href="../projects.html" hreflang="en" lang="en">EN</a><a href="../fr/projects.html" hreflang="fr-CA" lang="fr-CA">FR</a><a href="../ar/projects.html" hreflang="ar" lang="ar" dir="rtl">AR</a><a href="../it/projects.html" hreflang="it" lang="it" aria-current="true">IT</a><a href="../es/projects.html" hreflang="es" lang="es">ES</a></span>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home page">
+        <img src="../assets/logo-mark.png" alt="" width="42" height="42">
+        <span class="brand-name">Logiciel ZRJ Inc<small>Intelligenza e automazione</small></span>
+      </a>
+      <nav aria-label="Principale">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">Chi siamo</a></li>
+          <li><a class="nav-link" href="services.html">Servizi e soluzioni</a></li>
+          <li><a class="nav-link" href="projects.html" aria-current="page">Progetti</a></li>
+          <li><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li><a class="nav-link" href="insights.html">Approfondimenti</a></li>
+          <li><a class="nav-link" href="contact.html">Contattaci</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <details class="lang-menu"><summary class="lang-switch" aria-label="Lingua: Italiano"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>IT</span><svg class="lang-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="lang-list"><li><a href="../projects.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/projects.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="../ar/projects.html" hreflang="ar" lang="ar" dir="rtl">العربية</a></li><li><a href="../it/projects.html" hreflang="it" lang="it" aria-current="true">Italiano</a></li><li><a href="../es/projects.html" hreflang="es" lang="es">Español</a></li></ul></details>
+        <a class="btn btn-primary nav-cta" href="contact.html?reason=demo#contact-form">Richiedi una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Apri il menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+    <span class="scroll-progress" aria-hidden="true"></span>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu del sito" hidden>
+    <div class="container mobile-menu-head">
+      <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home page">
+        <img src="../assets/logo-mark.png" alt="" width="42" height="42">
+        <span class="brand-name">Logiciel ZRJ Inc<small>Intelligenza e automazione</small></span>
+      </a>
+      <button class="menu-close" type="button" aria-label="Chiudi il menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="container">
+      <nav aria-label="Mobile">
+        <ul class="mobile-links">
+          <li><a href="index.html" style="--i:0">Home<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="about.html" style="--i:1">Chi siamo<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="services.html" style="--i:2">Servizi e soluzioni<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="projects.html" aria-current="page" style="--i:3">Progetti<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="faq.html" style="--i:4">FAQ<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="insights.html" style="--i:5">Approfondimenti<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="contact.html" style="--i:6">Contattaci<span aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container mobile-menu-foot">
+      <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Richiedi una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      <nav class="lang-pills" aria-label="Lingua"><a href="../projects.html" hreflang="en" lang="en">English</a><a href="../fr/projects.html" hreflang="fr-CA" lang="fr-CA">Français</a><a href="../ar/projects.html" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="../it/projects.html" hreflang="it" lang="it" aria-current="true">Italiano</a><a href="../es/projects.html" hreflang="es" lang="es">Español</a></nav>
+      <div>Sede centrale · Montréal, Canada<br><a href="tel:+15144169098">+1 514-416-9098</a> · <a href="mailto:services@logicielzrj.com">services@logicielzrj.com</a></div>
+    </div>
+  </div>
+
+  <main id="main">
+<section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="../images/projects/quality-dashboard-800.webp" srcset="../images/projects/quality-dashboard-800.webp 800w, ../images/projects/quality-dashboard-1200.webp 1200w, ../images/projects/quality-dashboard-1600.webp 1600w" sizes="100vw" width="800" height="576" alt="Schermo che mostra un punteggio di qualità e indicatori di prestazione" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Percorso di navigazione"><li><a href="index.html">Home</a></li><li aria-current="page">Progetti</li></ol>
+        <p class="eyebrow">Portfolio di progetti</p>
+        <h1 id="page-title" class="reveal-lines">
+          <span class="line"><span>I nostri progetti</span></span>
+        </h1>
+        <p class="lead" data-reveal style="--i:2">Scoprite le nostre soluzioni di IA. Ognuna è un prodotto a sé, pensato per il proprio ambito: qualità automotive, diritto, sanità e assicurazioni.</p>
+        <nav class="svc-index" aria-label="Progetti in questa pagina" data-reveal style="--i:3">
+          <a href="#autoxia"><span>01</span>AUTOXIA</a>
+          <a href="#judixia"><span>02</span>JUDIXIA</a>
+          <a href="#santixia"><span>03</span>SANTIXIA</a>
+        </nav>
+      </div>
+    </section>
+
+    <nav class="project-rail" aria-label="Avanzamento dei progetti">
+      <a href="#autoxia"><span class="rail-num">01</span><span class="rail-name">AUTOXIA</span><span class="rail-track"><span class="rail-fill"></span></span></a>
+      <a href="#judixia"><span class="rail-num">02</span><span class="rail-name">JUDIXIA</span><span class="rail-track"><span class="rail-fill"></span></span></a>
+      <a href="#santixia"><span class="rail-num">03</span><span class="rail-name">SANTIXIA</span><span class="rail-track"><span class="rail-fill"></span></span></a>
+    </nav>
+
+    <!-- ===== PROGETTO 01 — AUTOXIA ===== -->
+    <article class="project-chapter proj-a" id="autoxia" aria-labelledby="p1-title">
+      <div class="container">
+        <header class="chapter-head">
+          <span class="chapter-num" data-reveal="fade" aria-hidden="true">01</span>
+          <div class="chapter-tags" data-reveal style="--i:1">
+            <span class="chip chip--accent">Qualità automotive</span>
+            <span class="chip chip--status">Programma di installazione Windows generato · Convalida in corso</span>
+          </div>
+          <h2 id="p1-title" class="reveal-lines"><span class="line"><span>AUTOXIA</span></span></h2>
+          <p class="chapter-sub" data-reveal style="--i:2">Sistema di gestione della qualità assistito dall’IA</p>
+        </header>
+
+        <div class="comp-a">
+          <figure class="comp-media mask-reveal" data-reveal="mask">
+            <img data-parallax="0.05" src="../images/projects/autoxia-1600.webp" srcset="../images/projects/autoxia-800.webp 800w, ../images/projects/autoxia-1200.webp 1200w, ../images/projects/autoxia-1600.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Dacia Jogger grigia e altri modelli Dacia allo stand Dacia del Salone dell’auto di Ginevra 2024" loading="lazy" decoding="async">
+          </figure>
+          <div class="comp-body">
+            <div class="brief">
+              <p class="brief-lede" data-reveal>Un’applicazione desktop intelligente per la gestione della qualità e la valutazione della conformità ai requisiti IATF 16949.</p>
+              <p data-reveal>Autoxia è un’applicazione desktop intelligente progettata per semplificare e automatizzare la gestione della qualità e la valutazione della conformità secondo i requisiti del sistema di gestione della qualità automotive IATF 16949.</p>
+              <p data-reveal>Combina intelligenza artificiale, elaborazione del linguaggio naturale (NLP) e generazione aumentata dal recupero (RAG) per analizzare i documenti di gestione della qualità, individuare le evidenze pertinenti e valutare la conformità ai requisiti di qualità definiti.</p>
+              <div class="objective" data-reveal>
+                <h3>Obiettivo</h3>
+                <p>Ridurre lo sforzo manuale nelle valutazioni della gestione della qualità, migliorare l’individuazione delle evidenze e aiutare le organizzazioni a valutare il proprio sistema di gestione della qualità in modo più efficiente.</p>
+              </div>
+            </div>
+            <div>
+              <details class="features" data-reveal open><summary class="feature-title">Funzionalità principali<span class="features-count" aria-hidden="true">6</span></summary>
+              <ul class="feature-list">
+                <li data-reveal style="--i:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Analisi documentale con l’IA:</strong> analizza i documenti di gestione della qualità caricati.</span></li>
+                <li data-reveal style="--i:1"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Valutazione della conformità:</strong> valuta le evidenze rispetto ai requisiti IATF 16949.</span></li>
+                <li data-reveal style="--i:2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Ricerca semantica:</strong> trova le informazioni pertinenti grazie a una corrispondenza di similarità basata sull’IA.</span></li>
+                <li data-reveal style="--i:3"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Individuazione delle evidenze:</strong> associa il contenuto dei documenti ai requisiti di qualità applicabili.</span></li>
+                <li data-reveal style="--i:4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Report automatizzati:</strong> aiuta a presentare i rilievi della valutazione e le potenziali non conformità.</span></li>
+                <li data-reveal style="--i:5"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Applicazione desktop:</strong> progettata per l’installazione su Windows.</span></li>
+              </ul></details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ===== PROGETTO 02 — JUDIXIA ===== -->
+    <article class="project-chapter project-chapter--dark proj-b" id="judixia" aria-labelledby="p2-title">
+      <div class="container comp-b">
+        <div>
+          <header class="chapter-head">
+            <span class="chapter-num" data-reveal="fade" aria-hidden="true">02</span>
+            <div class="chapter-tags" data-reveal style="--i:1">
+              <span class="chip chip--accent">Intelligenza giuridica</span>
+            </div>
+            <h2 id="p2-title" class="reveal-lines"><span class="line"><span>JUDIXIA</span></span></h2>
+            <p class="chapter-sub" data-reveal style="--i:2">Assistente giuridico basato sull’IA per giudici, avvocati e paralegali</p>
+          </header>
+          <div class="brief">
+            <p class="brief-lede" data-reveal>Una piattaforma giuridica basata sull’IA che collega i fatti di una causa alle norme e alla giurisprudenza applicabili, quindi formula un parere e una proposta di sentenza motivata.</p>
+            <p data-reveal>Judixia è una soluzione giuridica basata sull’IA che affianca giudici, avvocati e paralegali. Analizza i fascicoli, individua le leggi e i regolamenti applicabili, trova casi precedenti simili e produce un parere legale e una proposta di sentenza motivata.</p>
+            <p data-reveal>Utilizza intelligenza artificiale, elaborazione del linguaggio naturale (NLP) e generazione aumentata dal recupero (RAG) per leggere i documenti giuridici, estrarne i fatti e le questioni principali e ricondurre ogni conclusione alle disposizioni di legge e ai precedenti che la sostengono.</p>
+            <details class="features" data-reveal open><summary class="feature-title">Funzionalità principali<span class="features-count" aria-hidden="true">6</span></summary>
+            <ul class="feature-list">
+              <li data-reveal style="--i:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Analisi del fascicolo:</strong> legge atti, contratti, prove e altri documenti di causa in formato PDF, DOCX e TXT.</span></li>
+              <li data-reveal style="--i:1"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Individuazione delle norme:</strong> identifica le leggi, i regolamenti e gli articoli applicabili ai fatti della causa.</span></li>
+              <li data-reveal style="--i:2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Ricerca giurisprudenziale:</strong> trova casi e decisioni precedenti simili grazie alla ricerca semantica basata sull’IA.</span></li>
+              <li data-reveal style="--i:3"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Parere legale:</strong> espone le questioni giuridiche, gli argomenti di ciascuna parte e l’esito probabile.</span></li>
+              <li data-reveal style="--i:4"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Proposta di sentenza:</strong> redige una decisione motivata che cita le norme e i precedenti a sostegno.</span></li>
+              <li data-reveal style="--i:5"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Revisione umana:</strong> il giudice, l’avvocato o il paralegale esamina, modifica e convalida ogni risultato.</span></li>
+            </ul></details>
+            <div class="objective" data-reveal>
+              <h3>Obiettivo</h3>
+              <p>Far risparmiare ai professionisti del diritto tempo nella ricerca e nella redazione, rendere il ragionamento giuridico più coerente e tracciabile e aiutare giudici, avvocati e paralegali a giungere più rapidamente a decisioni ben fondate.</p>
+            </div>
+          </div>
+        </div>
+        <figure class="comp-media mask-reveal" data-reveal="mask-x">
+          <img src="../images/projects/judixia-800.webp" srcset="../images/projects/judixia-800.webp 800w, ../images/projects/judixia-1200.webp 1200w, ../images/projects/judixia-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 45vw" width="800" height="533" alt="Martelletto del giudice su una scrivania in tribunale accanto a una pila di libri di diritto" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </article>
+
+    <!-- ===== PROGETTO 03 — SANTIXIA ===== -->
+    <article class="project-chapter proj-c" id="santixia" aria-labelledby="p3-title">
+      <div class="container">
+        <header class="chapter-head">
+          <span class="chapter-num" data-reveal="fade" aria-hidden="true">03</span>
+          <div class="chapter-tags" data-reveal style="--i:1">
+            <span class="chip chip--accent">Sanità e assicurazioni</span>
+          </div>
+          <h2 id="p3-title" class="reveal-lines"><span class="line"><span>SANTIXIA</span></span></h2>
+          <p class="chapter-sub" data-reveal style="--i:2">Sistema basato sull’IA per la certificazione sanitaria e le decisioni sulle cartelle dei pazienti</p>
+        </header>
+        <div class="comp-c">
+          <figure class="comp-media mask-reveal" data-reveal="mask">
+            <img src="../images/projects/santixia-800.webp" srcset="../images/projects/santixia-800.webp 800w, ../images/projects/santixia-1200.webp 1200w, ../images/projects/santixia-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 78vw" width="800" height="533" alt="Professionista sanitario con uno stetoscopio che utilizza uno smartphone" loading="lazy" decoding="async">
+          </figure>
+          <div class="comp-card" data-reveal>
+            <p class="brief-lede">Una piattaforma assistita dall’IA per la certificazione sanitaria e per le decisioni sulle cartelle dei pazienti e sui sinistri assicurativi.</p>
+            <div class="brief">
+              <p>Santixia è una piattaforma basata sull’IA per i settori sanitario e assicurativo. Aiuta a valutare politiche, procedure e registrazioni sanitarie rispetto ai requisiti di certificazione e di qualità applicabili e supporta il processo decisionale sulle cartelle dei pazienti.</p>
+            </div>
+          </div>
+          <div class="comp-extra">
+            <div class="brief">
+              <p data-reveal>Il sistema utilizza intelligenza artificiale, elaborazione del linguaggio naturale (NLP) e generazione aumentata dal recupero (RAG) per analizzare le cartelle dei pazienti e i documenti sanitari, individuare le evidenze pertinenti e proporre decisioni motivate, ad esempio sulla copertura assicurativa e sui sinistri, sottoposte alla revisione di professionisti qualificati.</p>
+            </div>
+            <div class="objective" data-reveal style="--i:1">
+              <h3>Obiettivo</h3>
+              <p>Aiutare ospedali, cliniche e compagnie assicurative a prepararsi alla certificazione sanitaria, prendere decisioni più rapide e coerenti sulle cartelle dei pazienti e sui sinistri assicurativi e ridurre il lavoro di revisione manuale.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="cta-band-bg" aria-hidden="true">
+        <img src="../images/general/cta-meeting-800.webp" srcset="../images/general/cta-meeting-800.webp 800w, ../images/general/cta-meeting-1200.webp 1200w, ../images/general/cta-meeting-1600.webp 1600w" sizes="100vw" width="800" height="533" alt="" loading="lazy" decoding="async">
+        <video class="live-video" muted loop playsinline preload="none" data-src-sm="../images/video/meeting-m.mp4" data-src-lg="../images/video/meeting-1280.mp4" aria-hidden="true"></video>
+      </div>
+      <div class="container">
+        <div>
+          <p class="eyebrow on-dark" data-reveal>Il vostro progetto</p>
+          <h2 id="cta-title" data-split>Un processo di qualità o di conformità che merita un approccio più intelligente?</h2>
+        </div>
+        <div class="btn-row" data-reveal>
+          <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Richiedi una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main" data-observe>
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home page">
+          <img src="../assets/logo-mark.png" alt="" width="42" height="42" loading="lazy">
+          <span class="brand-name">Logiciel ZRJ Inc<small>Intelligenza e automazione</small></span>
+        </a>
+        <p>Al servizio delle organizzazioni attraverso l’intelligenza e l’automazione.</p>
+        <div class="footer-quick">
+          <a class="quick-chip" href="tel:+15144169098"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><small>Chiamaci</small>+1 514-416-9098</span></a>
+          <a class="quick-chip" href="mailto:services@logicielzrj.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Scrivici</small>services@logicielzrj.com</span></a>
+        </div>
+      </div>
+      <nav class="footer-col footer-links" aria-label="Azienda">
+        <h3>Azienda</h3>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Chi siamo</a></li>
+            <li><a href="services.html">Servizi e soluzioni</a></li>
+            <li><a href="projects.html">Progetti</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="insights.html">Approfondimenti</a></li>
+            <li><a href="contact.html">Contattaci</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col footer-office">
+        <h3>Sede centrale</h3>
+        <address>
+          <span class="office-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <span>Montréal, Canada</span>
+        </address>
+        <a class="footer-demo-link" href="contact.html?reason=demo#contact-form">Richiedi una demo <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="footer-col footer-presence">
+        <h3>Presenza globale <span class="presence-count">4 continenti · 7 sedi</span></h3>
+        <div class="presence-grid">
+            <div class="presence-group"><h4>Nord America</h4><ul><li><span class="pc-city">Montréal</span><span class="pc-country">Canada · Sede centrale</span></li><li><span class="pc-city">Gatineau</span><span class="pc-country">Canada</span></li><li><span class="pc-city">Rhode Island</span><span class="pc-country">Stati Uniti</span></li><li><span class="pc-city">Orlando</span><span class="pc-country">Stati Uniti</span></li></ul></div>
+            <div class="presence-group"><h4>Europa</h4><ul><li><span class="pc-city">Marseille</span><span class="pc-country">Francia</span><a class="pc-contact" href="tel:+33761485100">+33 7 61 48 51 00</a></li></ul></div>
+            <div class="presence-group"><h4>Africa</h4><ul><li><span class="pc-city">Tangeri</span><span class="pc-country">Marocco</span><a class="pc-contact" href="tel:+212624165074">+212 6 24 16 50 74</a></li></ul></div>
+            <div class="presence-group"><h4>Asia</h4><ul><li><span class="pc-city">Hyderabad</span><span class="pc-country">India</span></li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-wordmark" aria-hidden="true">Logiciel ZRJ</div>
+    <div class="container footer-bottom">
+      <div class="footer-legal"><span>&copy; <span data-year>2026</span> Logiciel ZRJ Inc. Tutti i diritti riservati.</span><small class="footer-credit">Foto Autoxia: <a href="https://commons.wikimedia.org/wiki/File:Dacia,_GIMS_2024,_Le_Grand-Saconnex_(GIMS0127).jpg" target="_blank" rel="noopener">Matti Blume</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a>, ritagliata</small></div>
+      <div class="footer-bottom-actions">
+        <nav class="footer-langs" aria-label="Lingua"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><a href="../projects.html" hreflang="en" lang="en">English</a><a href="../fr/projects.html" hreflang="fr-CA" lang="fr-CA">Français</a><a href="../ar/projects.html" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="../it/projects.html" hreflang="it" lang="it" aria-current="true">Italiano</a><a href="../es/projects.html" hreflang="es" lang="es">Español</a></nav>
+        <a class="footer-top" href="#main">Torna su <span aria-hidden="true">&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Torna su"><svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><circle class="to-top-progress" cx="24" cy="24" r="21"/></svg><span aria-hidden="true">&uarr;</span></a>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/projects.js" defer></script>
+</body>
+</html>

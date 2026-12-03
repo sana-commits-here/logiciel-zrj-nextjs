@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logiciel ZRJ | Automazione con l’IA e soluzioni aziendali</title>
+  <meta name="description" content="Logiciel ZRJ Inc aiuta le organizzazioni ad andare oltre i fogli di calcolo e le verifiche manuali grazie a controlli di conformità automatizzati, automazione dei flussi di lavoro e integrazioni personalizzate.">
+  <link rel="canonical" href="https://www.logicielzrj.com/it/">
+  <link rel="alternate" hreflang="en" href="https://www.logicielzrj.com/">
+  <link rel="alternate" hreflang="fr-CA" href="https://www.logicielzrj.com/fr/">
+  <link rel="alternate" hreflang="ar" href="https://www.logicielzrj.com/ar/">
+  <link rel="alternate" hreflang="it" href="https://www.logicielzrj.com/it/">
+  <link rel="alternate" hreflang="es" href="https://www.logicielzrj.com/es/">
+  <link rel="alternate" hreflang="x-default" href="https://www.logicielzrj.com/">
+  <meta name="theme-color" content="#1c232b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Logiciel ZRJ Inc">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Logiciel ZRJ | Automazione con l’IA e soluzioni aziendali">
+  <meta property="og:description" content="Logiciel ZRJ Inc aiuta le organizzazioni ad andare oltre i fogli di calcolo e le verifiche manuali grazie a controlli di conformità automatizzati, automazione dei flussi di lavoro e integrazioni personalizzate.">
+  <meta property="og:url" content="https://www.logicielzrj.com/it/">
+  <meta property="og:image" content="https://www.logicielzrj.com/images/general/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo di Logiciel ZRJ Inc su una dashboard analitica">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/styles.css">
+  <script>
+    (function () {
+      var html = document.documentElement;
+      html.classList.add("js");
+      var nav = null, reload = false, store = null;
+      try { nav = performance.getEntriesByType("navigation")[0]; reload = !!nav && nav.type === "reload"; } catch (e) {}
+      try { store = window.sessionStorage; } catch (e) {}
+
+      /* Refresh on desktop always lands on the top of the home page (same language). */
+      if (reload && window.matchMedia("(min-width: 1024px) and (pointer: fine)").matches) {
+        if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+        var onHome = /(^|\/)(index\.html)?$/.test(location.pathname);
+        if (!onHome || location.search || location.hash) {
+          try { store && store.setItem("zrj-intro", "1"); } catch (e) {}
+          location.replace("index.html");
+          return;
+        }
+        var toTop = function () { window.scrollTo(0, 0); };
+        toTop();
+        window.addEventListener("load", function () { toTop(); setTimeout(toTop, 60); });
+      }
+
+      /* Intro banner: on opening the site (new visit) and on every refresh. */
+      var show = reload && !window.matchMedia("(max-width: 767px)").matches;
+      try {
+        if (store) {
+          if (!store.getItem("zrj-visited")) show = true;
+          if (store.getItem("zrj-intro")) { show = true; store.removeItem("zrj-intro"); }
+          store.setItem("zrj-visited", "1");
+        } else if (!document.referrer || document.referrer.indexOf(location.host) === -1) {
+          show = true;
+        }
+      } catch (e) {}
+      if (show) html.classList.add("show-intro");
+    })();
+  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Logiciel ZRJ Inc","url":"https://www.logicielzrj.com/","logo":"https://www.logicielzrj.com/assets/logo.png","email":"services@logicielzrj.com","telephone":"+1-514-416-9098","address":{"@type":"PostalAddress","addressLocality":"Montréal","addressCountry":"CA"}}</script>
+</head>
+<body>
+  <div class="intro" aria-hidden="true">
+    <div class="intro-flash"></div>
+    <div class="intro-inner">
+      <img class="intro-mark" src="../assets/logo-mark.png" alt="" width="84" height="84">
+      <p class="intro-word"><span>Logiciel</span> <span>ZRJ</span></p>
+      <p class="intro-tag">Intelligenza e automazione</p>
+      <span class="intro-bar"><span></span></span>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-group">
+        <span class="topbar-item topbar-hide-sm"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Sede centrale: Montréal, Canada</span>
+        <a class="topbar-item" href="tel:+15144169098"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+1 514-416-9098</a>
+      </div>
+      <div class="topbar-group">
+        <a class="topbar-item topbar-hide-sm" href="mailto:services@logicielzrj.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>services@logicielzrj.com</a>
+        <span class="topbar-item topbar-langs"><a href="../index.html" hreflang="en" lang="en">EN</a><a href="../fr/index.html" hreflang="fr-CA" lang="fr-CA">FR</a><a href="../ar/index.html" hreflang="ar" lang="ar" dir="rtl">AR</a><a href="../it/index.html" hreflang="it" lang="it" aria-current="true">IT</a><a href="../es/index.html" hreflang="es" lang="es">ES</a></span>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home page">
+        <img src="../assets/logo-mark.png" alt="" width="42" height="42">
+        <span class="brand-name">Logiciel ZRJ Inc<small>Intelligenza e automazione</small></span>
+      </a>
+      <nav aria-label="Principale">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="about.html">Chi siamo</a></li>
+          <li><a class="nav-link" href="services.html">Servizi e soluzioni</a></li>
+          <li><a class="nav-link" href="projects.html">Progetti</a></li>
+          <li><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li><a class="nav-link" href="insights.html">Approfondimenti</a></li>
+          <li><a class="nav-link" href="contact.html">Contattaci</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <details class="lang-menu"><summary class="lang-switch" aria-label="Lingua: Italiano"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>IT</span><svg class="lang-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="lang-list"><li><a href="../index.html" hreflang="en" lang="en">English</a></li><li><a href="../fr/index.html" hreflang="fr-CA" lang="fr-CA">Français</a></li><li><a href="../ar/index.html" hreflang="ar" lang="ar" dir="rtl">العربية</a></li><li><a href="../it/index.html" hreflang="it" lang="it" aria-current="true">Italiano</a></li><li><a href="../es/index.html" hreflang="es" lang="es">Español</a></li></ul></details>
+        <a class="btn btn-primary nav-cta" href="contact.html?reason=demo#contact-form">Richiedi una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Apri il menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+    <span class="scroll-progress" aria-hidden="true"></span>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu del sito" hidden>
+    <div class="container mobile-menu-head">
+      <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home page">
+        <img src="../assets/logo-mark.png" alt="" width="42" height="42">
+        <span class="brand-name">Logiciel ZRJ Inc<small>Intelligenza e automazione</small></span>
+      </a>
+      <button class="menu-close" type="button" aria-label="Chiudi il menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="container">
+      <nav aria-label="Mobile">
+        <ul class="mobile-links">
+          <li><a href="index.html" aria-current="page" style="--i:0">Home<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="about.html" style="--i:1">Chi siamo<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="services.html" style="--i:2">Servizi e soluzioni<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="projects.html" style="--i:3">Progetti<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="faq.html" style="--i:4">FAQ<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="insights.html" style="--i:5">Approfondimenti<span aria-hidden="true">&rarr;</span></a></li>
+          <li><a href="contact.html" style="--i:6">Contattaci<span aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container mobile-menu-foot">
+      <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Richiedi una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      <nav class="lang-pills" aria-label="Lingua"><a href="../index.html" hreflang="en" lang="en">English</a><a href="../fr/index.html" hreflang="fr-CA" lang="fr-CA">Français</a><a href="../ar/index.html" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="../it/index.html" hreflang="it" lang="it" aria-current="true">Italiano</a><a href="../es/index.html" hreflang="es" lang="es">Español</a></nav>
+      <div>Sede centrale · Montréal, Canada<br><a href="tel:+15144169098">+1 514-416-9098</a> · <a href="mailto:services@logicielzrj.com">services@logicielzrj.com</a></div>
+    </div>
+  </div>
+
+  <main id="main">
+<!-- ===== HERO ===== -->
+    <section class="hero grid-backdrop" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal>Soluzioni di automazione con l’IA</p>
+          <h1 id="hero-title" class="reveal-lines">
+            <span class="line"><span>Trasforma</span></span>
+            <span class="line"><span>le informazioni complesse</span></span>
+            <span class="line"><span class="text-accent">in decisioni chiare.</span></span>
+          </h1>
+          <p class="lead" data-reveal style="--i:2">Basta destreggiarsi tra fogli di calcolo, ripetere verifiche manuali e attendere risposte. Logiciel ZRJ unisce intelligenza e automazione: aiutiamo le organizzazioni ad automatizzare flussi, integrazioni e attività operative grazie ad agenti IA basati su regole.</p>
+          <div class="btn-row" data-reveal style="--i:3">
+            <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Richiedi una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn-ghost-light" href="services.html">Scopri le nostre soluzioni</a>
+          </div>
+          <ul class="hero-points" data-reveal style="--i:4" aria-label="Servizi principali">
+            <li>Controlli di conformità automatizzati</li>
+            <li>Automazione dei flussi di lavoro</li>
+            <li>Integrazioni personalizzate</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" data-reveal="right" style="--i:2" data-observe>
+          <div class="hero-tilt">
+            <div class="hero-media">
+              <img src="../images/hero/hero-dashboard-800.webp" srcset="../images/hero/hero-dashboard-800.webp 800w, ../images/hero/hero-dashboard-1200.webp 1200w, ../images/hero/hero-dashboard-1600.webp 1600w" sizes="(max-width: 1023px) 100vw, 50vw" width="800" height="533" alt="Dashboard analitica con grafici e indicatori di prestazione su uno schermo scuro" fetchpriority="high" decoding="async">
+              <video class="live-video" muted loop playsinline preload="none" data-src-sm="../images/video/analytics-m.mp4" data-src-lg="../images/video/analytics-1280.mp4" aria-hidden="true"></video>
+            </div>
+            <div class="data-card data-card--bars" aria-hidden="true">
+              <p class="data-card-label">Panoramica del processo</p>
+              <div class="mini-bars">
+                <span style="--h:38%;--i:0"></span><span style="--h:55%;--i:1"></span><span style="--h:46%;--i:2"></span><span style="--h:70%;--i:3"></span><span class="is-hi" style="--h:88%;--i:4"></span><span class="is-hi" style="--h:100%;--i:5"></span>
+              </div>
+              <svg class="spark" viewBox="0 0 160 34" preserveAspectRatio="none"><path d="M2 28 C 20 26, 30 18, 48 20 S 78 30, 96 16 S 130 8, 150 4"/><circle cx="150" cy="4" r="3.5"/></svg>
+            </div>
+            <div class="data-card data-card--flow" aria-hidden="true">
+              <p class="data-card-label">Valutazione automatizzata</p>
+              <ul class="flow-steps">
+                <li style="--i:0"><span class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span>Documenti analizzati</li>
+                <li style="--i:1"><span class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span>Evidenze individuate</li>
+                <li class="is-active" style="--i:2"><span class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span>Requisiti associati</li>
+                <li style="--i:3"><span class="dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>Report generato</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <span class="scroll-cue" aria-hidden="true"></span>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Controlli di conformità automatizzati</span><span>Automazione dei flussi di lavoro</span><span>Integrazioni personalizzate</span><span>IATF 16949</span><span>IA giuridica</span><span>Sanità e assicurazioni</span><span>Agenti IA basati su regole</span><span>Controlli di conformità automatizzati</span><span>Automazione dei flussi di lavoro</span><span>Integrazioni personalizzate</span><span>IATF 16949</span><span>IA giuridica</span><span>Sanità e assicurazioni</span><span>Agenti IA basati su regole</span></div></div>
+
+    <!-- ===== PROBLEMA → SOLUZIONE ===== -->
+    <section class="section section--muted" aria-labelledby="problem-title">
+      <div class="container">
+        <div class="section-head section-head--wide">
+          <p class="eyebrow" data-reveal>La sfida</p>
+          <h2 id="problem-title" class="reveal-lines">
+            <span class="line"><span>Troppi dati. Troppi fogli di calcolo.</span></span>
+            <span class="line"><span class="text-accent">Troppa attesa.</span></span>
+          </h2>
+          <p class="lead" data-reveal>Le informazioni importanti sono disperse tra file Excel, documenti e strumenti scollegati. La loro verifica è manuale, i report sono lenti e le decisioni restano in attesa dell’unica persona che sa dove si trova ogni cosa.</p>
+        </div>
+
+        <div class="ps-grid">
+          <div class="ps-panel ps-panel--problem" data-reveal="left">
+            <span class="ps-tag">Il metodo manuale</span>
+            <h3>Un lavoro che rallenta l’azienda</h3>
+            <ul class="ps-list">
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><strong>Fogli di calcolo ovunque.</strong> I dati essenziali risiedono in file difficili da mantenere coerenti.</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><strong>Verifiche manuali ripetitive.</strong> I documenti vengono revisionati riga per riga rispetto ai requisiti.</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><strong>Informazioni frammentate.</strong> Le evidenze sono sparse tra sistemi e cartelle.</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><strong>L’attesa degli esperti.</strong> Le risposte dipendono dalla disponibilità di poche persone.</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg><span><strong>Report lenti e scollegati.</strong> I flussi di lavoro non comunicano tra loro.</span></li>
+            </ul>
+          </div>
+
+          <div class="ps-arrow" aria-hidden="true" data-reveal="fade" style="--i:2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+
+          <div class="ps-panel ps-panel--solution" data-reveal="right" style="--i:3">
+            <span class="ps-tag">Con Logiciel ZRJ</span>
+            <h3>Intelligenza e automazione, insieme</h3>
+            <ul class="ps-list">
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Valutazioni automatizzate basate su regole</strong> applicate ai vostri documenti.</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Processi ripetitivi automatizzati</strong> grazie ad agenti IA affidabili e report pianificati.</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Evidenze pertinenti individuate</strong> e associate ai requisiti applicabili.</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Sistemi connessi</strong> tramite integrazioni personalizzate per centralizzare i flussi di lavoro.</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Le persone mantengono il controllo</strong> grazie alla revisione umana dei risultati di valutazione.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ps-media">
+          <figure data-reveal="mask">
+            <img src="../images/general/manual-paperwork-800.webp" srcset="../images/general/manual-paperwork-800.webp 800w, ../images/general/manual-paperwork-1200.webp 1200w, ../images/general/manual-paperwork-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 55vw" width="800" height="534" alt="Due colleghi che esaminano report e grafici stampati accanto ai loro computer portatili" loading="lazy" decoding="async">
+          </figure>
+          <div data-reveal style="--i:1">
+            <p class="ps-quote">«Crediamo che l’automazione debba essere utile e curata.»</p>
+            <p class="ps-quote-src">Logiciel ZRJ Inc</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DEMO IA DAL VIVO ===== -->
+    <section class="section demo-section" id="live-demo" aria-labelledby="demo-title">
+      <div class="container demo-grid">
+        <div class="demo-intro">
+          <p class="eyebrow" data-reveal>Demo dal vivo</p>
+          <h2 id="demo-title" data-split>Guarda un controllo di conformità con l’IA in azione</h2>
+          <p class="lead" data-reveal>Scegli un documento di esempio e guarda la nostra IA leggerlo, trovare le evidenze e confrontarle con la norma o la legge applicabile in pochi secondi. Il tuo team poi verifica i risultati.</p>
+          <fieldset class="demo-picker" data-reveal>
+            <legend>Scegli un documento di esempio</legend>
+            <label class="demo-doc">
+              <input type="radio" name="demo-doc" value="autoqms" checked>
+              <span class="demo-doc-icon" aria-hidden="true">PDF</span>
+              <span class="demo-doc-text"><strong dir="auto">Manuale_qualita_fornitori.pdf</strong><small>AUTOXIA · IATF 16949</small></span>
+            </label>
+            <label class="demo-doc">
+              <input type="radio" name="demo-doc" value="judixo">
+              <span class="demo-doc-icon" aria-hidden="true">DOC</span>
+              <span class="demo-doc-text"><strong dir="auto">Fascicolo_controversia_locazione.docx</strong><small>JUDIXIA · Analisi giuridica</small></span>
+            </label>
+            <label class="demo-doc">
+              <input type="radio" name="demo-doc" value="health">
+              <span class="demo-doc-icon" aria-hidden="true">PDF</span>
+              <span class="demo-doc-text"><strong dir="auto">Procedura_sicurezza_paziente.pdf</strong><small>SANTIXIA · Certificazione sanitaria</small></span>
+            </label>
+          </fieldset>
+          <div class="demo-actions" data-reveal>
+            <button type="button" class="btn btn-primary demo-run"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg><span class="demo-run-label">Avvia il controllo IA</span></button>
+            <a class="link-arrow" href="contact.html?reason=demo#contact-form">Provala con i tuoi documenti <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden">: richiedi una demo</span></a>
+          </div>
+          <p class="demo-note" data-reveal>Demo simulata con dati di esempio. Nessun documento viene caricato.</p>
+        </div>
+
+        <div class="demo-app" data-reveal="right" aria-label="Valutazione di conformità con IA" role="group">
+          <div class="demo-bar">
+            <span class="demo-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="demo-file" dir="auto"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><span>Manuale_qualita_fornitori.pdf</span></span>
+            <span class="demo-badge">AI</span>
+          </div>
+          <div class="demo-body">
+            <div class="demo-paper">
+              <span class="demo-scan" aria-hidden="true"></span>
+              <ol class="demo-lines">
+              <li>4.2 I fornitori sono valutati ogni mese su consegne e qualità (PPM).</li>
+              <li>4.5 Le modifiche temporanee ai controlli di processo sono approvate dal responsabile qualità.</li>
+              <li>5.1 Gli auditor interni sono qualificati sui requisiti specifici del cliente.</li>
+              <li>6.3 I reclami dei clienti sono analizzati con il metodo di problem solving 8D.</li>
+              <li>7.1 Le registrazioni sono conservate per la vita del componente più un anno.</li>
+              <li>7.4 Gli strumenti di misura sono tarati secondo il piano annuale.</li>
+              </ol>
+            </div>
+            <div class="demo-results">
+              <div class="demo-progress">
+                <p class="demo-stage" role="status" aria-live="polite">Pronto per il controllo</p>
+                <div class="demo-meter" aria-hidden="true"><span></span></div>
+              </div>
+              <div class="demo-score">
+                <svg class="demo-ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="demo-ring-bg" cx="60" cy="60" r="52"/><circle class="demo-ring-val" cx="60" cy="60" r="52" pathLength="100"/></svg>
+                <p class="demo-score-num"><strong>0</strong><span>%</span></p>
+                <p class="demo-score-label">Punteggio di conformità</p>
+              </div>
+              <ul class="demo-reqs" aria-live="polite"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <script type="application/json" class="demo-data">{"ui": {"run": "Avvia il controllo IA", "again": "Riavvia", "running": "Controllo in corso…", "idle": "Pronto per il controllo", "stages": ["Lettura del documento…", "Ricerca delle evidenze…", "Confronto con i requisiti…", "Creazione del report…"], "done": "Controllo completato. Risultati pronti per la revisione umana.", "status": {"met": "Conforme", "partial": "Parziale", "gap": "Lacuna"}, "evidence": "Evidenza: §{ref}"}, "docs": {"autoqms": {"file": "Manuale_qualita_fornitori.pdf", "lines": ["4.2 I fornitori sono valutati ogni mese su consegne e qualità (PPM).", "4.5 Le modifiche temporanee ai controlli di processo sono approvate dal responsabile qualità.", "5.1 Gli auditor interni sono qualificati sui requisiti specifici del cliente.", "6.3 I reclami dei clienti sono analizzati con il metodo di problem solving 8D.", "7.1 Le registrazioni sono conservate per la vita del componente più un anno.", "7.4 Gli strumenti di misura sono tarati secondo il piano annuale."], "reqs": [{"id": "8.4.2.4", "title": "Monitoraggio dei fornitori", "status": "met", "line": 0, "note": ""}, {"id": "8.5.6.1.1", "title": "Modifica temporanea dei controlli di processo", "status": "partial", "line": 1, "note": "Approvazione trovata, ma nessun elenco dei controlli alternativi approvati."}, {"id": "7.2.3", "title": "Competenza degli auditor interni", "status": "met", "line": 2, "note": ""}, {"id": "10.2.3", "title": "Problem solving", "status": "met", "line": 3, "note": ""}, {"id": "8.3.3.3", "title": "Caratteristiche speciali", "status": "gap", "line": null, "note": "Nessuna evidenza di come vengono identificate le caratteristiche speciali."}]}, "judixo": {"file": "Fascicolo_controversia_locazione.docx", "lines": ["1. Il conduttore ha firmato un contratto di locazione abitativa di 12 mesi con decorrenza dal 1° luglio 2025.", "2. Il canone di 1.450 $ non è stato pagato per ottobre, novembre e dicembre 2025.", "3. Il locatore ha inviato al conduttore una diffida scritta per inadempimento il 5 novembre 2025.", "4. Il conduttore riferisce che il riscaldamento si è guastato il 20 ottobre; sono allegate fotografie.", "5. Dalle email risulta che il locatore è stato informato del guasto il 22 ottobre.", "6. Il locatore chiede al tribunale di risolvere il contratto e di condannare al pagamento dei canoni dovuti."], "reqs": [{"id": "", "title": "Contratto di locazione valido tra le parti", "status": "met", "line": 0, "note": ""}, {"id": "", "title": "Canoni non pagati", "status": "met", "line": 1, "note": ""}, {"id": "", "title": "Messa in mora formale del conduttore", "status": "met", "line": 2, "note": ""}, {"id": "", "title": "Obbligo del locatore di mantenere l’immobile abitabile", "status": "partial", "line": 3, "note": "Il guasto al riscaldamento è documentato, ma nel fascicolo manca la data della riparazione."}, {"id": "", "title": "Riduzione del canone richiesta dal conduttore", "status": "gap", "line": null, "note": "Nessuna richiesta formale trovata. Verificare se il conduttore ha chiesto una riduzione del canone."}]}, "health": {"file": "Procedura_sicurezza_paziente.pdf", "lines": ["2.1 Due identificativi del paziente sono verificati prima di ogni trattamento o esame.", "2.4 I farmaci ad alto rischio sono ricontrollati da due infermieri qualificati.", "3.2 Incidenti e quasi incidenti sono registrati entro 24 ore.", "3.5 L’igiene delle mani viene verificata ogni mese in ogni reparto.", "4.1 I registri della formazione del personale sono tenuti dalle risorse umane.", "4.3 Le procedure sono riesaminate ogni due anni dal comitato qualità."], "reqs": [{"id": "", "title": "Identificazione del paziente", "status": "met", "line": 0, "note": ""}, {"id": "", "title": "Sicurezza dei farmaci", "status": "met", "line": 1, "note": ""}, {"id": "", "title": "Segnalazione degli incidenti e apprendimento", "status": "partial", "line": 2, "note": "Gli incidenti sono registrati, ma senza evidenza di condivisione delle lezioni apprese."}, {"id": "", "title": "Prevenzione delle infezioni", "status": "met", "line": 3, "note": ""}, {"id": "", "title": "Competenza del personale", "status": "partial", "line": 4, "note": "Registri presenti, ma nessuna valutazione delle competenze."}]}}}</script>
+    </section>
+
+    <!-- ===== PANORAMICA DEI SERVIZI ===== -->
+    <section class="section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>Servizi e soluzioni</p>
+            <h2 id="services-title" data-split>Tre modi per eliminare il lavoro manuale dalle vostre attività</h2>
+          </div>
+          <a class="btn btn-outline" href="services.html" data-reveal>Vedi tutti i servizi <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card" data-reveal style="--i:0">
+            <div class="service-media">
+              <img src="../images/services/compliance-checks-800.webp" srcset="../images/services/compliance-checks-800.webp 800w, ../images/services/compliance-checks-1200.webp 1200w, ../images/services/compliance-checks-1600.webp 1600w" sizes="(max-width: 679px) 100vw, (max-width: 1023px) 50vw, 33vw" width="800" height="533" alt="Persona che consulta un elenco strutturato di documenti su un computer portatile" loading="lazy" decoding="async">
+            </div>
+            <div class="service-body">
+              <span class="service-num">01</span>
+              <h3>Controlli di conformità automatizzati</h3>
+              <p>Valutazioni documentali automatizzate basate su regole.</p>
+              <a class="link-arrow" href="services.html#compliance-checks">Scopri di più <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden"> sui controlli di conformità automatizzati</span></a>
+            </div>
+          </article>
+          <article class="service-card" data-reveal style="--i:1">
+            <div class="service-media">
+              <img src="../images/services/workflow-automation-800.webp" srcset="../images/services/workflow-automation-800.webp 800w, ../images/services/workflow-automation-1200.webp 1200w, ../images/services/workflow-automation-1600.webp 1600w" sizes="(max-width: 679px) 100vw, (max-width: 1023px) 50vw, 33vw" width="800" height="534" alt="Ingegnera al lavoro su un computer portatile in un laboratorio di automazione" loading="lazy" decoding="async">
+            </div>
+            <div class="service-body">
+              <span class="service-num">02</span>
+              <h3>Automazione dei flussi di lavoro</h3>
+              <p>Automatizzate i processi ripetitivi con agenti IA affidabili, integrazioni e report pianificati.</p>
+              <a class="link-arrow" href="services.html#workflow-automation">Scopri di più <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden"> sull’automazione dei flussi di lavoro</span></a>
+            </div>
+          </article>
+          <article class="service-card" data-reveal style="--i:2">
+            <div class="service-media">
+              <img src="../images/services/custom-integrations-800.webp" srcset="../images/services/custom-integrations-800.webp 800w, ../images/services/custom-integrations-1200.webp 1200w, ../images/services/custom-integrations-1600.webp 1600w" sizes="(max-width: 679px) 100vw, (max-width: 1023px) 50vw, 33vw" width="800" height="534" alt="Due professioniste IT con un tablet in una sala server" loading="lazy" decoding="async">
+            </div>
+            <div class="service-body">
+              <span class="service-num">03</span>
+              <h3>Integrazioni personalizzate</h3>
+              <p>Collegate SIEM, strumenti di ticketing e piattaforme cloud per centralizzare i vostri flussi di sicurezza.</p>
+              <a class="link-arrow" href="services.html#custom-integrations">Scopri di più <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden"> sulle integrazioni personalizzate</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PERCHÉ LOGICIEL ZRJ ===== -->
+    <section class="section section--dark grid-backdrop" aria-labelledby="why-title">
+      <div class="container">
+        <div class="why-grid">
+          <div>
+            <p class="eyebrow" data-reveal>Perché Logiciel ZRJ</p>
+            <h2 id="why-title" class="why-statement reveal-lines">
+              <span class="line"><span>Intelligenza umana,</span></span>
+              <span class="line"><span>tecnologia <em>e automazione.</em></span></span>
+            </h2>
+            <ul class="why-list">
+              <li data-reveal style="--i:0">
+                <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+                <div><h3>Un’automazione utile</h3><p>L’automazione deve avere uno scopo chiaro ed essere curata, mai aggiunta fine a se stessa.</p></div>
+              </li>
+              <li data-reveal style="--i:1">
+                <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+                <div><h3>Affidabile e degna di fiducia</h3><p>Uniamo un design elegante a un’automazione affidabile e ad agenti IA degni di fiducia.</p></div>
+              </li>
+              <li data-reveal style="--i:2">
+                <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></span>
+                <div><h3>Progettato sui vostri requisiti</h3><p>Soluzioni di conformità progettate per i requisiti di ciascun settore.</p></div>
+              </li>
+              <li data-reveal style="--i:3">
+                <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 5.5 4.8"/></svg></span>
+                <div><h3>L’essere umano resta nel processo</h3><p>I revisori possono esaminare e convalidare i risultati di valutazione.</p></div>
+              </li>
+            </ul>
+          </div>
+          <div class="why-media">
+            <figure data-reveal="mask">
+              <img data-parallax="0.06" src="../images/general/team-collaboration-800.webp" srcset="../images/general/team-collaboration-800.webp 800w, ../images/general/team-collaboration-1200.webp 1200w, ../images/general/team-collaboration-1600.webp 1600w" sizes="(max-width: 899px) 100vw, 50vw" width="800" height="533" alt="Due colleghi che esaminano insieme un lavoro su un computer portatile in un ufficio luminoso" loading="lazy" decoding="async">
+              <video class="live-video" muted loop playsinline preload="none" data-src-sm="../images/video/team-m.mp4" data-src-lg="../images/video/team-1280.mp4" aria-hidden="true"></video>
+            </figure>
+            <p class="why-quote" data-reveal style="--i:2">Le nostre soluzioni aiutano le aziende a prosperare.<small>Logiciel ZRJ Inc</small></p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat" data-reveal style="--i:0"><p class="stat-num"><span data-count="3">3</span></p><p>Servizi principali</p></div>
+          <div class="stat" data-reveal style="--i:1"><p class="stat-num"><span data-count="3">3</span></p><p>Soluzioni di IA distinte: qualità automotive, diritto, sanità e assicurazioni</p></div>
+          <div class="stat" data-reveal style="--i:2"><p class="stat-num"><span data-count="7">7</span></p><p>Sedi</p></div>
+          <div class="stat" data-reveal style="--i:3"><p class="stat-num"><span data-count="4">4</span></p><p>Continenti: Nord America, Europa, Africa (Marocco) e Asia (India)</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PANORAMICA DEI PROGETTI ===== -->
+    <section class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>Portfolio di progetti</p>
+            <h2 id="projects-title" data-split>Tre soluzioni di IA per la qualità, il diritto e la sanità</h2>
+          </div>
+          <a class="btn btn-outline" href="projects.html" data-reveal>Vedi tutti i progetti <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="project-preview-grid">
+          <article class="pp-card pp-card--a" data-reveal style="--i:0">
+            <div class="pp-media">
+              <img src="../images/projects/autoxia-800.webp" srcset="../images/projects/autoxia-800.webp 800w, ../images/projects/autoxia-1200.webp 1200w, ../images/projects/autoxia-1600.webp 1600w" sizes="(max-width: 1023px) 100vw, 58vw" width="800" height="600" alt="Dacia Jogger grigia e altri modelli Dacia allo stand Dacia del Salone dell’auto di Ginevra 2024" loading="lazy" decoding="async">
+            </div>
+            <div class="pp-body">
+              <p class="pp-meta">01 · Qualità automotive</p>
+              <h3>AUTOXIA</h3>
+              <p class="pp-sub">Sistema di gestione della qualità assistito dall’IA</p>
+              <p>Un’applicazione desktop intelligente per la gestione della qualità e la valutazione della conformità ai requisiti IATF 16949.</p>
+              <a class="link-arrow" href="projects.html#autoxia">Vedi il progetto <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden">: AUTOXIA</span></a>
+            </div>
+          </article>
+          <article class="pp-card pp-card--b" data-reveal style="--i:1">
+            <div class="pp-media">
+              <img src="../images/projects/judixia-800.webp" srcset="../images/projects/judixia-800.webp 800w, ../images/projects/judixia-1200.webp 1200w, ../images/projects/judixia-1600.webp 1600w" sizes="(max-width: 599px) 100vw, (max-width: 1023px) 42vw, 18vw" width="800" height="533" alt="Martelletto del giudice su una scrivania in tribunale accanto a una pila di libri di diritto" loading="lazy" decoding="async">
+            </div>
+            <div class="pp-body">
+              <p class="pp-meta">02 · Intelligenza giuridica</p>
+              <h3>JUDIXIA</h3>
+              <p class="pp-sub">Assistente giuridico basato sull’IA per giudici, avvocati e paralegali</p>
+              <p>Collega i fatti di una causa alle norme e alla giurisprudenza applicabili, quindi formula un parere e una proposta di sentenza motivata.</p>
+              <a class="link-arrow" href="projects.html#judixia">Vedi il progetto <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden">: JUDIXIA</span></a>
+            </div>
+          </article>
+          <article class="pp-card pp-card--c" data-reveal style="--i:2">
+            <div class="pp-media">
+              <img src="../images/projects/santixia-800.webp" srcset="../images/projects/santixia-800.webp 800w, ../images/projects/santixia-1200.webp 1200w, ../images/projects/santixia-1600.webp 1600w" sizes="(max-width: 599px) 100vw, (max-width: 1023px) 42vw, 18vw" width="800" height="533" alt="Professionista sanitario con uno stetoscopio che utilizza uno smartphone" loading="lazy" decoding="async">
+            </div>
+            <div class="pp-body">
+              <p class="pp-meta">03 · Sanità e assicurazioni</p>
+              <h3>SANTIXIA</h3>
+              <p class="pp-sub">Sistema basato sull’IA per la certificazione sanitaria e le decisioni sulle cartelle dei pazienti</p>
+              <p>Supporta la certificazione sanitaria e le decisioni sulle cartelle dei pazienti e sui sinistri assicurativi.</p>
+              <a class="link-arrow" href="projects.html#santixia">Vedi il progetto <span class="arrow" aria-hidden="true">&rarr;</span><span class="visually-hidden">: SANTIXIA</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INVITO ALL’AZIONE ===== -->
+    <!-- ===== CLIENTS ===== -->
+    <section class="section clients-section" aria-labelledby="clients-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>I nostri clienti</p>
+            <h2 id="clients-title" data-split>Le organizzazioni per cui realizziamo progetti</h2>
+            <p class="lead" data-reveal>Alcune delle organizzazioni che oggi lavorano con Logiciel ZRJ. Le referenze dei progetti consegnati sono disponibili su richiesta.</p>
+          </div>
+          <a class="btn btn-outline" href="contact.html#contact-form" data-reveal>Richiedi una referenza <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+        <ul class="client-grid">
+          <li class="client-card client-card--logo" data-reveal style="--i:0">
+            <span class="client-brand" dir="ltr"><img class="client-badge" src="../images/clients/intelliskills-brain.webp" width="192" height="192" alt="" loading="lazy" decoding="async"><span class="client-wordmark" lang="en">IntelliSkills Inc.</span></span>
+            <span class="client-tag">Cliente attuale</span>
+          </li>
+          <li class="client-card client-card--logo" data-reveal style="--i:1">
+            <img class="client-logo" src="../images/clients/harvard.svg" width="600" height="165" alt="Harvard University" loading="lazy" decoding="async">
+            <span class="client-tag">Cliente attuale</span>
+          </li>
+          <li class="client-card client-card--logo" data-reveal style="--i:2">
+            <img class="client-logo" src="../images/clients/concordia.svg" width="452" height="108" alt="Concordia University" loading="lazy" decoding="async">
+            <span class="client-tag">Cliente attuale</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="cta-band-bg" aria-hidden="true">
+        <img src="../images/general/cta-meeting-800.webp" srcset="../images/general/cta-meeting-800.webp 800w, ../images/general/cta-meeting-1200.webp 1200w, ../images/general/cta-meeting-1600.webp 1600w" sizes="100vw" width="800" height="533" alt="" loading="lazy" decoding="async">
+        <video class="live-video" muted loop playsinline preload="none" data-src-sm="../images/video/meeting-m.mp4" data-src-lg="../images/video/meeting-1280.mp4" aria-hidden="true"></video>
+      </div>
+      <div class="container">
+        <div>
+          <p class="eyebrow on-dark" data-reveal>Parliamone</p>
+          <h2 id="cta-title" data-split>Meno Excel. Meno attesa. Più intelligenza.</h2>
+          <p data-reveal>Scoprite come i controlli di conformità automatizzati, l’automazione dei flussi di lavoro e le integrazioni personalizzate possono adattarsi al funzionamento della vostra organizzazione.</p>
+        </div>
+        <div class="btn-row" data-reveal>
+          <a class="btn btn-primary" href="contact.html?reason=demo#contact-form">Richiedi una demo <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn-ghost-light" href="contact.html">Contattaci</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main" data-observe>
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Logiciel ZRJ Inc — home page">
+          <img src="../assets/logo-mark.png" alt="" width="42" height="42" loading="lazy">
+          <span class="brand-name">Logiciel ZRJ Inc<small>Intelligenza e automazione</small></span>
+        </a>
+        <p>Al servizio delle organizzazioni attraverso l’intelligenza e l’automazione.</p>
+        <div class="footer-quick">
+          <a class="quick-chip" href="tel:+15144169098"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><small>Chiamaci</small>+1 514-416-9098</span></a>
+          <a class="quick-chip" href="mailto:services@logicielzrj.com"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Scrivici</small>services@logicielzrj.com</span></a>
+        </div>
+      </div>
+      <nav class="footer-col footer-links" aria-label="Azienda">
+        <h3>Azienda</h3>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Chi siamo</a></li>
+            <li><a href="services.html">Servizi e soluzioni</a></li>
+            <li><a href="projects.html">Progetti</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="insights.html">Approfondimenti</a></li>
+            <li><a href="contact.html">Contattaci</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col footer-office">
+        <h3>Sede centrale</h3>
+        <address>
+          <span class="office-pin"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <span>Montréal, Canada</span>
+        </address>
+        <a class="footer-demo-link" href="contact.html?reason=demo#contact-form">Richiedi una demo <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="footer-col footer-presence">
+        <h3>Presenza globale <span class="presence-count">4 continenti · 7 sedi</span></h3>
+        <div class="presence-grid">
+            <div class="presence-group"><h4>Nord America</h4><ul><li><span class="pc-city">Montréal</span><span class="pc-country">Canada · Sede centrale</span></li><li><span class="pc-city">Gatineau</span><span class="pc-country">Canada</span></li><li><span class="pc-city">Rhode Island</span><span class="pc-country">Stati Uniti</span></li><li><span class="pc-city">Orlando</span><span class="pc-country">Stati Uniti</span></li></ul></div>
+            <div class="presence-group"><h4>Europa</h4><ul><li><span class="pc-city">Marseille</span><span class="pc-country">Francia</span><a class="pc-contact" href="tel:+33761485100">+33 7 61 48 51 00</a></li></ul></div>
+            <div class="presence-group"><h4>Africa</h4><ul><li><span class="pc-city">Tangeri</span><span class="pc-country">Marocco</span><a class="pc-contact" href="tel:+212624165074">+212 6 24 16 50 74</a></li></ul></div>
+            <div class="presence-group"><h4>Asia</h4><ul><li><span class="pc-city">Hyderabad</span><span class="pc-country">India</span></li></ul></div>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-wordmark" aria-hidden="true">Logiciel ZRJ</div>
+    <div class="container footer-bottom">
+      <div class="footer-legal"><span>&copy; <span data-year>2026</span> Logiciel ZRJ Inc. Tutti i diritti riservati.</span><small class="footer-credit">Foto Autoxia: <a href="https://commons.wikimedia.org/wiki/File:Dacia,_GIMS_2024,_Le_Grand-Saconnex_(GIMS0127).jpg" target="_blank" rel="noopener">Matti Blume</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a>, ritagliata</small></div>
+      <div class="footer-bottom-actions">
+        <nav class="footer-langs" aria-label="Lingua"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><a href="../index.html" hreflang="en" lang="en">English</a><a href="../fr/index.html" hreflang="fr-CA" lang="fr-CA">Français</a><a href="../ar/index.html" hreflang="ar" lang="ar" dir="rtl">العربية</a><a href="../it/index.html" hreflang="it" lang="it" aria-current="true">Italiano</a><a href="../es/index.html" hreflang="es" lang="es">Español</a></nav>
+        <a class="footer-top" href="#main">Torna su <span aria-hidden="true">&uarr;</span></a>
+      </div>
+    </div>
+  </footer>
+  <a class="to-top" href="#main" aria-label="Torna su"><svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><circle class="to-top-progress" cx="24" cy="24" r="21"/></svg><span aria-hidden="true">&uarr;</span></a>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/demo.js" defer></script>
+</body>
+</html>
