@@ -58,7 +58,8 @@ Logiciel ZRJ website/
 │       ├── contact.astro          Contact Us / Request a Demo
 │       └── fr/, ar/, it/, es/     The same pages in each language
 ├── public/                        Copied to the site as is
-│   ├── css/styles.css             All styles
+│   ├── css/styles.css             Base styles and layout
+│   ├── css/redesign.css           Visual style layer (type, buttons, cards, rules)
 │   ├── js/                        main.js, demo.js, projects.js, faq.js, contact.js
 │   ├── images/                    Photos (WebP, three sizes each) and the world map
 │   └── assets/                    Logo, favicon and fonts
