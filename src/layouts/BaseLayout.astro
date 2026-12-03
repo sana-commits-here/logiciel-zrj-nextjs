@@ -8,8 +8,23 @@ import fr from '../i18n/fr.json';
 import es from '../i18n/es.json';
 import it from '../i18n/it.json';
 import ar from '../i18n/ar.json';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 const STRINGS = { en, fr, es, it, ar };
+
+/** Cache busting: "css/styles.css" -> "css/styles.css?v=1a2b3c4d" (changes whenever the file does),
+    so browsers and CDNs can keep these files for a year. */
+const versions = new Map<string, string>();
+const v = (file: string) => {
+  if (!versions.has(file)) {
+    let hash = '';
+    try { hash = createHash('sha256').update(readFileSync(join(process.cwd(), 'public', file))).digest('hex').slice(0, 10); } catch {}
+    versions.set(file, hash ? `${file}?v=${hash}` : file);
+  }
+  return versions.get(file);
+};
 const SITE = 'https://www.logicielzrj.com/';
 
 interface Props {
@@ -70,8 +85,8 @@ const htmlAttrs = {"en": {"lang": "en"}, "fr": {"lang": "fr-CA"}, "es": {"lang":
   <link rel="apple-touch-icon" href={P + 'assets/apple-touch-icon.png'}>
   <link rel="preload" href={P + 'assets/fonts/manrope.woff2'} as="font" type="font/woff2" crossorigin>
   <link rel="preload" href={P + 'assets/fonts/inter.woff2'} as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href={P + 'css/styles.css'}>
-  <link rel="stylesheet" href={P + 'css/redesign.css'}>
+  <link rel="stylesheet" href={P + v('css/styles.css')}>
+  <link rel="stylesheet" href={P + v('css/redesign.css')}>
   <script is:inline>
     (function () {
       var html = document.documentElement;
@@ -164,7 +179,7 @@ const htmlAttrs = {"en": {"lang": "en"}, "fr": {"lang": "fr-CA"}, "es": {"lang":
   <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label={t.site_menu} hidden>
     <div class="container mobile-menu-head">
       <a class="brand" href="index.html" aria-label={t.brand_home_label}>
-        <img src={P + 'assets/logo-mark.png'} alt="" width="42" height="42">
+        <img src={P + 'assets/logo-mark.png'} alt="" width="42" height="42" loading="lazy">
         <span class="brand-name">Logiciel ZRJ Inc<small>{t.intelligence_automation}</small></span>
       </a>
       <button class="menu-close" type="button" aria-label={t.close_menu}><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -257,8 +272,8 @@ const htmlAttrs = {"en": {"lang": "en"}, "fr": {"lang": "fr-CA"}, "es": {"lang":
   </footer>
   <a class="to-top" href="#main" aria-label={t.back_to_top}><svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><circle class="to-top-progress" cx="24" cy="24" r="21"/></svg><span aria-hidden="true">&uarr;</span></a>
 
-  <script is:inline src={P + 'js/main.js'} defer></script>
-  {scripts.map((s) => <script is:inline src={P + 'js/' + s + '.js'} defer></script>)}
+  <script is:inline src={P + v('js/main.js')} defer></script>
+  {scripts.map((s) => <script is:inline src={P + v('js/' + s + '.js')} defer></script>)}
   {isHome ? <script src="../scripts/home-motion.js"></script> : <script src="../scripts/site-motion.js"></script>}
 </body>
 </html>

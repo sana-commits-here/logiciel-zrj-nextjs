@@ -6,7 +6,7 @@ export default defineConfig({
   // Keep the exact same URLs as the original static site:
   // about.astro -> about.html, fr/index.astro -> fr/index.html
   build: { format: 'preserve' },
-  // Keep the HTML output as written (no whitespace collapsing).
-  compressHTML: false,
+  // Collapse whitespace in the generated HTML (smaller pages).
+  compressHTML: true,
   devToolbar: { enabled: false },
 });

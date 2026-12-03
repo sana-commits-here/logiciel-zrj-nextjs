@@ -1,0 +1,21 @@
+# Cache rules for Netlify and Cloudflare Pages (both serve the site from a global CDN).
+# HTML is not listed: both hosts already revalidate HTML on every visit, so new
+# versions appear immediately. CSS/JS links carry ?v=<hash>, so they can be kept a year.
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/css/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/js/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/images/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400

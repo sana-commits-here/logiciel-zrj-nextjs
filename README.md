@@ -112,7 +112,28 @@ such as Formspree, Basin or your own serverless function work.
 
 ---
 
-## 5. Built-in behaviour to know about
+## 5. Speed: images, minifying and caching
+
+- **Images:** after adding or replacing photos in `public/images/`, run
+  `npm run optimize-images`. It re-compresses images only when that makes them
+  clearly smaller, so it is safe to run again. Photos below the first screen
+  load lazily (`loading="lazy"`); hero photos load first (`fetchpriority="high"`).
+- **Minifying:** `npm run build` minifies the HTML, the bundled scripts and the
+  files in `public/css` and `public/js` (`scripts/minify.mjs`).
+- **Caching:** CSS and JS links carry a version (`styles.css?v=…`) that changes
+  whenever the file changes, so browsers and CDNs can keep them for a year and
+  still get updates at once. HTML is always rechecked. The rules are ready for
+  each type of host:
+  - Netlify and Cloudflare Pages: `public/_headers`
+  - Vercel: `vercel.json`
+  - cPanel / Apache: `public/.htaccess` (also turns on compression)
+- **CDN:** Netlify, Vercel and Cloudflare Pages serve the site from a global
+  CDN with compression automatically. On cPanel hosting, put the domain behind
+  Cloudflare (free plan) to get the same.
+
+---
+
+## 6. Built-in behaviour to know about
 
 - **Intro banner:** a short animated banner plays when someone opens the site
   and on every refresh. It does not replay when moving between pages.
