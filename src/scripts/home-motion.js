@@ -88,6 +88,17 @@ function buildHero() {
   visual.appendChild(frags);
   hero.classList.add('hx-on');
 
+  /* The background video is hidden behind the tiles until the picture is
+     assembled, so don't decode it before then. */
+  const video = media.querySelector('video');
+  const syncVideo = () => {
+    if (!video) return;
+    if (hero.classList.contains('hx-done')) {
+      if (video.paused && video.getAttribute('src')) { const pr = video.play(); if (pr && pr.catch) pr.catch(() => {}); }
+    } else if (!video.paused) video.pause();
+  };
+  if (video) video.addEventListener('play', () => { if (!hero.classList.contains('hx-done')) video.pause(); });
+
   const cards = Array.from(visual.querySelectorAll('.data-card'));
   const flowItems = Array.from(visual.querySelectorAll('.flow-steps li'));
   const bars = Array.from(visual.querySelectorAll('.mini-bars span'));
@@ -170,7 +181,11 @@ function buildHero() {
       const p = tl.progress();
       hero.classList.toggle('hx-progress', p > 0.02);
       hero.classList.toggle('hx-assembled', p > 0.84);
-      hero.classList.toggle('hx-done', p > 0.995);
+      const done = p > 0.995;
+      if (done !== hero.classList.contains('hx-done')) {
+        hero.classList.toggle('hx-done', done);
+        syncVideo();
+      }
     });
     return tl;
   };
@@ -185,11 +200,19 @@ function buildHero() {
       p.qy = gsap.quickTo(p.inner, 'y', { duration: 0.6, ease: 'power3.out' });
     });
     let tlRef = null;
-    hero.addEventListener('pointermove', (e) => {
+    let pending = null, rested = true;
+    const rest = () => { if (!rested) { rested = true; pushers.forEach((ps) => { ps.qx(0); ps.qy(0); }); } };
+    // at most once per frame, and not at all once the picture has assembled
+    const apply = () => {
+      const e = pending; pending = null;
       const p = tlRef ? tlRef.progress() : 0;
       const strength = Math.max(0, 1 - p * 1.4);
-      pushers.forEach((ps) => {
-        const r = ps.el.getBoundingClientRect();
+      if (!strength) { rest(); return; }
+      rested = false;
+      // read every position first, then write (no layout thrashing)
+      const rects = pushers.map((ps) => ps.el.getBoundingClientRect());
+      pushers.forEach((ps, i) => {
+        const r = rects[i];
         const dx = r.left + r.width / 2 - e.clientX;
         const dy = r.top + r.height / 2 - e.clientY;
         const d = Math.hypot(dx, dy) || 1;
@@ -197,8 +220,12 @@ function buildHero() {
         ps.qx((dx / d) * f);
         ps.qy((dy / d) * f);
       });
-    });
-    hero.addEventListener('pointerleave', () => pushers.forEach((ps) => { ps.qx(0); ps.qy(0); }));
+    };
+    hero.addEventListener('pointermove', (e) => {
+      if (!pending) requestAnimationFrame(apply);
+      pending = e;
+    }, { passive: true });
+    hero.addEventListener('pointerleave', rest);
     return { hero, visual, measure, scatter, build, setTl: (t) => { tlRef = t; } };
   }
   return { hero, visual, measure, scatter, build, setTl: () => {} };
@@ -218,7 +245,7 @@ function initHero() {
       start: 'top top',
       end: '+=85%',
       pin: true,
-      scrub: 0.8,
+      scrub: 0.35,
       animation: tl,
       invalidateOnRefresh: true,
       onRefreshInit: () => { h.measure(); },
@@ -283,7 +310,7 @@ function initProblemSolution() {
   mm.add('(min-width: 1024px) and (min-height: 700px)', () => {
     const tl = timeline();
     const st = ScrollTrigger.create({
-      trigger: section, start: 'top top', end: '+=110%', pin: true, scrub: 0.7, animation: tl,
+      trigger: section, start: 'top top', end: '+=110%', pin: true, scrub: 0.35, animation: tl,
     });
     return () => { st.kill(); tl.kill(); };
   });
@@ -316,7 +343,7 @@ function initDeal() {
         rotation: (i - 1) * 7 + rand(-3, 3), scale: 0.82,
       }, { x: 0, y: 0, rotation: 0, scale: 1, ease: 'power3.out', duration: 1 }, i * 0.08);
     });
-    const st = ScrollTrigger.create({ trigger: grid, start: 'top 88%', end: 'top 38%', scrub: 0.6, animation: tl });
+    const st = ScrollTrigger.create({ trigger: grid, start: 'top 88%', end: 'top 38%', scrub: 0.3, animation: tl });
     return () => { st.kill(); tl.kill(); grid.classList.remove('hx-deal'); gsap.set(cards, { clearProps: 'all' }); };
   });
 }

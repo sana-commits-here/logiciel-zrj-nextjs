@@ -42,7 +42,8 @@ export function scanHeadings(selector = 'main h2') {
     gsap.timeline({ scrollTrigger: { trigger: h2, start: 'top 88%', once: true } })
       .set(h2, { '--line': 1 })
       .to(h2, { '--hide': '0%', duration: 0.95, ease: 'power2.inOut' })
-      .to(h2, { '--line': 0, duration: 0.35 }, '-=0.1');
+      .to(h2, { '--line': 0, duration: 0.35 }, '-=0.1')
+      .add(() => h2.classList.add('is-scanned'));
   });
 }
 
@@ -129,7 +130,7 @@ export function snap(groups) {
       const mm = gsap.matchMedia();
       mm.add(DESKTOP, () => {
         const tl = build(1);
-        const st = ScrollTrigger.create({ trigger: p, start: 'top 88%', end: 'top 35%', scrub: 0.6, animation: tl });
+        const st = ScrollTrigger.create({ trigger: p, start: 'top 88%', end: 'top 35%', scrub: 0.3, animation: tl });
         return () => { st.kill(); tl.kill(); gsap.set(els, { clearProps: 'transform,opacity,--lock' }); };
       });
       mm.add(MOBILE, () => {
@@ -214,7 +215,7 @@ export function mosaic(selector = 'main figure[data-reveal^="mask"]') {
     const mm = gsap.matchMedia();
     mm.add(DESKTOP, () => {
       const tl = build(1);
-      const st = ScrollTrigger.create({ trigger: fig, start: 'top 92%', end: 'top 30%', scrub: 0.7, animation: tl });
+      const st = ScrollTrigger.create({ trigger: fig, start: 'top 92%', end: 'top 30%', scrub: 0.3, animation: tl });
       return () => { st.kill(); tl.kill(); };
     });
     mm.add(MOBILE, () => {
@@ -249,61 +250,96 @@ export function deal(gridSel, cardSel) {
         rotation: (i - mid) * 7 + rand(-3, 3), scale: 0.82,
       }, { x: 0, y: 0, rotation: 0, scale: 1, ease: 'power3.out', duration: 1 }, i * 0.08);
     });
-    const st = ScrollTrigger.create({ trigger: grid, start: 'top 88%', end: 'top 38%', scrub: 0.6, animation: tl });
+    const st = ScrollTrigger.create({ trigger: grid, start: 'top 88%', end: 'top 38%', scrub: 0.3, animation: tl });
     return () => { st.kill(); tl.kill(); grid.classList.remove('hx-deal'); gsap.set(cards, { clearProps: 'transform' }); };
   });
 }
 
 /* ------------------------------------------------------------ inner page hero */
+/* The grid is drawn on one canvas (not hundreds of elements), and only
+   redrawn when the intro or the scroll position changes it. */
 export function pageHero() {
   const hero = document.querySelector('.page-hero');
   const bg = hero && hero.querySelector('.page-hero-bg');
   if (!bg) return;
   hero.classList.add('sx-ph');
-  const cells = document.createElement('div');
-  cells.className = 'sx-cells';
-  cells.setAttribute('aria-hidden', 'true');
+  const canvas = document.createElement('canvas');
+  canvas.className = 'sx-cells';
+  canvas.setAttribute('aria-hidden', 'true');
+  const ctx = canvas.getContext('2d');
   const scan = document.createElement('div');
   scan.className = 'sx-vscan';
   scan.setAttribute('aria-hidden', 'true');
-  bg.appendChild(cells);
+  bg.appendChild(canvas);
   hero.appendChild(scan);
 
-  let els = [];
+  const ink = getComputedStyle(root).getPropertyValue('--ink').trim() || '#1c232b';
+  const INTRO_SPAN = 1.1, CELL_FADE = 0.35, INTRO_TOTAL = INTRO_SPAN + CELL_FADE;
+  const state = { intro: 0, out: 0 }; // intro: seconds into the sweep, out: 0..1 scroll progress
+  let cells = [], size = 64, cols = 0, rows = 0, w = 0, h = 0;
+
   const layout = () => {
-    const w = hero.clientWidth, h = hero.clientHeight;
-    const size = w < 768 ? 44 : 64;
-    const cols = Math.ceil(w / size), rows = Math.ceil(h / size);
-    cells.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
-    cells.style.gridTemplateRows = `repeat(${rows}, 1fr)`;
-    cells.innerHTML = '';
-    els = [];
+    w = hero.clientWidth; h = hero.clientHeight;
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    size = w < 768 ? 44 : 64;
+    cols = Math.ceil(w / size); rows = Math.ceil(h / size);
+    cells = [];
     for (let r = 0; r < rows; r++) {
       for (let c = 0; c < cols; c++) {
-        const d = document.createElement('i');
         // sweep across from the start side (left, or right in Arabic), with noise
         const along = isRtl() ? (cols - 1 - c) / cols : c / cols;
-        d._t = along * 0.75 + Math.random() * 0.25;
-        d._out = (rows - 1 - r) / rows * 0.6 + Math.random() * 0.4; // breaks up from the bottom
-        cells.appendChild(d);
-        els.push(d);
+        cells.push({
+          x: c * size, y: r * size,
+          t: (along * 0.75 + Math.random() * 0.25) * INTRO_SPAN,
+          o: ((rows - 1 - r) / rows * 0.6 + Math.random() * 0.4) * 0.7, // breaks up from the bottom
+        });
       }
     }
   };
+
+  const clamp01 = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
+  let queued = false;
+  const draw = () => {
+    queued = false;
+    ctx.clearRect(0, 0, w, h);
+    ctx.lineWidth = 0.5;
+    for (let i = 0; i < cells.length; i++) {
+      const cell = cells[i];
+      const a1 = 1 - clamp01((state.intro - cell.t) / CELL_FADE);
+      const a2 = 0.92 * clamp01((state.out - cell.o) / 0.3);
+      const a = a1 > a2 ? a1 : a2;
+      if (a < 0.01) continue;
+      ctx.globalAlpha = a;
+      ctx.fillStyle = ink;
+      ctx.fillRect(cell.x, cell.y, size, size);
+      ctx.strokeStyle = 'rgba(149, 200, 56, 0.14)';
+      ctx.strokeRect(cell.x + 0.25, cell.y + 0.25, size - 0.5, size - 0.5);
+    }
+    ctx.globalAlpha = 1;
+  };
+  const request = () => { if (!queued) { queued = true; requestAnimationFrame(draw); } };
+
   layout();
+  draw();
+  ScrollTrigger.addEventListener('refreshInit', () => { layout(); request(); });
 
   // Intro: cells clear in a sweep, a vertical scan line leads the way.
   const intro = gsap.timeline({ delay: introDelay() / 1000 + 0.1 });
-  els.forEach((d) => intro.fromTo(d, { opacity: 1 }, { opacity: 0, duration: 0.35, ease: 'power1.out' }, d._t * 1.1));
+  intro.to(state, { intro: INTRO_TOTAL, duration: INTRO_TOTAL, ease: 'none', onUpdate: request }, 0);
   intro.fromTo(scan, { '--x': isRtl() ? '100%' : '0%', opacity: 1 },
     { '--x': isRtl() ? '0%' : '100%', duration: 1.25, ease: 'power1.inOut' }, 0);
   intro.to(scan, { opacity: 0, duration: 0.25 }, '>-0.1');
 
   // Leaving: the picture breaks back up into cells as the hero scrolls away.
   intro.eventCallback('onComplete', () => {
-    const out = gsap.timeline();
-    els.forEach((d) => out.fromTo(d, { opacity: 0 }, { opacity: 0.92, duration: 0.3, ease: 'none', immediateRender: false }, d._out * 0.7));
-    ScrollTrigger.create({ trigger: hero, start: 'top top', end: 'bottom top', scrub: 0.5, animation: out });
+    ScrollTrigger.create({
+      trigger: hero, start: 'top top', end: 'bottom top',
+      onUpdate: (st) => {
+        gsap.to(state, { out: st.progress, duration: 0.4, ease: 'power1.out', overwrite: true, onUpdate: request });
+      },
+    });
   });
 }
 

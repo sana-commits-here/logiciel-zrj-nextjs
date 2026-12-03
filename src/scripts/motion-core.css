@@ -8,6 +8,8 @@
   position: relative;
   clip-path: inset(-12% -4% var(--hide) -4%);
 }
+.scan-h.is-scanned { clip-path: none; }
+.scan-h.is-scanned::after { display: none; }
 .scan-h::after {
   content: "";
   position: absolute;
@@ -22,7 +24,9 @@
 }
 .section--dark .scan-h::after,
 .project-chapter--dark .scan-h::after,
-.cta-band .scan-h::after { background: linear-gradient(90deg, transparent, #c9f27a, transparent); }
+.cta-band .scan-h.is-scanned { clip-path: none; }
+.scan-h.is-scanned::after { display: none; }
+.scan-h::after { background: linear-gradient(90deg, transparent, #c9f27a, transparent); }
 /* headings that had a word/line reveal: the scan line replaces it */
 .scan-h.reveal-lines .line > span,
 .js .scan-h[data-split] .split-word > span { transform: none !important; opacity: 1 !important; transition: none !important; }
@@ -36,7 +40,6 @@
   transition-property: background-color, border-color, color, box-shadow !important;
   outline: 2px solid rgba(149, 200, 56, calc(var(--lock, 0) * 0.75));
   outline-offset: calc(2px + var(--lock, 0) * 3px);
-  will-change: transform, opacity;
 }
 .js [data-reveal].sx-snap,
 .js [data-observe].sx-snap { opacity: 1; }
@@ -50,26 +53,19 @@
   position: absolute;
   background-repeat: no-repeat;
   border-radius: 3px;
-  box-shadow: 0 0 0 1px rgba(149, 200, 56, 0.22), 0 14px 30px -14px rgba(0, 0, 0, 0.55);
-  will-change: transform, opacity;
-  transition: border-radius 0.4s, box-shadow 0.4s;
+  box-shadow: 0 0 0 1px rgba(149, 200, 56, 0.22);
 }
 .sx-assembled .sx-tile { border-radius: 0; box-shadow: none; }
-.sx-done .sx-tiles { opacity: 0; transition: opacity 0.35s 0.1s; }
+.sx-done .sx-tiles { opacity: 0; visibility: hidden; transition: opacity 0.35s 0.1s, visibility 0s 0.45s; }
 
-/* ---------- Inner page heroes resolve from a grid of cells ---------- */
+/* ---------- Inner page heroes resolve from a grid of cells (one canvas) ---------- */
 .sx-ph .page-hero-bg img { animation: none; opacity: 0.55; }
 .sx-cells {
   position: absolute;
   inset: 0;
-  display: grid;
+  width: 100%;
+  height: 100%;
   pointer-events: none;
-}
-.sx-cells i {
-  display: block;
-  background: var(--ink);
-  box-shadow: inset 0 0 0 0.5px rgba(149, 200, 56, 0.14);
-  will-change: opacity;
 }
 .sx-vscan {
   --x: 0%;

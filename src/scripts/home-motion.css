@@ -18,20 +18,22 @@
   pointer-events: none;
   display: grid;
 }
-.hx-tile { position: relative; will-change: transform, opacity; }
-.hx-tile-push { position: absolute; inset: 0; will-change: transform; }
+.hx-tile { position: relative; }
+.hx-tile-push { position: absolute; inset: 0; }
 .hx-tile-img {
   position: absolute;
   inset: -0.5px;
   background-repeat: no-repeat;
   border-radius: 3px;
-  box-shadow: 0 0 0 1px rgba(149, 200, 56, 0.18), 0 18px 40px -18px rgba(0, 0, 0, 0.7);
-  transition: border-radius 0.4s, box-shadow 0.4s;
+  box-shadow: 0 0 0 1px rgba(149, 200, 56, 0.22);
 }
 .hx-assembled .hx-tile-img { border-radius: 0; box-shadow: none; }
 .hx-on .hero-media { opacity: 0; }
 .hx-on.hx-done .hero-media { opacity: 1; transition: opacity 0.35s; }
-.hx-on.hx-done .hx-tiles { opacity: 0; transition: opacity 0.35s 0.1s; }
+.hx-on.hx-done .hx-tiles { opacity: 0; visibility: hidden; transition: opacity 0.35s 0.1s, visibility 0s 0.45s; }
+/* finished: drop the fragments from rendering entirely */
+.hx-on.hx-done .hx-frags { visibility: hidden; }
+.hx-on.hx-done .hx-frag-float { animation: none; }
 
 /* scan line that "reads" the finished dashboard */
 .hx-scan {
@@ -49,8 +51,7 @@
 
 /* floating data fragments */
 .hx-frags { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
-.hx-frag { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
-.hx-frag-push { will-change: transform; }
+.hx-frag { position: absolute; left: 0; top: 0; }
 .hx-frag-float {
   display: inline-flex;
   align-items: center;
@@ -61,10 +62,8 @@
   color: rgba(255, 255, 255, 0.82);
   padding: 7px 10px;
   border-radius: 6px;
-  background: rgba(17, 24, 39, 0.72);
+  background: rgba(17, 24, 39, 0.9);
   border: 1px solid rgba(255, 255, 255, 0.12);
-  box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.8);
-  backdrop-filter: blur(6px);
   animation: hx-drift var(--d, 7s) ease-in-out var(--dl, 0s) infinite alternate;
 }
 .hx-frag--cell .hx-frag-float {
@@ -86,14 +85,15 @@
   from { transform: translate3d(0, 0, 0) rotate(0deg); }
   to { transform: translate3d(var(--fx, 6px), var(--fy, -10px), 0) rotate(var(--fr, 2deg)); }
 }
-.hx-assembled .hx-frag-float { animation-play-state: paused; }
+.hx-assembled .hx-frag-float,
+.hx-on:not(.is-onscreen) .hx-frag-float { animation-play-state: paused; }
 
 /* "scroll to make sense of it" hint: uses the existing scroll cue */
 .hx-on .scroll-cue { transition: opacity 0.4s; }
 .hx-on.hx-progress .scroll-cue { opacity: 0; }
 
 /* ---------- Problem -> solution: the mess gets sorted ---------- */
-.hx-ps .ps-list li { position: relative; will-change: transform, opacity; }
+.hx-ps .ps-list li { position: relative; }
 .hx-ps .ps-panel--problem .ps-list li::after {
   content: "";
   position: absolute;
@@ -117,5 +117,4 @@
 .section--muted .hx-ps .ps-arrow { box-shadow: 0 0 0 calc(var(--p, 0) * 8px) rgba(52, 211, 153, 0.12), var(--shadow-md); }
 
 /* ---------- Projects: cards dealt from a stack ---------- */
-.hx-deal .pp-card { will-change: transform; }
 

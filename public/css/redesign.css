@@ -21,23 +21,18 @@
 
 body { background: var(--paper); color: var(--gray-700); }
 
-/* Visible layout columns, like a drafting sheet (wide screens only) */
+/* Visible layout columns, like a drafting sheet (wide screens only).
+   Painted as part of the page background, so it costs nothing while scrolling. */
 @media (min-width: 1100px) {
-  body::after {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: 60;
-    pointer-events: none;
-    --col: calc((min(100vw, var(--container) + var(--gutter) * 2) - var(--gutter) * 2) / 4);
-    --x0: calc((100vw - min(100vw, var(--container) + var(--gutter) * 2)) / 2 + var(--gutter));
+  body {
+    --col: calc((min(100%, var(--container) + var(--gutter) * 2) - var(--gutter) * 2) / 4);
+    --x0: calc((100% - min(100%, var(--container) + var(--gutter) * 2)) / 2 + var(--gutter));
+    --cl: rgba(120, 140, 110, 0.1);
     background-image:
-      linear-gradient(90deg, rgba(120, 140, 110, 0.09) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(120, 140, 110, 0.09) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(120, 140, 110, 0.09) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(120, 140, 110, 0.09) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(120, 140, 110, 0.09) 1px, transparent 1px);
-    background-repeat: no-repeat;
+      linear-gradient(var(--cl), var(--cl)), linear-gradient(var(--cl), var(--cl)),
+      linear-gradient(var(--cl), var(--cl)), linear-gradient(var(--cl), var(--cl)),
+      linear-gradient(var(--cl), var(--cl));
+    background-repeat: repeat-y;
     background-size: 1px 100%;
     background-position:
       var(--x0) 0,
@@ -46,7 +41,6 @@ body { background: var(--paper); color: var(--gray-700); }
       calc(var(--x0) + var(--col) * 3) 0,
       calc(var(--x0) + var(--col) * 4 - 1px) 0;
   }
-  body.menu-open::after { display: none; }
 }
 
 /* ---------- Type ---------- */
@@ -199,8 +193,7 @@ main { counter-reset: sec; }
 .topbar { font-size: 0.72rem; letter-spacing: 0.02em; }
 .site-header,
 .site-header.is-scrolled {
-  background: rgba(250, 250, 247, 0.92);
-  backdrop-filter: saturate(1.2) blur(10px);
+  background: rgba(250, 250, 247, 0.985);
   border-bottom: 1px solid var(--rule);
   box-shadow: none;
 }
@@ -245,23 +238,6 @@ main { counter-reset: sec; }
 .section--muted { background: var(--paper-2); }
 .section--dark { background: var(--ink); }
 .section + .section:not(.section--dark):not(.section--muted) { border-top: 0; }
-
-/* ---------- Images: square frames, quietly graded until hovered ---------- */
-.service-media img,
-.pp-media img,
-.insight-media img,
-.svc-media figure img,
-.comp-media img,
-.about-split figure img,
-.ps-media figure img {
-  filter: saturate(0.82) contrast(1.04);
-  transition: filter 0.6s var(--ease), transform 0.8s var(--ease);
-}
-.service-card:hover .service-media img,
-.pp-card:hover .pp-media img,
-.insight-card:hover .insight-media img,
-.svc-media:hover figure img,
-.comp-media:hover img { filter: none; }
 
 /* ---------- Cards: hairline cells instead of floating boxes ---------- */
 .service-card,
@@ -335,9 +311,9 @@ main { counter-reset: sec; }
 .hero-points li::before { border-radius: 0; width: 6px; height: 6px; }
 .hero-media { border-radius: 2px; }
 .data-card {
-  background: rgba(17, 24, 39, 0.82);
+  background: rgba(17, 24, 39, 0.94);
   border: 1px solid rgba(149, 200, 56, 0.35);
-  backdrop-filter: blur(8px);
+  backdrop-filter: none;
 }
 .data-card-label { font-size: 0.68rem; letter-spacing: 0.04em; }
 
@@ -367,7 +343,7 @@ main { counter-reset: sec; }
 @media (max-width: 767px) {
   .client-card + .client-card { border-inline-start: 0 !important; border-top: 1px solid var(--rule) !important; }
 }
-.client-logo, .client-badge { filter: grayscale(1) contrast(1.1); opacity: 0.75; transition: filter 0.4s, opacity 0.4s; }
+.client-logo, .client-badge { filter: grayscale(1); opacity: 0.75; transition: opacity 0.3s; }
 .client-card:hover .client-logo,
 .client-card:hover .client-badge { filter: none; opacity: 1; }
 .client-tag { font-size: 0.7rem; letter-spacing: 0.04em; }
