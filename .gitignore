@@ -12,3 +12,8 @@ next-env.d.ts
 # Leftovers from the old Astro build
 dist/
 .astro/
+
+# Local tool files
+AGENTS.md
+CLAUDE.md
+.claude/
