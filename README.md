@@ -6,7 +6,8 @@ Motion and React Three Fiber for the animation and interaction layer.
 
 All 35 pages (7 pages × 5 languages) are pre-rendered as static HTML at build time.
 English lives at the root (`/about`), the other languages under a prefix (`/fr/about`, `/ar/about`…).
-Arabic is rendered right-to-left.
+Arabic is rendered right-to-left. The old `.html` addresses (`/about.html`, `/fr/services.html`, …)
+redirect permanently to the new ones, so existing links and search results keep working.
 
 ---
 
@@ -139,24 +140,7 @@ CONTACT_FORWARD_URL=https://formspree.io/f/xxxxxxx
 
 ---
 
-## 6. Deploying on Vercel
-
-1. Push this repository to GitHub.
-2. On <https://vercel.com/new>, import the repository. Vercel detects Next.js; keep the default
-   settings (build command `next build`, Node.js 20 or newer).
-3. Under **Settings → Environment Variables**, add `CONTACT_FORWARD_URL` if the form should
-   deliver messages (see section 5).
-4. Under **Settings → Domains**, add `www.logicielzrj.com` (the canonical address used in the
-   sitemap, canonical links and Open Graph tags is set in `lib/i18n.ts` as `SITE_URL`).
-
-Every push to the main branch then deploys automatically; other branches get preview URLs.
-
-The old `.html` addresses (`/about.html`, `/fr/services.html`, …) redirect permanently to the
-new ones, so existing links and search results keep working.
-
----
-
-## 7. Accessibility and motion
+## 6. Accessibility and motion
 
 - Every animation respects the visitor's **reduced motion** setting: content is shown
   immediately; smooth scrolling, the preloader, the drifting hero photo wall, the cursor and the
