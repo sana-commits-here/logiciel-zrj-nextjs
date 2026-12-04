@@ -425,3 +425,8 @@ html.motion-ok main > section:first-child {
   animation: banner-pull-up 1.3s var(--ease-out-expo) 0.05s backwards;
 }
 html.show-preloader main > section:first-child { animation-play-state: paused; }
+
+/* When a page ends with the photo/video call-to-action band, the footer's rounded top tucks over
+   the end of it, so the two dark sheets meet with no gap. */
+main:has(> section:last-child [data-cta-card]) + footer { margin-top: -2rem; }
+@media (min-width: 768px) { main:has(> section:last-child [data-cta-card]) + footer { margin-top: -3rem; } }

@@ -103,7 +103,7 @@ export function CtaBand({ content, demoLabel, contactLabel }: { content: Cta; de
   const ring = unit.repeat(Math.max(1, Math.round(486 / (unit.length * 12))));
 
   return (
-    <section ref={root} aria-labelledby="cta-title" className="relative py-10">
+    <section ref={root} aria-labelledby="cta-title" className="relative pt-10">
       <div data-cta-card className="dark relative isolate overflow-hidden bg-ink-deep text-fg" style={{ clipPath: 'inset(0 round 2rem)' }}>
         <div className="absolute inset-0 -z-10" aria-hidden="true">
           <div data-cta-img className="absolute inset-0">
