@@ -1,148 +1,172 @@
 # Logiciel ZRJ Inc — Website
 
-The multilingual (English, French, Arabic, Italian, Spanish) corporate website for Logiciel ZRJ Inc.
-It is built with [Astro](https://astro.build): the shared header, footer and
-`<head>` are written once, and Astro turns everything into plain static HTML,
-CSS and JavaScript at build time. The published site has the same pages and
-URLs as before (`about.html`, `fr/index.html`, ...).
+The corporate website of Logiciel ZRJ Inc in five languages (English, French, Arabic, Italian,
+Spanish), built with **Next.js (App Router) + TypeScript + Tailwind CSS**, with GSAP, Lenis,
+Motion and React Three Fiber for the animation and interaction layer.
+
+All 35 pages (7 pages × 5 languages) are pre-rendered as static HTML at build time.
+English lives at the root (`/about`), the other languages under a prefix (`/fr/about`, `/ar/about`…).
+Arabic is rendered right-to-left.
 
 ---
 
-## 1. Work on the site on your computer
+## 1. Run it on your computer
 
-You need [Node.js](https://nodejs.org) 22.23 or newer. Then, in this folder:
+You need [Node.js](https://nodejs.org) **20.9 or newer**.
 
 ```bash
-npm install        # once, installs Astro
-npm run dev        # live preview at http://localhost:4321, reloads on save
+npm install
+npm run dev
 ```
 
-Press `Ctrl + C` in the terminal to stop it.
+Then open <http://localhost:3000>. The page reloads as you save files. `Ctrl + C` stops it.
 
----
+Other commands:
 
-## 2. Publish the site
-
-```bash
-npm run build      # writes the finished site to the dist/ folder
-npm run preview    # optional: check the built site at http://localhost:4321
-```
-
-Upload **the contents of `dist/`** to the root of any static web host, for
-example:
-
-- **cPanel / shared hosting:** upload everything from `dist/` into `public_html`.
-- **Netlify:** drag and drop the `dist/` folder onto <https://app.netlify.com/drop>.
-- **Netlify, Vercel, Cloudflare Pages (connected to GitHub):** build command
-  `npm run build`, output folder `dist`. The site then rebuilds on every push.
-
----
-
-## 3. Folder structure
-
-```
-Logiciel ZRJ website/
-├── src/
-│   ├── layouts/BaseLayout.astro   Shared <head>, intro banner, top bar, header,
-│   │                              mobile menu and footer (one copy for all pages)
-│   ├── i18n/                      Header/footer wording per language:
-│   │   └── en.json, fr.json, es.json, it.json, ar.json
-│   ├── data/demo/                 Live demo data per language (home page)
-│   └── pages/                     Page content (what sits inside <main>)
-│       ├── index.astro            Home
-│       ├── about.astro            About Us
-│       ├── services.astro         Services & Solutions
-│       ├── projects.astro         Projects
-│       ├── faq.astro              FAQ
-│       ├── insights.astro         Insights (sample articles)
-│       ├── contact.astro          Contact Us / Request a Demo
-│       └── fr/, ar/, it/, es/     The same pages in each language
-├── public/                        Copied to the site as is
-│   ├── css/styles.css             Base styles and layout
-│   ├── css/redesign.css           Visual style layer (type, buttons, cards, rules)
-│   ├── js/                        main.js, demo.js, projects.js, faq.js, contact.js
-│   ├── images/                    Photos (WebP, three sizes each) and the world map
-│   └── assets/                    Logo, favicon and fonts
-├── astro.config.mjs               Astro settings (keeps the .html URLs)
-└── package.json
-```
-
----
-
-## 4. Common edits
-
-| What to change | Where |
+| Command | What it does |
 | --- | --- |
-| Menu, footer, top bar, "Request a Demo", "Back to top" wording | `src/i18n/<lang>.json` (one file per language) |
-| Header or footer layout | `src/layouts/BaseLayout.astro` (applies to all 35 pages) |
-| Page title and search description | the `meta` block at the top of the page file in `src/pages/` |
-| Page text | the matching file in `src/pages/` (and its copies in `fr/`, `ar/`, `it/`, `es/`) |
-| Live demo samples | `src/data/demo/<lang>.json` |
-| FAQ answers (placeholders) | `src/pages/faq.astro` and its copy in each language folder |
-| Phone, address, email | `src/layouts/BaseLayout.astro` and `src/i18n/*.json`; contact page details in `src/pages/**/contact.astro` |
-| Colours, fonts, spacing | `public/css/styles.css`. The brand colours are defined at the top under `:root` |
-| Images | replace the files in `public/images/` and keep the same names and sizes |
+| `npm run build` | Production build (checks types, pre-renders every page) |
+| `npm run start` | Serves the production build on <http://localhost:3000> |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | TypeScript check only |
 
-**When you change text, update every language.** The Arabic pages use
-`dir="rtl"`; the right-to-left adjustments are at the end of
-`public/css/styles.css`. Script messages (contact form, project carousel) are
-translated in `public/js/contact.js` and `public/js/main.js`.
+---
 
-Page content is plain HTML inside the `.astro` files. If you add text with
-curly braces `{ }`, write them as `&#123;` and `&#125;`, because Astro reads
-braces as code.
+## 2. Folder structure
 
-A few pages use slightly different header or footer wording from the rest of
-their language. These are kept as they were, in the `strings={...}` setting at
-the top of those page files.
-
-### Connect the contact form
-
-The form currently runs in **demo mode**. It validates the fields and tells
-the visitor that the message was *not* sent. To send real messages, open
-`public/js/contact.js` and set:
-
-```js
-var FORM_ENDPOINT = "https://your-form-service.example/endpoint";
+```
+app/                        Routes (Next.js App Router)
+  [locale]/                 One folder per page; [locale] is en, fr, ar, it or es
+    layout.tsx              <html>, fonts, header, preloader, page transitions, SEO JSON-LD
+    page.tsx                Home
+    about/ services/ projects/ faq/ insights/ contact/
+    not-found.tsx           404 page (in the visitor's language)
+  api/contact/route.ts      Contact form endpoint (see section 5)
+  globals.css               Design tokens (colours, fonts), base styles, keyframes
+  sitemap.ts, robots.ts     /sitemap.xml (with hreflang alternates) and /robots.txt
+  fonts/                    Inter and Manrope (self-hosted through next/font)
+components/
+  sections/                 Page sections, one folder per page (home/, about/, …)
+  ui/                       Small building blocks: Button, Link, Heading, Icon, …
+  animations/               Preloader, page transitions, smooth scroll, cursor, motion hooks
+  layout/                   Header, mobile menu, language menu, theme toggle, footer
+content/                    ALL text and data of the site, typed
+  types.ts                  The shape of every page's content
+  site.ts                   Company details, phone numbers, images, map positions
+  en/ fr/ ar/ it/ es/       One file per page per language (home.ts, about.ts, …, common.ts)
+lib/                        Helpers: languages and URLs, SEO, GSAP setup, motion preferences
+public/
+  brand/                    The logo files, unchanged originals
+  images/                   Photos (WebP), client logos, world map, videos, Open Graph image
+proxy.ts                    Language routing (English without prefix, others with)
+next.config.ts              Image settings, old .html URL redirects, caching and security headers
 ```
 
-The endpoint must accept a JSON `POST` with the fields `firstName`,
-`lastName`, `company`, `email`, `phone`, `subject` and `message`. Services
-such as Formspree, Basin or your own serverless function work.
+---
+
+## 3. Editing content
+
+Every word on the site comes from `content/<language>/<page>.ts`. Edit the text between the quotes
+and save; nothing else needs to change. The files are typed, so `npm run typecheck` (or your
+editor) points out a missing or misspelt field.
+
+- **Interface wording** (menu, footer, buttons, form messages): `content/<language>/common.ts`.
+- **Company details** shared by all languages (email, phone numbers, regional contacts, map
+  positions, image paths): `content/site.ts`.
+- **Inline formatting** inside text: `**bold**`, `*italic*`, `[link text](/contact)`.
+- **Headings** written as a list of `lines` keep their line breaks; a line with `accent: true`
+  is shown in lime.
+- **Images**: the photos come from Unsplash and are listed in `content/site.ts` (`IMAGES`) by
+  their Unsplash photo id; the CDN crops them to 1600 × 1066. To use your own photo instead, put
+  the file in `public/images/…` and replace the entry with `{ src: '/images/…', width, height }`
+  (its real size). `next/image` creates the smaller sizes automatically. Each photo's description
+  for screen readers is the `imageAlt` text next to it in `content/<language>/<page>.ts`.
+  The full list of photos and their sources is in `REPORT.md`.
+- **Adding a page**: add a folder in `app/[locale]/`, a content file per language, the page key
+  to `PAGES` in `lib/i18n.ts` (for the sitemap) and, if it belongs in the menu, to
+  `components/layout/nav.ts`.
+
+Content marked as a placeholder on the site (FAQ answers, sample Insights articles) is listed
+in `REPORT.md`.
 
 ---
 
-## 5. Speed: images, minifying and caching
+## 4. Editing colours and fonts
 
-- **Images:** after adding or replacing photos in `public/images/`, run
-  `npm run optimize-images`. It re-compresses images only when that makes them
-  clearly smaller, so it is safe to run again. Photos below the first screen
-  load lazily (`loading="lazy"`); hero photos load first (`fetchpriority="high"`).
-- **Minifying:** `npm run build` minifies the HTML, the bundled scripts and the
-  files in `public/css` and `public/js` (`scripts/minify.mjs`).
-- **Caching:** CSS and JS links carry a version (`styles.css?v=…`) that changes
-  whenever the file changes, so browsers and CDNs can keep them for a year and
-  still get updates at once. HTML is always rechecked. The rules are ready for
-  each type of host:
-  - Netlify and Cloudflare Pages: `public/_headers`
-  - Vercel: `vercel.json`
-  - cPanel / Apache: `public/.htaccess` (also turns on compression)
-- **CDN:** Netlify, Vercel and Cloudflare Pages serve the site from a global
-  CDN with compression automatically. On cPanel hosting, put the domain behind
-  Cloudflare (free plan) to get the same.
+All colours are design tokens at the top of `app/globals.css`, in the `@theme` block:
+
+```css
+--color-ink: #25221e;       /* warm charcoal */
+--color-ink-deep: #1a1815;  /* dark sections */
+--color-lime: #a2c548;      /* softened lime */
+--color-paper: #f7f4ec;     /* warm cream page background */
+…
+```
+
+These are a slightly softer, warmer version of the logo's colours (the logo image itself is
+unchanged). The 3D scenes (`components/sections/home/HeroCanvas.tsx`,
+`components/sections/contact/Globe.tsx`) repeat a few of these hex values at the top of the file,
+because WebGL cannot read CSS variables.
+
+Change a value there and every use updates (Tailwind classes such as `bg-lime` or `text-ink`
+are generated from these names). Light and dark mode map them to semantic variables
+(`--bg`, `--fg`, `--fg-muted`, `--line`, `--accent-text`…) just below. Keep text colours at a
+contrast of at least 4.5:1: lime on the light background is too pale for text, which is why
+text uses the darker shade `--color-lime-700`.
+
+Fonts are loaded in `app/[locale]/layout.tsx` (`next/font/local`) and named in `--font-sans`,
+`--font-display` and `--font-mono`.
+
+The logo files in `public/brand/` are the client's originals and must not be edited.
 
 ---
 
-## 6. Built-in behaviour to know about
+## 5. Connecting the contact form
 
-- **Intro banner:** a short animated banner plays when someone opens the site
-  and on every refresh. It does not replay when moving between pages.
-- **Refresh on desktop:** refreshing any page on a desktop computer returns
-  to the top of the home page, in the same language. Phones and tablets
-  refresh in place. This rule is in the small `<script>` inside
-  `<head>` in `src/layouts/BaseLayout.astro`.
-- **Reduced motion:** visitors who turn off animations in their device
-  settings see a calm version without the motion effects.
-- **Browsers:** current Chrome, Edge, Safari and Firefox. A few scroll-linked
-  effects only run in Chrome, Edge and Android browsers, and other browsers
-  simply show the content without them.
+The form validates in the browser and posts to `/api/contact`, which validates again and
+filters bots (a hidden honeypot field).
+
+Until a delivery service is configured, the form runs in **demo mode**: the visitor is told
+clearly that the message was not sent and is given the phone number and email address.
+
+To deliver messages, set the environment variable `CONTACT_FORWARD_URL` to an endpoint that
+accepts a JSON `POST` (for example a Formspree or Basin form endpoint, or your own mail
+function). The fields `firstName, lastName, company, email, phone, subject, message` are
+forwarded to it. Locally, put it in `.env.local`:
+
+```
+CONTACT_FORWARD_URL=https://formspree.io/f/xxxxxxx
+```
+
+---
+
+## 6. Deploying on Vercel
+
+1. Push this repository to GitHub.
+2. On <https://vercel.com/new>, import the repository. Vercel detects Next.js; keep the default
+   settings (build command `next build`, Node.js 20 or newer).
+3. Under **Settings → Environment Variables**, add `CONTACT_FORWARD_URL` if the form should
+   deliver messages (see section 5).
+4. Under **Settings → Domains**, add `www.logicielzrj.com` (the canonical address used in the
+   sitemap, canonical links and Open Graph tags is set in `lib/i18n.ts` as `SITE_URL`).
+
+Every push to the main branch then deploys automatically; other branches get preview URLs.
+
+The old `.html` addresses (`/about.html`, `/fr/services.html`, …) redirect permanently to the
+new ones, so existing links and search results keep working.
+
+---
+
+## 7. Accessibility and motion
+
+- Every animation respects the visitor's **reduced motion** setting: content is shown
+  immediately; smooth scrolling, the preloader, the 3D scenes, the cursor and the page
+  transitions are switched off, and the contact page shows the flat map instead of the globe.
+- The custom cursor, magnetic buttons, tilt, liquid image hover and the cursor spotlight only
+  run with a mouse or trackpad. The About values print their text on the card on touch screens
+  instead of flipping, and flip on keyboard focus too.
+- The two WebGL scenes (home hero, contact globe) only load on capable desktop devices
+  (no phones, no data-saver, enough memory and CPU cores); everyone else sees the static
+  gradient and the flat map. Both are hidden from screen readers: all their information is also
+  in the page text.
+- Keyboard: skip link, visible focus styles, focus trapped in the mobile menu, Escape closes menus.

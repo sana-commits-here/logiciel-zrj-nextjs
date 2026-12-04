@@ -1,0 +1,9 @@
+export { default as common } from './common';
+export { default as home } from './home';
+export { default as about } from './about';
+export { default as services } from './services';
+export { default as projects } from './projects';
+export { default as faq } from './faq';
+export { default as insights } from './insights';
+export { default as contact } from './contact';
+export { default as demo } from './demo';
