@@ -6,7 +6,7 @@ const services: ServicesContent = {
     "description": "Controlli di conformità automatizzati, automazione dei flussi di lavoro e integrazioni personalizzate: Logiciel ZRJ Inc aiuta le organizzazioni a sostituire il lavoro manuale con un’automazione affidabile."
   },
   "hero": {
-    "imageAlt": "File di armadi server in un data center luminoso",
+    "imageAlt": "Edificio moderno bianco contro un cielo azzurro",
     "breadcrumbHome": "Home",
     "eyebrow": "Servizi e soluzioni",
     "title": [
@@ -32,7 +32,7 @@ const services: ServicesContent = {
       "problem": "Le valutazioni di conformità richiedono la lettura di grandi volumi di documentazione e la ricerca manuale di evidenze per ogni requisito: un processo lento e ripetitivo.",
       "solutionLabel": "La soluzione",
       "solution": "Valutazioni automatizzate basate su regole che analizzano i documenti, individuano le evidenze pertinenti e aiutano a presentare i rilievi e le potenziali non conformità, con una revisione umana dei risultati.",
-      "imageAlt": "Mano che spunta le voci di una checklist",
+      "imageAlt": "Portatile e quaderno aperto su una scrivania bianca",
       "relatedProjects": "Vedi i progetti correlati"
     },
     {
@@ -44,7 +44,7 @@ const services: ServicesContent = {
       "problem": "Le attività ripetitive, gli aggiornamenti dei fogli di calcolo e i report compilati manualmente richiedono tempo e dipendono dalla memoria di ciascuno.",
       "solutionLabel": "La soluzione",
       "solution": "Agenti IA basati su regole che automatizzano flussi e attività operative, abbinati a integrazioni e report pianificati che fanno circolare le informazioni.",
-      "imageAlt": "Braccio robotico industriale blu su una linea di produzione"
+      "imageAlt": "Mano che appunta schede su una mappa dei processi a parete"
     },
     {
       "id": "custom-integrations",
@@ -55,7 +55,7 @@ const services: ServicesContent = {
       "problem": "Quando strumenti di sicurezza, ticket e piattaforme cloud sono scollegati, le informazioni si frammentano e i team passano da un sistema all’altro per avere una visione d’insieme.",
       "solutionLabel": "La soluzione",
       "solution": "Integrazioni personalizzate che collegano questi sistemi per centralizzare i flussi di sicurezza in un unico punto.",
-      "imageAlt": "Codice JavaScript con evidenziazione della sintassi su uno schermo scuro"
+      "imageAlt": "Cavi bianchi e grigi arrotolati"
     }
   ],
   "approach": {

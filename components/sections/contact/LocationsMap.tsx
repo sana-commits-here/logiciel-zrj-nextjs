@@ -154,9 +154,9 @@ export function LocationsMap({ content }: { content: ContactContent['locations']
               <Icon name="pin" size={18} className="mt-0.5 shrink-0 text-lime" />
               <div className="flex flex-col">
                 <span className="font-mono text-[0.65rem] uppercase tracking-wider text-gray-400">{item.region}</span>
-                <span className="flex flex-wrap items-center gap-2 font-semibold text-white">
+                <span className="flex flex-wrap items-center gap-2 font-medium text-white">
                   {item.city}
-                  {hqItem && <span className="rounded-full bg-lime px-2 py-0.5 text-[0.65rem] font-bold text-ink-deep">{content.headOfficeBadge}</span>}
+                  {hqItem && <span className="rounded-full bg-lime px-2 py-0.5 text-[0.65rem] font-medium text-ink-deep">{content.headOfficeBadge}</span>}
                 </span>
                 <span className="text-sm text-gray-400">{item.country}</span>
                 {r && (

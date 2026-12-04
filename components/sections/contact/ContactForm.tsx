@@ -93,7 +93,7 @@ export function ContactForm({ content, t }: { content: ContactContent['form']; t
     const ok = touched[name] && !err && values[name].trim();
     return (
       <div className={cn('group relative flex flex-col gap-2', full && 'sm:col-span-2')}>
-        <label htmlFor={name} className="flex items-center gap-1 text-sm font-semibold">
+        <label htmlFor={name} className="flex items-center gap-1 text-sm font-medium">
           {f.label}
           {REQUIRED.includes(name) ? (
             <span className="text-accent" aria-hidden="true">*</span>
@@ -164,7 +164,7 @@ export function ContactForm({ content, t }: { content: ContactContent['form']; t
               <motion.circle cx="40" cy="40" r="36" fill="none" stroke="#a2c548" strokeWidth="3" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 0.8, ease: 'easeInOut' }} />
               <motion.path d="M24 41 l11 11 l21 -24" fill="none" stroke="#a2c548" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 0.5, delay: 0.7, ease: 'easeOut' }} />
             </svg>
-            <h3 className="font-display text-3xl font-bold">
+            <h3 className="font-display text-3xl font-light">
               {status.mode === 'demo' ? t.form.demoTitle.replace('{name}', status.name) : t.form.sentTitle}
             </h3>
             {status.mode === 'demo' ? (
@@ -180,7 +180,7 @@ export function ContactForm({ content, t }: { content: ContactContent['form']; t
                 setTouched({});
                 setStatus({ kind: 'idle' });
               }}
-              className="inline-flex items-center gap-2 font-semibold text-accent underline-offset-4 hover:underline"
+              className="inline-flex items-center gap-2 font-medium text-accent underline-offset-4 hover:underline"
             >
               <Icon name="arrow" size={16} className="rotate-180 rtl:rotate-0" />
               {t.sendAnother}
@@ -233,7 +233,7 @@ export function ContactForm({ content, t }: { content: ContactContent['form']; t
                 type="submit"
                 disabled={status.kind === 'sending'}
                 data-magnetic=""
-                className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-sm border border-lime bg-lime px-7 font-semibold text-ink-deep transition-colors hover:bg-lime-300 disabled:cursor-progress disabled:opacity-70"
+                className="group inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-lime bg-lime px-7 font-medium text-ink-deep transition-colors hover:bg-lime-300 disabled:cursor-progress disabled:opacity-70"
               >
                 {status.kind === 'sending' ? (
                   <>

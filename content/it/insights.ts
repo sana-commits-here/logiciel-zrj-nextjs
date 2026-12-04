@@ -6,7 +6,7 @@ const insights: InsightsContent = {
     "description": "Gli approfondimenti di Logiciel ZRJ Inc: andare oltre Excel, trasformare i dati aziendali in decisioni migliori e sostituire i processi manuali con flussi di lavoro più intelligenti."
   },
   "hero": {
-    "imageAlt": "Donna che presenta un grafico al pubblico",
+    "imageAlt": "Schermo con tabelle di dati e grafici",
     "breadcrumbHome": "Home",
     "eyebrow": "Approfondimenti",
     "title": [
@@ -35,7 +35,7 @@ const insights: InsightsContent = {
       "readTime": "Lettura di 4 min",
       "title": "Perché le aziende superano Excel",
       "excerpt": "I fogli di calcolo sono un ottimo punto di partenza, ma con la crescita dei dati diventano frammentati, soggetti a errori e dipendenti dal lavoro manuale. Ecco come riconoscere il momento in cui un approccio più strutturato diventa utile.",
-      "imageAlt": "Grafico a linee in crescita sullo schermo di un computer",
+      "imageAlt": "Schermo con un grafico a barre blu",
       "lede": "Excel è uno degli strumenti aziendali più utili mai creati. Ma per molte organizzazioni è diventato silenziosamente il sistema su cui si regge tutto, ed è proprio lì che iniziano i problemi.",
       "body": [
         {
@@ -79,7 +79,7 @@ const insights: InsightsContent = {
       "readTime": "Lettura di 3 min",
       "title": "Trasformare i dati aziendali in decisioni migliori",
       "excerpt": "Le informazioni sono utili solo se le persone riescono a trovarle e a fidarsene. Organizzare i dati e renderli accessibili riduce il tempo che intercorre tra una domanda e una decisione.",
-      "imageAlt": "Donna che presenta un grafico al pubblico",
+      "imageAlt": "Schermo con tabelle di dati e grafici",
       "lede": "Alla maggior parte delle organizzazioni non mancano i dati. Mancano dati organizzati, accessibili e pronti nel momento in cui occorre prendere una decisione.",
       "body": [
         {
@@ -115,7 +115,7 @@ const insights: InsightsContent = {
       "readTime": "Lettura di 3 min",
       "title": "Dai processi manuali a flussi di lavoro più intelligenti",
       "excerpt": "Ogni organizzazione nasconde passaggi ripetitivi. Individuarli e standardizzarli è il primo passo verso un’automazione sensata.",
-      "imageAlt": "Braccio robotico bianco in uno showroom luminoso",
+      "imageAlt": "Lavagna bianca con colonne di post-it",
       "lede": "Ogni organizzazione ha processi eseguiti sempre allo stesso modo, a mano, più e più volte. È il miglior punto di partenza per l’automazione.",
       "body": [
         {

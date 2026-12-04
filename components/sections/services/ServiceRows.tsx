@@ -38,14 +38,14 @@ export function ServiceRows({ content, demoLabel }: { content: ServicesContent; 
                     <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-sm bg-danger/10 text-danger dark:text-[#f87171]">
                       <Icon name="alert" size={20} />
                     </span>
-                    <h3 className="text-lg font-bold">{s.problemLabel}</h3>
+                    <h3 className="text-lg font-medium">{s.problemLabel}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-fg-muted">{s.problem}</p>
                   </div>
                   <div className="dark rounded-sm bg-ink-deep p-6 text-fg" data-reveal>
                     <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-sm bg-lime text-ink-deep">
                       <Icon name="check" size={20} strokeWidth={2.4} />
                     </span>
-                    <h3 className="text-lg font-bold">{s.solutionLabel}</h3>
+                    <h3 className="text-lg font-medium">{s.solutionLabel}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-gray-300">{s.solution}</p>
                   </div>
                 </div>

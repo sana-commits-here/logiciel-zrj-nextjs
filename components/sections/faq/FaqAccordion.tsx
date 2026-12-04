@@ -37,7 +37,7 @@ export function FaqAccordion({ items }: { items: FaqContent['items'] }) {
                 className="group flex w-full items-center gap-6 py-7 text-start"
               >
                 <span className="font-mono text-sm text-accent">{String(i + 1).padStart(2, '0')}</span>
-                <span className="flex-1 font-display text-[clamp(1.15rem,1.8vw,1.5rem)] font-bold leading-snug transition-colors group-hover:text-accent">
+                <span className="flex-1 font-display text-[clamp(1.15rem,1.8vw,1.5rem)] font-light leading-snug transition-colors group-hover:text-accent">
                   {item.question}
                 </span>
                 <span

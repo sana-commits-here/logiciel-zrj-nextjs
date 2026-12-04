@@ -52,11 +52,11 @@ export function Approach({ content }: { content: ServicesContent['approach'] }) 
                 <li key={s.label} data-astep>
                   <span data-adot className="relative mb-8 hidden h-[15px] w-[15px] rounded-full border-2 border-lime bg-bg-muted lg:block" aria-hidden="true" />
                   <div className="glow-card h-full rounded-sm border border-line bg-surface p-8" data-tilt="4" data-reveal>
-                    <span data-aicon className="mb-6 flex h-12 w-12 items-center justify-center rounded-sm bg-ink-deep text-lime">
+                    <span data-aicon className="mb-6 flex h-12 w-12 items-center justify-center rounded-full bg-bg-muted text-fg">
                       <Icon name={ICONS[i]} size={24} />
                     </span>
                     <p className="font-mono text-xs uppercase tracking-[0.14em] text-accent">{s.label}</p>
-                    <h3 className="mt-3 text-2xl font-bold">{s.title}</h3>
+                    <h3 className="mt-3 text-2xl font-medium">{s.title}</h3>
                     <p className="mt-3 text-fg-muted">{s.text}</p>
                   </div>
                 </li>

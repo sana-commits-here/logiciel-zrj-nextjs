@@ -6,7 +6,7 @@ const faq: FaqContent = {
     "description": "Questions fréquentes sur Logiciel ZRJ Inc : contrôles de conformité automatisés, automatisation des flux de travail, intégrations personnalisées et demande de démo."
   },
   "hero": {
-    "imageAlt": "Trois collègues souriants discutant autour d’un ordinateur portable",
+    "imageAlt": "Deux collègues travaillant sur des ordinateurs portables dans un bureau lumineux",
     "breadcrumbHome": "Accueil",
     "eyebrow": "FAQ",
     "title": [

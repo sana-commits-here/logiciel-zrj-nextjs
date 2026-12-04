@@ -133,7 +133,7 @@ export function MobileMenu({
                       href={item.href}
                       onClick={onClose}
                       aria-current={current === item.href ? 'page' : undefined}
-                      className="group flex items-center justify-between py-4 font-display text-[clamp(1.7rem,6vw,3rem)] font-bold tracking-tight aria-[current]:text-lime"
+                      className="group flex items-center justify-between py-4 font-display text-[clamp(1.7rem,6vw,3rem)] font-light tracking-tight aria-[current]:text-lime"
                     >
                       <span className="flex items-baseline gap-4">
                         <span className="font-mono text-xs font-normal text-gray-500">0{i + 1}</span>

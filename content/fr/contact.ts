@@ -6,7 +6,7 @@ const contact: ContactContent = {
     "description": "Communiquez avec Logiciel ZRJ Inc ou demandez une démo. Siège social : Montréal, Canada. Téléphone : +1 514-416-9098. Emplacements en Amérique du Nord, en Europe, au Maroc et en Inde."
   },
   "hero": {
-    "imageAlt": "Couloir de bureau moderne entre des salles vitrées",
+    "imageAlt": "Intérieur de bureau moderne avec parois vitrées et plantes",
     "breadcrumbHome": "Accueil",
     "eyebrow": "Nous joindre",
     "title": [

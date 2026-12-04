@@ -14,7 +14,7 @@ export function Story({ content }: { content: AboutContent['story'] }) {
           <h2 id="story-title" className="display-lg" data-split="">{content.title}</h2>
         </div>
         <div className="flex flex-col gap-6 text-lg leading-relaxed text-fg-muted">
-          <p className="font-display text-[clamp(1.4rem,2.2vw,1.9rem)] font-semibold leading-snug text-fg" data-reveal>{content.lede}</p>
+          <p className="font-display text-[clamp(1.4rem,2.2vw,1.9rem)] font-light leading-snug text-fg" data-reveal>{content.lede}</p>
           {content.paragraphs.map((p) => (
             <p key={p.slice(0, 32)} data-reveal>{p}</p>
           ))}
@@ -44,7 +44,7 @@ export function WhatWeDo({ content }: { content: AboutContent['whatWeDo'] }) {
             {content.pillars.map((p, i) => (
               <li key={p} data-reveal className="group flex items-center gap-5 border-t border-line py-5 last:border-b">
                 <span className="font-mono text-sm text-accent">0{i + 1}</span>
-                <span className="flex-1 text-lg font-semibold transition-transform duration-500 ease-out-expo group-hover:translate-x-2 rtl:group-hover:-translate-x-2">{p}</span>
+                <span className="flex-1 text-lg font-medium transition-transform duration-500 ease-out-expo group-hover:translate-x-2 rtl:group-hover:-translate-x-2">{p}</span>
                 <Icon name="checkCircle" size={22} className="shrink-0 text-accent" />
               </li>
             ))}
@@ -73,7 +73,7 @@ export function MissionVision({ content }: { content: AboutContent['missionVisio
                 <span className="h-2 w-2 rounded-full bg-lime" />
                 {m.label}
               </p>
-              <blockquote className="font-display text-[clamp(1.8rem,3.4vw,3rem)] font-bold leading-[1.1] tracking-tight" data-scrub-words="">
+              <blockquote className="font-display text-[clamp(1.8rem,3.4vw,3rem)] font-light leading-[1.1] tracking-tight" data-scrub-words="">
                 {m.statement}
               </blockquote>
               <p className="max-w-lg text-lg text-gray-400" data-reveal>{m.text}</p>
@@ -103,7 +103,7 @@ export function Values({ content }: { content: AboutContent['values'] }) {
                 <div className="flex h-full flex-col gap-6 rounded-sm border border-line bg-surface p-7 [backface-visibility:hidden] [@media(hover:hover)]:absolute [@media(hover:hover)]:inset-0 [@media(hover:hover)]:justify-between">
                   <span className="font-mono text-sm text-accent">0{i + 1}</span>
                   <div>
-                    <h3 className="font-display text-[clamp(1.4rem,2vw,1.9rem)] font-bold leading-tight">{v.title}</h3>
+                    <h3 className="font-display text-[clamp(1.4rem,2vw,1.9rem)] font-light leading-tight">{v.title}</h3>
                     <p className="mt-3 text-fg-muted [@media(hover:hover)]:sr-only">{v.text}</p>
                   </div>
                   <span className="hidden h-10 w-10 items-center justify-center self-end rounded-full border border-line text-accent [@media(hover:hover)]:flex" aria-hidden="true">

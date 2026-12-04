@@ -35,7 +35,7 @@ export default async function ContactPage({ params }: Props) {
             <Button href="/contact?reason=demo#contact-form" arrow>{common.request_a_demo}</Button>
             <a
               href={COMPANY.phone.href}
-              className="inline-flex min-h-12 items-center gap-3 rounded-sm border border-white/40 px-6 font-semibold text-white transition-colors hover:border-white hover:bg-white hover:text-ink-deep"
+              className="inline-flex min-h-12 items-center gap-3 rounded-full border border-line bg-surface/40 px-6 font-medium text-fg transition-colors duration-500 hover:border-fg hover:bg-fg hover:text-bg"
               data-magnetic=""
             >
               <Icon name="phone" size={18} />
@@ -50,7 +50,7 @@ export default async function ContactPage({ params }: Props) {
               <div className="grid-backdrop absolute inset-0" aria-hidden="true" />
               <div className="relative">
                 <p className="eyebrow mb-4">{office.eyebrow}</p>
-                <h2 className="font-display text-3xl font-bold">{office.title}</h2>
+                <h2 className="font-display text-3xl font-light">{office.title}</h2>
                 <ul className="mt-8 flex flex-col gap-5">
                   {lines.map((l) => (
                     <li key={l.label} className="flex gap-4">
@@ -59,7 +59,7 @@ export default async function ContactPage({ params }: Props) {
                       </span>
                       <div className="flex flex-col">
                         <span className="font-mono text-[0.68rem] uppercase tracking-wider text-gray-400">{l.label}</span>
-                        <span className="text-lg font-semibold text-white">{l.value}</span>
+                        <span className="text-lg font-medium text-white">{l.value}</span>
                       </div>
                     </li>
                   ))}
@@ -69,7 +69,7 @@ export default async function ContactPage({ params }: Props) {
                   <ul className="mt-4 flex flex-col gap-3 text-sm">
                     {COMPANY.regional.map((r, i) => (
                       <li key={r.key} className="flex flex-wrap gap-x-4 gap-y-1">
-                        <span className="w-20 font-semibold text-white">{office.regions[i]}</span>
+                        <span className="w-20 font-medium text-white">{office.regions[i]}</span>
                         <a href={r.phone.href} className="text-lime hover:underline"><bdi>{r.phone.display}</bdi></a>
                         {'email' in r && <a href={`mailto:${r.email}`} className="text-lime hover:underline">{r.email}</a>}
                       </li>
@@ -80,7 +80,7 @@ export default async function ContactPage({ params }: Props) {
             </div>
 
             <div id="contact-form-card" className="scroll-mt-28 rounded-sm border border-line bg-surface p-8 md:p-10" data-reveal>
-              <h2 id="form-title" className="font-display text-3xl font-bold">{contact.form.title}</h2>
+              <h2 id="form-title" className="font-display text-3xl font-light">{contact.form.title}</h2>
               <p className="mt-3 text-fg-muted">{contact.form.intro}</p>
               <div className="mt-8">
                 <ContactForm content={contact.form} t={common} />

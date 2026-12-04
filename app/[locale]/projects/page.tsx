@@ -31,7 +31,7 @@ export default async function ProjectsPage({ params }: Props) {
         <ProjectChapters items={projects.items} />
         <CtaBand content={projects.cta} demoLabel={common.request_a_demo} />
       </main>
-      <Footer t={common} locale={locale} page="projects" credit />
+      <Footer t={common} locale={locale} page="projects" />
     </>
   );
 }

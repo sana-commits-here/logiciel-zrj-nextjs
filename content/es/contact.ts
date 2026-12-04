@@ -6,7 +6,7 @@ const contact: ContactContent = {
     "description": "Contacte a Logiciel ZRJ Inc o solicite una demo. Sede central: Montréal, Canada. Teléfono: +1 514-416-9098. Ubicaciones en América del Norte, Europa, Marruecos e India."
   },
   "hero": {
-    "imageAlt": "Pasillo de oficina moderna entre salas acristaladas",
+    "imageAlt": "Interior de oficina moderna con paredes de cristal y plantas",
     "breadcrumbHome": "Inicio",
     "eyebrow": "Contáctenos",
     "title": [

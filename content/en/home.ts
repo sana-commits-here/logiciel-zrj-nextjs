@@ -27,7 +27,7 @@ const home: HomeContent = {
       "Workflow automation",
       "Custom integrations"
     ],
-    "imageAlt": "Laptop screen showing performance analytics charts",
+    "imageAlt": "Close-up of a bright screen showing data tables and a chart",
     "cardBarsLabel": "Process overview",
     "cardFlowLabel": "Automated assessment",
     "flowSteps": [
@@ -110,7 +110,7 @@ const home: HomeContent = {
         }
       ]
     },
-    "imageAlt": "Tall stacks of paper documents and file folders in an office",
+    "imageAlt": "Sheets of white paper and paper clips on a desk",
     "quote": "“We believe automation should feel purposeful and refined.”",
     "quoteSource": "Logiciel ZRJ Inc"
   },
@@ -150,17 +150,17 @@ const home: HomeContent = {
       {
         "title": "Automated Compliance Checks",
         "text": "Run automated rule-based assessments on documents.",
-        "imageAlt": "Hand ticking off items on a checklist"
+        "imageAlt": "Laptop and open notebook on a white desk"
       },
       {
         "title": "Workflow Automation",
         "text": "Automate repetitive processes with reliable AI agents, integrations and scheduled reports.",
-        "imageAlt": "Blue industrial robot arm on a production line"
+        "imageAlt": "Hand pinning cards to a process map on a wall"
       },
       {
         "title": "Custom Integrations",
         "text": "Connect to SIEMs, ticketing systems, and cloud platforms to centralize your security workflows.",
-        "imageAlt": "JavaScript code with syntax highlighting on a dark screen"
+        "imageAlt": "Coiled white and grey cables"
       }
     ]
   },
@@ -192,7 +192,7 @@ const home: HomeContent = {
         "text": "Reviewers can examine and validate assessment findings."
       }
     ],
-    "imageAlt": "Three colleagues smiling and talking around a laptop",
+    "imageAlt": "Two colleagues working on laptops in a bright office",
     "quote": "Our solutions are made to help businesses flourish.",
     "quoteSource": "Logiciel ZRJ Inc"
   },
@@ -232,14 +232,14 @@ const home: HomeContent = {
         "name": "JUDIXIA",
         "subtitle": "AI Legal Assistant for Judges, Lawyers and Paralegals",
         "text": "Matches the facts of a case to the applicable law and case law, then gives advice and a reasoned proposed judgment.",
-        "imageAlt": "Wooden gavel resting on a closed book"
+        "imageAlt": "Long aisle between wooden library shelves full of books"
       },
       {
         "meta": "03 · Healthcare & insurance",
         "name": "SANTIXIA",
         "subtitle": "AI Healthcare Certification and Patient File Decision System",
         "text": "Supports healthcare certification and decisions on patient files and insurance claims.",
-        "imageAlt": "Doctor showing a patient medical scans on a tablet"
+        "imageAlt": "Doctor consulting a patient in a bright clinic office"
       }
     ]
   },

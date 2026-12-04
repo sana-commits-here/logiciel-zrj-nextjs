@@ -6,10 +6,16 @@ import { cn } from './cn';
 type Variant = 'primary' | 'outline' | 'light' | 'ghost';
 
 const VARIANTS: Record<Variant, string> = {
-  primary: 'bg-lime text-ink-deep border-lime hover:bg-lime-300 hover:border-lime-300',
-  outline: 'border-line-strong text-fg hover:bg-fg hover:text-bg',
-  light: 'border-white/40 text-white hover:border-white hover:bg-white hover:text-ink-deep',
+  primary: 'bg-fg text-bg border-fg',
+  outline: 'border-line text-fg bg-surface/40 hover:border-fg',
+  light: 'border-white/30 text-white hover:border-white',
   ghost: 'border-transparent text-fg hover:border-line',
+};
+const DOT: Record<Variant, string> = {
+  primary: 'bg-lime text-ink-deep',
+  outline: 'bg-fg text-bg',
+  light: 'bg-white text-ink-deep',
+  ghost: 'bg-fg text-bg',
 };
 
 interface Props {
@@ -24,18 +30,27 @@ interface Props {
   disabled?: boolean;
 }
 
-/** Button or link styled as a button. Magnetic by default; the arrow nudges forward on hover. */
+/**
+ * Pill button or link. The label rolls up on hover (a second copy slides in); the arrow sits in a
+ * small round badge that turns on hover. Magnetic by default.
+ */
 export function Button({ href, variant = 'primary', arrow, magnetic = true, className, children, ...rest }: Props) {
   const classes = cn(
-    'group relative inline-flex min-h-12 items-center justify-center gap-3 overflow-hidden rounded-sm border px-6 py-3 text-[0.95rem] font-semibold tracking-tight transition-colors duration-300 disabled:cursor-not-allowed disabled:opacity-60',
+    'group relative inline-flex min-h-12 items-center justify-center gap-3 overflow-hidden rounded-full border py-2 text-[0.95rem] font-medium tracking-tight transition-[border-color,background-color] duration-500 disabled:cursor-not-allowed disabled:opacity-60',
+    arrow ? 'ps-6 pe-2' : 'px-6',
     VARIANTS[variant],
     className,
   );
   const inner = (
     <>
-      <span className="relative">{children}</span>
+      <span className="roll relative">
+        <span>{children}</span>
+        <span aria-hidden="true">{children}</span>
+      </span>
       {arrow && (
-        <Icon name="arrow" size={18} className="relative transition-transform duration-500 ease-out-expo group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
+        <span className={cn('relative flex h-9 w-9 items-center justify-center rounded-full transition-transform duration-700 ease-out-expo group-hover:-rotate-45 rtl:group-hover:rotate-45', DOT[variant])}>
+          <Icon name="arrow" size={16} className="rtl:-scale-x-100" />
+        </span>
       )}
     </>
   );
@@ -57,7 +72,7 @@ export function Button({ href, variant = 'primary', arrow, magnetic = true, clas
 /** Text link with an arrow, e.g. "Learn more →". */
 export function ArrowLink({ href, children, srSuffix, className }: { href: string; children: ReactNode; srSuffix?: string; className?: string }) {
   return (
-    <Link href={href} className={cn('group inline-flex items-center gap-2 font-semibold text-fg', className)}>
+    <Link href={href} className={cn('group inline-flex items-center gap-2 font-medium text-fg', className)}>
       <span className="link-draw">{children}</span>
       <Icon name="arrow" size={16} className="text-accent transition-transform duration-500 ease-out-expo group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
       {srSuffix && <span className="sr-only">{srSuffix}</span>}

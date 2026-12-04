@@ -28,7 +28,7 @@ export function Clients({ content }: { content: HomeContent['clients'] }) {
                 ) : (
                   <span className="flex items-center gap-3" dir="ltr">
                     <Image src={c.badge.src} alt="" width={56} height={56} className="h-14 w-14 grayscale transition-[filter] duration-500 group-hover:grayscale-0" />
-                    <span className="font-display text-2xl font-bold" lang="en">{c.name}</span>
+                    <span className="font-display text-2xl font-light" lang="en">{c.name}</span>
                   </span>
                 )}
                 <span className="absolute bottom-4 start-4 flex items-center gap-2 font-mono text-[0.68rem] uppercase tracking-[0.14em] text-gray-600">

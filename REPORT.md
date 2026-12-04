@@ -4,6 +4,10 @@ Astro site rebuilt as a Next.js 16 (App Router) + TypeScript + Tailwind v4 site,
 (ScrollTrigger, SplitText), Lenis, Motion and React Three Fiber. Same 7 pages in the same 5
 languages (35 URLs), same content, same logo. Second round, at the client's request: bolder 3D
 animation, more interactivity, modern photos (Dacia for Autoxia) and a softer, warmer palette.
+Third round, at the client's request ("unique and fresh, not very bold"): a new, light and airy
+design. Thin display type, pill-shaped controls, a floating glass header, a drifting photo wall in
+the hero, and quieter but richer motion. The heavy 3D pieces (3D hero, photo cube, cover-flow,
+slat transitions) were removed; the contact globe stays.
 
 ---
 
@@ -43,35 +47,52 @@ tokens.
 
 ## 1b. Photos
 
-All photos were replaced with modern photos from **Unsplash**, free to use under the
+All photos were replaced (this is the third-round set) with modern photos from **Unsplash**, free to use under the
 [Unsplash License](https://unsplash.com/license) (commercial use allowed, no permission or
-attribution required; the footer still credits Unsplash). They are served from Unsplash's
-image CDN (`images.unsplash.com`, allowed in `next.config.ts`), cropped to 1600 × 1066.
+attribution required, so the site shows no photo credit). They are served from Unsplash's
+image CDN (`images.unsplash.com`, allowed in `next.config.ts`), cropped to 1600 × 1066 (hero wall tiles: 800 × 1000).
 The ids below are in `content/site.ts`; each one is the photo's address on the CDN
 (`https://images.unsplash.com/<id>`). The Autoxia project uses a photo of a recent **Dacia**
 car, as requested.
 
 | Where | Unsplash id | Shows |
 | --- | --- | --- |
-| Home hero | `photo-1551288049-bebda4e38f71` | Analytics charts on a laptop screen |
-| Home "Challenge" | `photo-1583521214690-73421a1829a9` | Stacks of paper documents and folders |
-| Home "Why", FAQ hero | `photo-1680459575585-390ed5cfcae0` | Three colleagues around a laptop |
-| CTA bands | `photo-1758518731706-be5d5230e5a5` | Team meeting in a modern office |
-| Contact hero | `photo-1497366754035-f200968a6e72` | Office hallway between glass rooms |
-| Services hero | `photo-1564457461758-8ff96e439e83` | Data centre server rows |
-| Compliance Checks | `photo-1754548930574-6a995e5eb5a7` | Hand ticking a checklist |
-| Workflow Automation | `photo-1716191299980-a6e8827ba10b` | Blue industrial robot arm |
-| Custom Integrations | `photo-1627398242454-45a1465c2479` | Code on a dark screen |
-| Projects hero | `photo-1758691736483-5f600b509962` | Presenter with charts on a big screen |
+| Home hero (wall) | `photo-1686061593213-98dad7c599b9` | Bright screen with data tables and a chart |
+| Home "Challenge" | `photo-1531347334762-59780ece5c76` | White paper and paper clips on a desk |
+| Home "Why", FAQ hero | `photo-1690383922009-477ea4edc20d` | Two colleagues on laptops in a bright office |
+| Contact hero | `photo-1765371514743-45bd8e6c0a28` | Office with glass walls and plants |
+| Services hero | `photo-1479839672679-a46483c0e7c8` | White modern building against a blue sky |
+| Compliance Checks | `photo-1518976024611-28bf4b48222e` | Laptop and open notebook on a white desk |
+| Workflow Automation | `photo-1531403009284-440f080d1e12` | Hand pinning cards to a process map |
+| Custom Integrations | `photo-1518181835702-6eef8b4b2113` | Coiled white and grey cables |
+| Projects hero | `photo-1483366774565-c783b9f70e2c` | White curved concrete building from below |
 | **Autoxia** | `photo-1697461132284-7f1110d1f061` | **Front of a blue Dacia with the Dacia logo** |
-| Judixia | `photo-1767972159871-b9f5d320be2b` | Gavel on a closed book |
-| Santixia | `photo-1758691462353-36b215702253` | Doctor showing a patient scans on a tablet |
-| About hero | `photo-1522071820081-009f0129c71c` | Colleagues working on laptops |
-| About story | `photo-1681949287382-052ea3954a51` | Colleagues in a sunlit office |
-| About office | `photo-1631193816258-28b44b21e78b` | Open-plan office |
-| Insight: beyond Excel | `photo-1587400563263-e77a5590bfe7` | Rising line graph on a screen |
-| Insight: better decisions, Insights hero | `photo-1758691736545-5c33b6255dca` | Woman presenting a chart |
-| Insight: smarter workflows | `photo-1655393001768-d946c97d6fd1` | White robotic arm |
+| Judixia | `photo-1620342217727-32395770ea17` | Aisle between wooden library shelves |
+| Santixia | `photo-1758691462878-6edc3d3da1be` | Doctor consulting a patient in a clinic office |
+| About hero | `photo-1774853094610-89be6f1a7690` | Modern office with two desks and plants |
+| About story | `photo-1724598340855-5a13537f67ac` | Laptop, open book and glasses on a desk |
+| About office | `photo-1505860422494-8782515c5341` | Daylight through a skylight on white walls |
+| Insight: beyond Excel | `photo-1686061592689-312bbfb5c055` | Screen showing a blue bar chart |
+| Insight: better decisions, Insights hero | `photo-1686061594225-3e92c0cd51b0` | Screen showing data tables and charts |
+| Insight: smarter workflows | `photo-1677506048148-0c914dd8197b` | Whiteboard with columns of sticky notes |
+
+The home hero's drifting photo wall (`HERO_WALL` in `content/site.ts`) reuses several of the photos
+above and adds seven more in the same light, airy style: `photo-1572635148687-307f8ca9b737`,
+`photo-1600172454132-ada7faa101cf`, `photo-1741874092037-80951e183ce7` (Dacia steering wheel with
+the Dacia logo), `photo-1625225230517-7426c1be750c`, `photo-1526235591527-15084c256bad`,
+`photo-1517816743773-6e0fd518b4a6` and `photo-1570993492881-25240ce854f4`. The wall is decorative
+(hidden from screen readers), so these have no alt text.
+
+**Closing-band video (CTA bands on Home, About, Services, Projects):** "People Working in an
+Office" by Kindel Media, [Pexels video 6773475](https://www.pexels.com/video/people-working-in-an-office-6773475/),
+free under the [Pexels License](https://www.pexels.com/license/) (commercial use allowed, no
+credit required). Original 3840 × 2160, 10 s. It is stored in `public/videos/` in three sizes,
+with the (unused) audio track removed and no re-encoding: `office-team-2160.mp4` (26.7 MB),
+`office-team-1080.mp4` (6.8 MB) and `office-team-720.mp4` (3.1 MB). The page plays the 4K file
+only on screens at least 2400 real pixels wide (4K and most retina screens), 1080p on ordinary
+desktops and 720p on phones. It loads only as the band comes near the screen and pauses off
+screen. `office-team-poster.jpg` is the video's first 4K frame, shown until it plays, and
+instead of it with reduced motion or data saver.
 
 The previous Wikimedia photo of a Dacia Jogger (CC BY-SA) and its credit are no longer used.
 The new image descriptions (alt text) were written for each photo in all five languages.
@@ -102,41 +123,46 @@ would break the image) or download them into `public/images/` (README, section 3
 
 | Feature | Where | Implementation |
 | --- | --- | --- |
-| Preloader with the original logo | First page of each visit, all pages | `components/animations/Preloader.tsx` (once per browser session) |
-| 3D letter-flip headings | Section headings, all pages | `data-split` → `MotionOrchestrator`: GSAP SplitText; each letter flips up in 3D (Arabic: word by word, since its letters join). The home hero headline tips its lines up in 3D. |
-| 3D "chaos to clarity" hero | Home hero | `HeroCanvas.tsx` (React Three Fiber): about 1,300 bars fly in from a scattered cloud and lock into a live, breathing 3D bar grid. The grid rises and turns lime around the pointer (with a moving lime light), a click sends a shockwave through it, the camera follows the mouse, and scrolling tilts the grid away and scatters it. Desktop only; loads on the first interaction or 4 s after load; static gradient fallback elsewhere. |
-| Pointer-depth hero visual | Home hero | `HeroVisual.tsx` (layers move at different depths with the mouse) |
+| Logo curtain | First page of a visit and every refresh | `components/animations/Preloader.tsx`: the original logo mark on a dark curtain with a progress line; the curtain is then pulled up off the page (curved lower edge) while the banner rises underneath |
+| Rising, softly focusing headings | Section headings, all pages | `data-split` → `MotionOrchestrator`: GSAP SplitText; words rise out of their line and come into focus from a slight blur (Arabic: word by word) |
+| Drifting photo wall | Home hero | `PhotoWall.tsx`: three columns of photos drift up and down at different speeds; scrolling speeds them up, and with a mouse the wall leans toward the pointer and the columns move at different depths. A frosted "live assessment" card ticks through its steps and a small chart redraws with each step. Pauses on hover and off screen. |
+| Moving light | Home and page heroes | `HeroAura.tsx`: two soft colour washes drift slowly and follow the pointer |
 | Smooth scrolling | All pages | Lenis, driven by the GSAP ticker (`SmoothScroll.tsx`) |
-| 3D scroll reveals | All pages | `data-reveal`: blocks rise and tip forward out of the page (`up`), swing in like a door (`flip`), or come forward from depth (`scale`); image masks wipe open. Batched and staggered. |
-| Parallax | Page heroes, About, Services, Projects, home "Why", CTA bands | `data-parallax` |
-| 3D photo cube | Home "Services" (pinned, 3 steps) | `ServicesScrolly.tsx`: the three service photos sit on the faces of a cube that turns to the next one at each scroll step |
+| Soft scroll reveals | All pages | `data-reveal`: blocks rise and come into focus from a slight blur (`up`), turn in gently (`flip`) or grow in (`scale`); image masks wipe open. Batched and staggered. |
+| Refresh goes home | Every page, desktop and mobile | `lib/head-script.ts`: on a browser refresh, before anything is drawn, any page goes to the home page in the same language (`/`, `/fr`, `/ar`…) and opens at the top. Ordinary links and visits are unaffected. |
+| Banner pull-up | Every page, on load and refresh | `globals.css` (`banner-pull-up`): the opening banner rises into place from below and settles to full size. Transform only, so it runs on the compositor without repainting. Waits for the preloader; scroll effects re-measure when it settles (`MotionOrchestrator.tsx`) |
+| Opening photo frames | Page heroes, CTA bands | `PageHero.tsx`, `CtaBand.tsx`: a rounded photo opens to the full width and loses its corners as it scrolls into view, the photo drifting slower than the page |
+| 4K video band | CTA bands | `CtaBand.tsx`: the 4K office video fades in over its own first frame, a soft band of light passes over it, and with a mouse it shifts toward the pointer |
+| Parallax | About, Services, Projects, home "Why" | `data-parallax` |
+| Stacking service cards | Home "Services" | `ServicesStack.tsx`: on large screens each card sticks and the next slides over it while the one underneath settles back; a simple list on small screens |
+| Chaos-to-clarity board | Home "Challenge" | `Challenge.tsx`: scattered, blurred problem cards straighten into the solution as you scroll, or with a slider the visitor can drag; screen readers get plain lists |
 | Pinned scrollytelling | Services "Approach" | `Approach.tsx` |
-| Chaos-to-clarity scrub | Home "Challenge" | `Challenge.tsx` (scattered cards straighten as you scroll) |
 | Words lighting up on scroll | About: mission and vision | `data-scrub-words` |
-| Animated counters | Home "Why" stats | `data-counter` |
+| Bento grid with counters | Home "Why" | `Why.tsx`: photo tile with the quote on frosted glass, reason tiles and counting stats (`data-counter`) |
 | Velocity-reactive ticker | Home, under the hero | `Ticker.tsx` |
-| 3D cover-flow carousel | Home "Projects" | `ProjectsShowcase.tsx`: pinned horizontal scroll on desktop, where cards turn and recede in 3D as they leave the centre; swipe/drag with snap and buttons on touch and smaller screens |
+| Project index with floating preview | Home "Projects" | `ProjectsList.tsx`: large thin project names; with a mouse a photo follows the cursor, leaning with the movement and wiping to the project under it, while the other rows fade back; photos inline on touch screens |
 | Sticky project progress rail | Projects page | `ProjectRail.tsx` |
 | Custom cursor (with labels) | All pages, mouse/trackpad only | `Cursor.tsx` (off on touch and with reduced motion) |
-| Magnetic buttons | Buttons site-wide, contact form submit | `data-magnetic` |
-| 3D tilt cards with glare | Home "Why" and clients, Services "Approach", Projects, Insights cards, footer | `data-tilt`: deeper tilt, the card lifts toward the viewer, and a glare slides across it (elements marked `data-depth` inside a card can also be lifted off it) |
-| Liquid image hover | Photos on Home, About, Services, Projects and Insights | `data-distort`: the photo under the pointer ripples like liquid (SVG turbulence + displacement, driven by GSAP); nothing runs at rest |
+| Rolling pill buttons | Buttons site-wide | `Button.tsx`: the label rolls up to a copy of itself and the arrow badge turns on hover; magnetic (`data-magnetic`) |
+| Tilt cards | Home "Why" and clients, Services "Approach", Projects, Insights cards, footer | `data-tilt`: a gentle tilt and lift with a soft glare |
+| Liquid image hover | Photos on Home, About, Services, Projects and Insights | `data-distort`: the photo under the pointer ripples slightly (SVG turbulence + displacement); nothing runs at rest |
 | Cursor spotlight | Every dark section and the footer | A soft lime glow follows the pointer |
-| 3D flip cards | About "Values" | `AboutSections.tsx`: cards turn over on hover or keyboard focus to show the text on a lime back; on touch screens the text is on the front |
-| 3D page transitions | All internal links | `PageTransition.tsx`: six ink slats swing shut in 3D, the logo mark fades in, the next page loads and the slats swing open |
-| Header that hides on scroll | All pages | `Header.tsx`: hides scrolling down, shows scrolling up; transparent over dark heroes; reading-progress line |
+| Flip cards | About "Values" | `AboutSections.tsx`: cards turn over on hover or keyboard focus to show the text on a lime back; on touch screens the text is on the front |
+| Paper-curtain page transitions | All internal links | `PageTransition.tsx`: a curved sheet in the page colour sweeps up over the page, the logo mark fades in, the next page loads and the sheet lifts away |
+| Floating glass header | All pages | `Header.tsx`: a pill-shaped bar that turns frosted once you scroll, hides scrolling down and shows scrolling up; the current page is a filled pill; reading-progress line |
 | Full-screen mobile menu | Below 1280 px | `MobileMenu.tsx`: circular wipe from the button, staggered links, focus trap, Escape closes |
 | Language switcher | Header (desktop) and mobile menu | `LanguageMenu.tsx`: stays on the same page in the other language |
 | Dark mode | Header toggle | `ThemeToggle.tsx`: follows the system until chosen, remembered |
 | Interactive compliance demo | Home "Live demo" | `LiveDemo.tsx`: React port of the original demo, plays once on view, then on demand |
 | FAQ accordion | FAQ page | `FaqAccordion.tsx` (Motion height animation) |
 | Contact form with live validation | Contact page | `ContactForm.tsx`: checks each field on leave, then live while typing; animated error messages; drawn-checkmark success state (Motion) |
-| Interactive 3D globe | Contact page | `Globe.tsx` (React Three Fiber): the continents are the dots of the site's world map placed on a sphere, markers sit at each location's real latitude/longitude, arcs fly out from Montréal, an atmosphere glows round the edge. Drag to spin; hovering a location card or a marker turns the globe to that city and shows its name. Desktop only; elsewhere the flat map (`LocationsMap.tsx`: arcs, markers and cards that highlight each other). |
-| Article card hover | Insights | 3D tilt, liquid photo, zoom and lime wash |
+| Interactive 3D globe | Contact page | `Globe.tsx` (React Three Fiber): continents as dots, markers at each location's real latitude/longitude, arcs from Montréal. Drag to spin; hovering a location turns the globe to it. Desktop only; elsewhere the flat map (`LocationsMap.tsx`). |
+| Article card hover | Insights | Tilt, liquid photo, zoom and lime wash |
 
 **Reduced motion:** with "reduce motion" set in the operating system, all of the above
-falls back to static content. Smooth scroll, the preloader, the cursor, the transitions and
-both 3D scenes are off (the contact page shows the flat map), and content is shown immediately. I verified this in the code
+falls back to static content. Smooth scroll, the preloader, the cursor, the transitions, the
+drifting photo wall and the globe are off (the contact page shows the flat map), and content is
+shown immediately. I verified this in the code
 paths; it couldn't be emulated in the test browser.
 
 ---
@@ -169,10 +195,10 @@ Content that is not final:
 
 - **Type check and lint:** `tsc` and ESLint pass with no errors or warnings.
 - **Build:** `next build` passes; all 35 pages are statically pre-rendered.
-- **Checked in the browser** (after the 3D redesign: every page in headless Chrome with a
-  software WebGL renderer, scrolled top to bottom, at 1440 and 375, in English and Arabic, light
-  and dark; no horizontal overflow, no content left hidden, no broken images, no console errors;
-  the hero scene, photo cube, cover-flow, liquid hover and globe were checked in screenshots):
+- **Checked in the browser** (after the third-round redesign: every page in headless Chrome,
+  scrolled top to bottom, at 1440 and 375, in English and Arabic, light and dark: 28 runs with
+  no horizontal overflow, no content left hidden, no broken images and no console errors; the
+  photo wall, page heroes and right-to-left layout were also checked in screenshots):
   - widths: 1440 and 375 (plus header measurements at 1280 and 1536 in every language)
   - all 7 pages: no horizontal overflow, no stuck animations, no console errors
   - Arabic right-to-left
@@ -185,7 +211,9 @@ Content that is not final:
   - Open Graph and Twitter cards
   - Organization JSON-LD
   - a localised 404 marked `noindex`
-- **Lighthouse,** production build run locally. The machine is noisy because the project
+- **Lighthouse,** production build run locally. The figures below are from the second round;
+  the third round removed three.js from the home page, so the home figures should improve, but
+  they have not been measured again yet. The machine is noisy because the project
   folder is synced by OneDrive, so scores varied by up to ±10 between identical runs.
 
 | | Accessibility | Best practices | SEO | Performance |
@@ -199,11 +227,10 @@ Content that is not final:
 animation costs a little on the home page, as expected.
 
 - On mobile the limit is the amount of JavaScript (React + router + GSAP + Lenis, about 270 KB
-  gzipped). Lighthouse's throttling model charges that download to the largest paint. The 3D
-  scenes are not loaded on phones, so they do not add to this.
-- On the desktop home page most of the blocking time is React and the start-up of the pinned
-  sections. The 3D hero (three.js) loads after the first interaction or 4 s after load, so it
-  stays off the critical path, but it can still land inside Lighthouse's measuring window.
+  gzipped). Lighthouse's throttling model charges that download to the largest paint.
+- On the desktop home page most of the blocking time was React, the start-up of the pinned
+  sections and the old 3D hero. The 3D hero is gone in the third round; the photo wall is CSS
+  animation over plain images.
 
 Changes already made for this:
 
@@ -212,8 +239,8 @@ Changes already made for this:
 - headings split lazily, just before they scroll into view
 - below-the-fold animation set-up moved to idle time
 - Motion removed from the shared header
-- three.js loaded only on capable desktops, after the first interaction; the globe only when the
-  contact page asks for it, and both scenes stop rendering when scrolled out of view
+- three.js now only used by the contact globe, loaded on capable desktops when the contact page
+  asks for it; it stops rendering when scrolled out of view
 - the liquid hover filter only runs on the image under the pointer
 
 Remaining options, each a trade-off with the brief:
@@ -221,7 +248,6 @@ Remaining options, each a trade-off with the brief:
 - drop the preloader or Lenis on mobile
 - swap the GSAP-driven reveals on mobile for CSS
 - lazy-load home sections further down the page
-- start the 3D hero only on the first interaction (no 4 s fallback)
 
 Measure on the deployed Vercel URL with PageSpeed Insights first: CDN and network conditions
 there differ from this local setup.

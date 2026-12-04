@@ -6,7 +6,7 @@ const services: ServicesContent = {
     "description": "Controles de cumplimiento automatizados, automatización de flujos de trabajo e integraciones personalizadas: Logiciel ZRJ Inc ayuda a las organizaciones a reemplazar el trabajo manual por una automatización fiable."
   },
   "hero": {
-    "imageAlt": "Filas de armarios de servidores en un centro de datos luminoso",
+    "imageAlt": "Edificio moderno blanco contra un cielo azul",
     "breadcrumbHome": "Inicio",
     "eyebrow": "Servicios y soluciones",
     "title": [
@@ -32,7 +32,7 @@ const services: ServicesContent = {
       "problem": "Las evaluaciones de cumplimiento exigen leer grandes volúmenes de documentación y buscar manualmente evidencias para cada requisito: un proceso lento y repetitivo.",
       "solutionLabel": "La solución",
       "solution": "Evaluaciones automatizadas basadas en reglas que analizan los documentos, identifican las evidencias pertinentes y ayudan a presentar los hallazgos y las posibles brechas de cumplimiento, con revisión humana de los resultados.",
-      "imageAlt": "Mano marcando los elementos de una lista de verificación",
+      "imageAlt": "Portátil y cuaderno abierto sobre un escritorio blanco",
       "relatedProjects": "Ver proyectos relacionados"
     },
     {
@@ -44,7 +44,7 @@ const services: ServicesContent = {
       "problem": "Las tareas repetitivas, las actualizaciones de hojas de cálculo y los informes compilados manualmente consumen tiempo y dependen de la memoria de cada persona.",
       "solutionLabel": "La solución",
       "solution": "Agentes de IA basados en reglas que automatizan flujos y tareas operativas, combinados con integraciones e informes programados que mantienen la información en movimiento.",
-      "imageAlt": "Brazo robótico industrial azul en una línea de producción"
+      "imageAlt": "Mano fijando tarjetas en un mapa de procesos en la pared"
     },
     {
       "id": "custom-integrations",
@@ -55,7 +55,7 @@ const services: ServicesContent = {
       "problem": "Cuando las herramientas de seguridad, los tickets y las plataformas en la nube están desconectados, la información se fragmenta y los equipos tienen que pasar de un sistema a otro para obtener una visión de conjunto.",
       "solutionLabel": "La solución",
       "solution": "Integraciones personalizadas que conectan estos sistemas para centralizar los flujos de seguridad en un solo lugar.",
-      "imageAlt": "Código JavaScript con resaltado de sintaxis en una pantalla oscura"
+      "imageAlt": "Cables blancos y grises enrollados"
     }
   ],
   "approach": {

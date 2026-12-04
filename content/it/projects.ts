@@ -6,7 +6,7 @@ const projects: ProjectsContent = {
     "description": "Autoxia, Judixia e Santixia: soluzioni di IA di Logiciel ZRJ Inc per la qualità automotive (IATF 16949), il diritto, la sanità e le assicurazioni."
   },
   "hero": {
-    "imageAlt": "Relatore che mostra grafici su un grande schermo a un pubblico seduto",
+    "imageAlt": "Edificio curvo in cemento bianco visto dal basso",
     "breadcrumbHome": "Home",
     "eyebrow": "Portfolio di progetti",
     "title": [
@@ -100,7 +100,7 @@ const projects: ProjectsContent = {
           "text": "il giudice, l’avvocato o il paralegale esamina, modifica e convalida ogni risultato."
         }
       ],
-      "imageAlt": "Martelletto da giudice in legno appoggiato su un libro chiuso"
+      "imageAlt": "Lungo corridoio tra scaffali di legno pieni di libri"
     },
     {
       "id": "santixia",
@@ -115,7 +115,7 @@ const projects: ProjectsContent = {
       "objectiveLabel": "Obiettivo",
       "objective": "Aiutare ospedali, cliniche e compagnie assicurative a prepararsi alla certificazione sanitaria, prendere decisioni più rapide e coerenti sulle cartelle dei pazienti e sui sinistri assicurativi e ridurre il lavoro di revisione manuale.",
       "features": [],
-      "imageAlt": "Medico che mostra immagini diagnostiche a un paziente su un tablet"
+      "imageAlt": "Medico che visita un paziente in un ambulatorio luminoso"
     }
   ],
   "cta": {

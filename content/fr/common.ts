@@ -56,9 +56,6 @@ const common: CommonContent = {
   "back_to_top": "Haut de page",
   "og_locale": "fr_CA",
   "og_image_alt": "Logo de Logiciel ZRJ Inc sur un tableau de bord analytique",
-  "credit_autoxia_photo": "Photos :",
-  "arrow_2": ",",
-  "credit_cropped": "",
   "form": {
     "required": "Ce champ est obligatoire.",
     "email": "Veuillez entrer une adresse courriel valide (ex. nom@entreprise.com).",

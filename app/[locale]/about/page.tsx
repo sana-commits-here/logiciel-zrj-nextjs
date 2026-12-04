@@ -25,7 +25,7 @@ export default async function AboutPage({ params }: Props) {
         <PageHero content={about.hero} image={IMAGES.about.hero} current={common.about_us} breadcrumbLabel={common.breadcrumb}>
           <div className="flex flex-wrap gap-3">
             <Button href="/contact?reason=demo#contact-form" arrow>{common.request_a_demo}</Button>
-            <Button href="/services" variant="light">{about.hero.secondaryCta}</Button>
+            <Button href="/services" variant="outline">{about.hero.secondaryCta}</Button>
           </div>
         </PageHero>
         <Story content={about.story} />

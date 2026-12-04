@@ -18,7 +18,7 @@ export function ThemeToggle({ t }: { t: CommonContent }) {
     <button
       type="button"
       onClick={toggle}
-      className="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-sm border border-line transition-colors hover:border-line-strong"
+      className="relative flex h-11 w-11 items-center justify-center overflow-hidden rounded-full border border-line transition-colors hover:border-fg"
     >
       <span className="sr-only theme-dark:hidden">{t.themeToDark}</span>
       <span className="sr-only hidden theme-dark:inline">{t.themeToLight}</span>

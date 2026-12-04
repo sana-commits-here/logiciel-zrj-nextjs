@@ -6,7 +6,7 @@ const insights: InsightsContent = {
     "description": "Insights from Logiciel ZRJ Inc on moving beyond Excel, turning business data into better decisions and replacing manual processes with smarter workflows."
   },
   "hero": {
-    "imageAlt": "Woman presenting a chart to an audience",
+    "imageAlt": "Screen showing data tables and charts",
     "breadcrumbHome": "Home",
     "eyebrow": "Insights",
     "title": [
@@ -35,7 +35,7 @@ const insights: InsightsContent = {
       "readTime": "4 min read",
       "title": "Why businesses are moving beyond Excel",
       "excerpt": "Spreadsheets are a great starting point, but as data grows they become fragmented, error-prone and dependent on manual work. Here is how to recognize when a more structured approach becomes valuable.",
-      "imageAlt": "Rising line graph on a computer screen",
+      "imageAlt": "Screen showing a blue bar chart",
       "lede": "Excel is one of the most useful business tools ever made. But for many organizations, it has quietly become the system that runs everything, and that is where problems begin.",
       "body": [
         {
@@ -79,7 +79,7 @@ const insights: InsightsContent = {
       "readTime": "3 min read",
       "title": "Turning business data into better decisions",
       "excerpt": "Information is only useful when people can find it and trust it. Organizing data and making it accessible reduces the delays between a question and a decision.",
-      "imageAlt": "Woman presenting a chart to an audience",
+      "imageAlt": "Screen showing data tables and charts",
       "lede": "Most organizations don't lack data. They lack data that is organized, accessible and ready when a decision needs to be made.",
       "body": [
         {
@@ -115,7 +115,7 @@ const insights: InsightsContent = {
       "readTime": "3 min read",
       "title": "From manual processes to smarter workflows",
       "excerpt": "Repetitive steps hide in every organization. Identifying and standardizing them is the first move toward meaningful automation.",
-      "imageAlt": "White robotic arm in a bright showroom",
+      "imageAlt": "Whiteboard with columns of sticky notes",
       "lede": "Every organization has processes that are done the same way, by hand, over and over. These are the best place to start with automation.",
       "body": [
         {

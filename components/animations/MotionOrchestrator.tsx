@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import { gsap, ScrollTrigger, SplitText, useGSAP } from '@/lib/gsap';
 import { FINE_POINTER } from '@/lib/motion-prefs';
@@ -25,6 +26,16 @@ import { introRemaining } from '@/lib/intro';
 export function MotionOrchestrator() {
   const pathname = usePathname();
 
+  // The opening banner pulls up into place on load (CSS, globals.css); scroll positions measured
+  // while it was still shifted down are re-measured once it settles.
+  useEffect(() => {
+    const settle = (e: AnimationEvent) => {
+      if (e.animationName === 'banner-pull-up') ScrollTrigger.refresh();
+    };
+    document.addEventListener('animationend', settle);
+    return () => document.removeEventListener('animationend', settle);
+  }, []);
+
   useGSAP(
     () => {
       const rtl = document.documentElement.dir === 'rtl';
@@ -44,13 +55,13 @@ export function MotionOrchestrator() {
 
           /* ---------- reveals ---------- */
           const FROM: Record<string, gsap.TweenVars> = {
-            // Default entrance: rises and tips forward out of the page (3D).
-            up: { autoAlpha: 0, y: 70, rotationX: -22, z: -60, transformPerspective: 1100, transformOrigin: '50% 100%' },
-            flip: { autoAlpha: 0, rotationY: rtl ? 35 : -35, z: -120, transformPerspective: 1100, transformOrigin: rtl ? '100% 50%' : '0% 50%' },
+            // Default entrance: rises softly out of a light blur.
+            up: { autoAlpha: 0, y: 48, filter: 'blur(8px)' },
+            flip: { autoAlpha: 0, y: 30, rotationY: rtl ? 12 : -12, transformPerspective: 1400, transformOrigin: rtl ? '100% 50%' : '0% 50%', filter: 'blur(6px)' },
             fade: { autoAlpha: 0 },
             left: { autoAlpha: 0, x: rtl ? 64 : -64 },
             right: { autoAlpha: 0, x: rtl ? -64 : 64 },
-            scale: { autoAlpha: 0, scale: 0.88, z: -80, rotationX: 10, transformPerspective: 1100 },
+            scale: { autoAlpha: 0, scale: 0.94, filter: 'blur(8px)' },
             mask: { autoAlpha: 1, clipPath: 'inset(100% 0% 0% 0%)' },
             'mask-x': { autoAlpha: 1, clipPath: rtl ? 'inset(0% 0% 0% 100%)' : 'inset(0% 100% 0% 0%)' },
           };
@@ -77,13 +88,14 @@ export function MotionOrchestrator() {
                 rotationX: 0,
                 rotationY: 0,
                 scale: 1,
+                filter: 'blur(0px)',
                 clipPath: 'inset(0% 0% 0% 0%)',
-                duration: 1.3,
+                duration: 1.4,
                 ease: 'expo.out',
                 stagger: 0.09,
                 delay,
                 overwrite: true,
-                clearProps: 'transform,clipPath',
+                clearProps: 'transform,clipPath,filter',
               });
               batch.forEach((el, i) => {
                 const media = el.querySelector('img, video');
@@ -100,23 +112,22 @@ export function MotionOrchestrator() {
             const trigger = { trigger: el, start: 'top 90%', once: true };
             SplitText.create(el, {
               // Arabic letters join, so Arabic splits by words; other languages flip letter by letter.
-              type: arabic ? 'words' : 'lines,chars',
+              type: arabic ? 'words' : 'lines,words',
               mask: arabic ? undefined : 'lines',
               autoSplit: !arabic,
               onSplit(self) {
                 el.classList.add('is-split');
+                // Line masks clip at the line box, which cuts off descenders (g, p, y) with tight
+                // display leading; let each mask reach below its line without moving the layout.
+                if (self.masks.length) gsap.set(self.masks, { paddingBottom: '0.24em', marginBottom: '-0.24em' });
                 gsap.set(el, { autoAlpha: 1 });
                 return arabic
-                  ? gsap.from(self.words, { autoAlpha: 0, y: 30, rotationX: -70, transformPerspective: 600, transformOrigin: '50% 100%', duration: 1.1, stagger: 0.05, delay: introRemaining(), scrollTrigger: trigger })
-                  : gsap.from(self.chars, {
-                      yPercent: 110,
-                      rotationX: -95,
-                      z: -40,
-                      transformPerspective: 500,
-                      transformOrigin: '50% 100% -12px',
-                      duration: 1.25,
+                  ? gsap.from(self.words, { autoAlpha: 0, y: 24, filter: 'blur(6px)', duration: 1.2, stagger: 0.05, ease: 'expo.out', delay: introRemaining(), scrollTrigger: trigger })
+                  : gsap.from(self.words, {
+                      yPercent: 135,
+                      duration: 1.4,
                       ease: 'expo.out',
-                      stagger: { each: 0.018, from: rtl ? 'end' : 'start' },
+                      stagger: 0.035,
                       delay: introRemaining(),
                       scrollTrigger: trigger,
                     });
@@ -147,11 +158,8 @@ export function MotionOrchestrator() {
             if (pre.length) {
               gsap.set(el, { autoAlpha: 1 });
               gsap.from(pre, {
-                yPercent: 115,
-                rotationX: -60,
-                transformPerspective: 800,
-                transformOrigin: '50% 100%',
-                duration: 1.4,
+                yPercent: 135,
+                duration: 1.6,
                 ease: 'expo.out',
                 stagger: 0.1,
                 delay: introRemaining(),
@@ -214,7 +222,7 @@ export function MotionOrchestrator() {
           });
 
           q('[data-tilt]').forEach((el) => {
-            const max = Number(el.dataset.tilt || 10);
+            const max = Number(el.dataset.tilt || 4);
             gsap.set(el, { transformPerspective: 900, transformStyle: 'preserve-3d' });
             // A light glare that slides across the card, opposite the pointer.
             const glare = document.createElement('span');
@@ -233,7 +241,7 @@ export function MotionOrchestrator() {
               el.style.setProperty('--my', `${py * 100}%`);
               ry((px - 0.5) * max * 2);
               rx(-(py - 0.5) * max * 2);
-              lift(24);
+              lift(10);
             };
             const enter = () => {
               layers.forEach((l) => gsap.to(l, { z: Number(l.dataset.depth || 30), duration: 0.6, ease: 'power3.out' }));
@@ -287,8 +295,8 @@ export function MotionOrchestrator() {
                 current = media;
                 media.style.filter = 'url(#liquid)';
                 gsap.killTweensOf(state);
-                gsap.to(state, { scale: 38, duration: 0.5, ease: 'power2.out', onUpdate: apply });
-                gsap.to(state, { scale: 10, duration: 1.4, delay: 0.5, ease: 'power2.out', onUpdate: apply });
+                gsap.to(state, { scale: 18, duration: 0.6, ease: 'power2.out', onUpdate: apply });
+                gsap.to(state, { scale: 6, duration: 1.6, delay: 0.6, ease: 'power2.out', onUpdate: apply });
               };
               const move = (e: PointerEvent) => {
                 const r = el.getBoundingClientRect();

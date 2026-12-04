@@ -15,7 +15,7 @@ export function Heading({
   text,
   className,
   id,
-  accentClassName = 'text-accent',
+  accentClassName = 'accent-line',
 }: {
   as?: Tag;
   lines?: HeadingLines;
@@ -31,7 +31,9 @@ export function Heading({
           // The space between block lines is invisible but keeps words apart for screen readers and search.
           <Fragment key={i}>
             {i > 0 && ' '}
-            <span className="line block overflow-hidden pb-[0.08em]">
+            {/* The mask reaches below the line (padding, cancelled by a negative margin) so descenders
+                such as g, p and y are not cut off. */}
+            <span className="line -mb-[0.24em] block overflow-hidden pb-[0.24em]">
               <span className={cn('block', l.accent && accentClassName)}>
                 <RichText text={l.text} />
               </span>

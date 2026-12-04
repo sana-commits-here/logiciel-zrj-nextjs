@@ -6,7 +6,7 @@ const faq: FaqContent = {
     "description": "Frequently asked questions about Logiciel ZRJ Inc: automated compliance checks, workflow automation, custom integrations and how to request a demo."
   },
   "hero": {
-    "imageAlt": "Three colleagues smiling and talking around a laptop",
+    "imageAlt": "Two colleagues working on laptops in a bright office",
     "breadcrumbHome": "Home",
     "eyebrow": "FAQ",
     "title": [

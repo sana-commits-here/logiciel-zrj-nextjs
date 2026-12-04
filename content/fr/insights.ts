@@ -6,7 +6,7 @@ const insights: InsightsContent = {
     "description": "Les perspectives de Logiciel ZRJ Inc : dépasser Excel, transformer les données d’affaires en meilleures décisions et remplacer les processus manuels par des flux de travail plus intelligents."
   },
   "hero": {
-    "imageAlt": "Femme présentant un graphique à un public",
+    "imageAlt": "Écran affichant des tableaux de données et des graphiques",
     "breadcrumbHome": "Accueil",
     "eyebrow": "Perspectives",
     "title": [
@@ -35,7 +35,7 @@ const insights: InsightsContent = {
       "readTime": "Lecture de 4 min",
       "title": "Pourquoi les entreprises dépassent Excel",
       "excerpt": "Les tableurs sont un excellent point de départ, mais à mesure que les données augmentent, ils deviennent fragmentés, sujets aux erreurs et dépendants du travail manuel. Voici comment reconnaître le moment où une approche plus structurée devient utile.",
-      "imageAlt": "Courbe ascendante sur un écran d’ordinateur",
+      "imageAlt": "Écran affichant un graphique à barres bleu",
       "lede": "Excel est l’un des outils d’affaires les plus utiles jamais créés. Mais pour bien des organisations, il est discrètement devenu le système qui fait tout tourner, et c’est là que les problèmes commencent.",
       "body": [
         {
@@ -79,7 +79,7 @@ const insights: InsightsContent = {
       "readTime": "Lecture de 3 min",
       "title": "Transformer les données d’affaires en meilleures décisions",
       "excerpt": "L’information n’est utile que si les gens peuvent la trouver et s’y fier. Organiser les données et les rendre accessibles réduit le délai entre une question et une décision.",
-      "imageAlt": "Femme présentant un graphique à un public",
+      "imageAlt": "Écran affichant des tableaux de données et des graphiques",
       "lede": "La plupart des organisations ne manquent pas de données. Elles manquent de données organisées, accessibles et prêtes au moment où une décision doit être prise.",
       "body": [
         {
@@ -115,7 +115,7 @@ const insights: InsightsContent = {
       "readTime": "Lecture de 3 min",
       "title": "Des processus manuels aux flux de travail intelligents",
       "excerpt": "Chaque organisation cache des étapes répétitives. Les repérer et les normaliser est le premier pas vers une automatisation qui a du sens.",
-      "imageAlt": "Bras robotique blanc dans une salle d’exposition lumineuse",
+      "imageAlt": "Tableau blanc avec des colonnes de notes autocollantes",
       "lede": "Chaque organisation a des processus exécutés de la même façon, à la main, encore et encore. C’est le meilleur point de départ pour l’automatisation.",
       "body": [
         {

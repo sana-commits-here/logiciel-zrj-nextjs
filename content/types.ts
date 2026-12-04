@@ -300,9 +300,6 @@ export interface CommonContent {
   back_to_top: string;
   og_locale: string;
   og_image_alt: string;
-  credit_autoxia_photo: string;
-  arrow_2: string;
-  credit_cropped: string;
   /** Contact form messages. `demoTitle` uses {name}; the *Body strings may contain simple HTML links. */
   form: {
     required: string;

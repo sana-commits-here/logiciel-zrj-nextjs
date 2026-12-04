@@ -152,11 +152,11 @@ export function LiveDemo({ content, data }: { content: HomeContent['demo']; data
                     }}
                     className="sr-only"
                   />
-                  <span className={cn('flex h-11 w-11 shrink-0 items-center justify-center rounded-sm font-mono text-[0.65rem] font-bold', docId === d.id ? 'bg-ink-deep text-lime' : 'bg-bg-muted text-fg-muted')}>
+                  <span className={cn('flex h-11 w-11 shrink-0 items-center justify-center rounded-sm font-mono text-[0.65rem] font-medium', docId === d.id ? 'bg-ink-deep text-lime' : 'bg-bg-muted text-fg-muted')}>
                     {d.kind}
                   </span>
                   <span className="flex min-w-0 flex-col">
-                    <strong className="truncate text-sm font-semibold" dir="auto">{data.docs[d.id].file}</strong>
+                    <strong className="truncate text-sm font-medium" dir="auto">{data.docs[d.id].file}</strong>
                     <small className="text-xs text-fg-muted">{d.product}</small>
                   </span>
                 </label>
@@ -170,7 +170,7 @@ export function LiveDemo({ content, data }: { content: HomeContent['demo']; data
               onClick={() => run(docId)}
               disabled={running}
               data-magnetic=""
-              className="inline-flex min-h-12 items-center gap-3 rounded-sm border border-lime bg-lime px-6 font-semibold text-ink-deep transition-colors hover:bg-lime-300 disabled:cursor-progress disabled:opacity-70"
+              className="inline-flex min-h-12 items-center gap-3 rounded-full border border-lime bg-lime px-6 font-medium text-ink-deep transition-colors hover:bg-lime-300 disabled:cursor-progress disabled:opacity-70"
             >
               {running ? <span className="h-4 w-4 animate-spin rounded-full border-2 border-ink-deep border-t-transparent" /> : <Icon name="play" size={16} />}
               {running ? ui.running : phase === 'done' ? ui.again : ui.run}
@@ -194,7 +194,7 @@ export function LiveDemo({ content, data }: { content: HomeContent['demo']; data
               <Icon name="doc" size={15} />
               <span className="truncate">{doc.file}</span>
             </span>
-            <span className="ms-auto rounded-sm bg-lime px-2 py-0.5 font-mono text-[0.65rem] font-bold text-ink-deep">AI</span>
+            <span className="ms-auto rounded-sm bg-lime px-2 py-0.5 font-mono text-[0.65rem] font-medium text-ink-deep">AI</span>
           </div>
 
           <div className="grid md:grid-cols-[1.1fr_1fr]">
@@ -248,7 +248,7 @@ export function LiveDemo({ content, data }: { content: HomeContent['demo']; data
                       strokeDashoffset={100 - score}
                     />
                   </svg>
-                  <p className="absolute inset-0 flex items-center justify-center font-display text-2xl font-bold tabular-nums" dir="ltr">
+                  <p className="absolute inset-0 flex items-center justify-center font-display text-2xl font-light tabular-nums" dir="ltr">
                     {score}
                     <span className="text-sm text-gray-400">%</span>
                   </p>
@@ -267,11 +267,11 @@ export function LiveDemo({ content, data }: { content: HomeContent['demo']; data
                       onBlur={() => setFocusLine(null)}
                       className="flex animate-[result-in_0.45s_var(--ease-out-expo)_both] gap-3 rounded-sm border border-white/10 bg-white/[0.03] p-3 text-sm"
                     >
-                      <span className={cn('h-fit shrink-0 rounded-sm px-2 py-0.5 font-mono text-[0.65rem] font-bold uppercase', STATUS_STYLE[r.status])}>
+                      <span className={cn('h-fit shrink-0 rounded-sm px-2 py-0.5 font-mono text-[0.65rem] font-medium uppercase', STATUS_STYLE[r.status])}>
                         {ui.status[r.status]}
                       </span>
                       <span className="flex flex-col gap-0.5">
-                        <strong className="font-semibold text-gray-100">{(r.id ? `${r.id} · ` : '') + r.title}</strong>
+                        <strong className="font-medium text-gray-100">{(r.id ? `${r.id} · ` : '') + r.title}</strong>
                         <small className="text-gray-400">{r.note || (r.line !== null ? ui.evidence.replace('{ref}', lineRef(doc.lines[r.line])) : '')}</small>
                       </span>
                     </li>

@@ -56,9 +56,6 @@ const common: CommonContent = {
   "back_to_top": "Volver arriba",
   "og_locale": "es_ES",
   "og_image_alt": "Logo de Logiciel ZRJ Inc sobre un panel de análisis",
-  "credit_autoxia_photo": "Fotos:",
-  "arrow_2": ",",
-  "credit_cropped": "",
   "form": {
     "required": "Este campo es obligatorio.",
     "email": "Introduzca una dirección de correo electrónico válida (p. ej., nombre@empresa.com).",

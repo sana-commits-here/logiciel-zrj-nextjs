@@ -33,41 +33,63 @@ export interface ImageAsset {
  * served from Unsplash's image CDN and cropped there to 1600 × 1066 so next/image knows the size.
  * The full list with links is in REPORT.md.
  */
-const photo = (id: string, width = 1600, height = 1066): ImageAsset => ({
-  src: `https://images.unsplash.com/${id}?w=${width}&h=${height}&fit=crop&crop=entropy&q=80&auto=format`,
+const photo = (id: string, width = 1600, height = 1066, quality = 80): ImageAsset => ({
+  src: `https://images.unsplash.com/${id}?w=${width}&h=${height}&fit=crop&crop=entropy&q=${quality}&auto=format`,
   width,
   height,
 });
 
 export const IMAGES = {
-  heroDashboard: photo('photo-1551288049-bebda4e38f71'),
-  manualPaperwork: photo('photo-1583521214690-73421a1829a9'),
-  teamCollaboration: photo('photo-1680459575585-390ed5cfcae0'),
-  ctaMeeting: photo('photo-1758518731706-be5d5230e5a5'),
-  officeCorridor: photo('photo-1497366754035-f200968a6e72'),
+  heroDashboard: photo('photo-1686061593213-98dad7c599b9'),
+  manualPaperwork: photo('photo-1531347334762-59780ece5c76'),
+  teamCollaboration: photo('photo-1690383922009-477ea4edc20d'),
+  officeCorridor: photo('photo-1765371514743-45bd8e6c0a28'),
   services: {
-    hero: photo('photo-1564457461758-8ff96e439e83'),
-    'compliance-checks': photo('photo-1754548930574-6a995e5eb5a7'),
-    'workflow-automation': photo('photo-1716191299980-a6e8827ba10b'),
-    'custom-integrations': photo('photo-1627398242454-45a1465c2479'),
+    hero: photo('photo-1479839672679-a46483c0e7c8'),
+    'compliance-checks': photo('photo-1518976024611-28bf4b48222e'),
+    'workflow-automation': photo('photo-1531403009284-440f080d1e12'),
+    'custom-integrations': photo('photo-1518181835702-6eef8b4b2113'),
   },
   projects: {
-    hero: photo('photo-1758691736483-5f600b509962'),
+    hero: photo('photo-1483366774565-c783b9f70e2c'),
     autoxia: photo('photo-1697461132284-7f1110d1f061'),
-    judixia: photo('photo-1767972159871-b9f5d320be2b'),
-    santixia: photo('photo-1758691462353-36b215702253'),
+    judixia: photo('photo-1620342217727-32395770ea17'),
+    santixia: photo('photo-1758691462878-6edc3d3da1be'),
   },
   about: {
-    hero: photo('photo-1522071820081-009f0129c71c'),
-    story: photo('photo-1681949287382-052ea3954a51'),
-    office: photo('photo-1631193816258-28b44b21e78b'),
+    hero: photo('photo-1774853094610-89be6f1a7690'),
+    story: photo('photo-1724598340855-5a13537f67ac'),
+    office: photo('photo-1505860422494-8782515c5341'),
   },
   insights: {
-    'beyond-excel': photo('photo-1587400563263-e77a5590bfe7'),
-    'better-decisions': photo('photo-1758691736545-5c33b6255dca'),
-    'smarter-workflows': photo('photo-1655393001768-d946c97d6fd1'),
+    'beyond-excel': photo('photo-1686061592689-312bbfb5c055'),
+    'better-decisions': photo('photo-1686061594225-3e92c0cd51b0'),
+    'smarter-workflows': photo('photo-1677506048148-0c914dd8197b'),
   },
   worldDots: { src: '/images/general/world-dots.svg', width: 1000, height: 414 },
+} as const;
+
+/**
+ * Home hero photo wall: three columns of portrait photos that drift up and down (decorative).
+ * Same Unsplash source; see REPORT.md.
+ */
+const tile = (id: string) => photo(id, 800, 1000);
+export const HERO_WALL: ImageAsset[][] = [
+  [tile('photo-1686061593213-98dad7c599b9'), tile('photo-1572635148687-307f8ca9b737'), tile('photo-1697461132284-7f1110d1f061'), tile('photo-1600172454132-ada7faa101cf')],
+  [tile('photo-1741874092037-80951e183ce7'), tile('photo-1531403009284-440f080d1e12'), tile('photo-1625225230517-7426c1be750c'), tile('photo-1724598340855-5a13537f67ac')],
+  [tile('photo-1526235591527-15084c256bad'), tile('photo-1517816743773-6e0fd518b4a6'), tile('photo-1690383922009-477ea4edc20d'), tile('photo-1570993492881-25240ce854f4')],
+];
+
+/**
+ * Closing-band video: "People Working in an Office" by Kindel Media, Pexels video 6773475
+ * (free Pexels License, no credit required), in three sizes. The page picks one by screen size.
+ */
+export const CTA_VIDEO = {
+  720: '/videos/office-team-720.mp4',
+  1080: '/videos/office-team-1080.mp4',
+  2160: '/videos/office-team-2160.mp4',
+  /** First 4K frame of the video, shown until it plays (and instead of it with reduced motion). */
+  poster: { src: '/videos/office-team-poster.jpg', width: 3840, height: 2160 },
 } as const;
 
 /** Short muted loops; a small file for phones and a 1280px file for larger screens. */
@@ -111,10 +133,3 @@ export const MAP_COORDS: Record<string, { lat: number; lon: number }> = {
   hyderabad: { lat: 17.39, lon: 78.49 },
 };
 
-/** Photo credit shown in the footer (Unsplash; no attribution is required, but it is given). */
-export const PHOTO_CREDIT = {
-  author: 'Unsplash',
-  source: 'https://unsplash.com',
-  license: 'Unsplash License',
-  licenseUrl: 'https://unsplash.com/license',
-} as const;

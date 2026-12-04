@@ -27,7 +27,7 @@ const home: HomeContent = {
       "Automazione dei flussi di lavoro",
       "Integrazioni personalizzate"
     ],
-    "imageAlt": "Schermo di un portatile con grafici di analisi delle prestazioni",
+    "imageAlt": "Primo piano di uno schermo luminoso con tabelle di dati e un grafico",
     "cardBarsLabel": "Panoramica del processo",
     "cardFlowLabel": "Valutazione automatizzata",
     "flowSteps": [
@@ -110,7 +110,7 @@ const home: HomeContent = {
         }
       ]
     },
-    "imageAlt": "Alte pile di documenti cartacei e cartelline in un ufficio",
+    "imageAlt": "Fogli di carta bianca e graffette su una scrivania",
     "quote": "«Crediamo che l’automazione debba essere utile e curata.»",
     "quoteSource": "Logiciel ZRJ Inc"
   },
@@ -150,17 +150,17 @@ const home: HomeContent = {
       {
         "title": "Controlli di conformità automatizzati",
         "text": "Valutazioni documentali automatizzate basate su regole.",
-        "imageAlt": "Mano che spunta le voci di una checklist"
+        "imageAlt": "Portatile e quaderno aperto su una scrivania bianca"
       },
       {
         "title": "Automazione dei flussi di lavoro",
         "text": "Automatizzate i processi ripetitivi con agenti IA affidabili, integrazioni e report pianificati.",
-        "imageAlt": "Braccio robotico industriale blu su una linea di produzione"
+        "imageAlt": "Mano che appunta schede su una mappa dei processi a parete"
       },
       {
         "title": "Integrazioni personalizzate",
         "text": "Collegate SIEM, strumenti di ticketing e piattaforme cloud per centralizzare i vostri flussi di sicurezza.",
-        "imageAlt": "Codice JavaScript con evidenziazione della sintassi su uno schermo scuro"
+        "imageAlt": "Cavi bianchi e grigi arrotolati"
       }
     ]
   },
@@ -192,7 +192,7 @@ const home: HomeContent = {
         "text": "I revisori possono esaminare e convalidare i risultati di valutazione."
       }
     ],
-    "imageAlt": "Tre colleghi sorridenti che discutono attorno a un portatile",
+    "imageAlt": "Due colleghi che lavorano ai portatili in un ufficio luminoso",
     "quote": "Le nostre soluzioni aiutano le aziende a prosperare.",
     "quoteSource": "Logiciel ZRJ Inc"
   },
@@ -232,14 +232,14 @@ const home: HomeContent = {
         "name": "JUDIXIA",
         "subtitle": "Assistente giuridico basato sull’IA per giudici, avvocati e paralegali",
         "text": "Collega i fatti di una causa alle norme e alla giurisprudenza applicabili, quindi formula un parere e una proposta di sentenza motivata.",
-        "imageAlt": "Martelletto da giudice in legno appoggiato su un libro chiuso"
+        "imageAlt": "Lungo corridoio tra scaffali di legno pieni di libri"
       },
       {
         "meta": "03 · Sanità e assicurazioni",
         "name": "SANTIXIA",
         "subtitle": "Sistema basato sull’IA per la certificazione sanitaria e le decisioni sulle cartelle dei pazienti",
         "text": "Supporta la certificazione sanitaria e le decisioni sulle cartelle dei pazienti e sui sinistri assicurativi.",
-        "imageAlt": "Medico che mostra immagini diagnostiche a un paziente su un tablet"
+        "imageAlt": "Medico che visita un paziente in un ambulatorio luminoso"
       }
     ]
   },

@@ -6,7 +6,7 @@ const insights: InsightsContent = {
     "description": "Perspectivas de Logiciel ZRJ Inc: ir más allá de Excel, convertir los datos empresariales en mejores decisiones y reemplazar los procesos manuales por flujos de trabajo más inteligentes."
   },
   "hero": {
-    "imageAlt": "Mujer presentando un gráfico ante un público",
+    "imageAlt": "Pantalla con tablas de datos y gráficos",
     "breadcrumbHome": "Inicio",
     "eyebrow": "Perspectivas",
     "title": [
@@ -35,7 +35,7 @@ const insights: InsightsContent = {
       "readTime": "Lectura de 4 min",
       "title": "Por qué las empresas están yendo más allá de Excel",
       "excerpt": "Las hojas de cálculo son un excelente punto de partida, pero a medida que los datos crecen se vuelven fragmentadas, propensas a errores y dependientes del trabajo manual. Así es como puede reconocer cuándo un enfoque más estructurado resulta valioso.",
-      "imageAlt": "Gráfico de líneas ascendente en la pantalla de un ordenador",
+      "imageAlt": "Pantalla con un gráfico de barras azul",
       "lede": "Excel es una de las herramientas empresariales más útiles jamás creadas. Pero para muchas organizaciones se ha convertido silenciosamente en el sistema que lo gestiona todo, y ahí es donde empiezan los problemas.",
       "body": [
         {
@@ -79,7 +79,7 @@ const insights: InsightsContent = {
       "readTime": "Lectura de 3 min",
       "title": "Convertir los datos empresariales en mejores decisiones",
       "excerpt": "La información solo es útil cuando las personas pueden encontrarla y confiar en ella. Organizar los datos y hacerlos accesibles reduce los plazos entre una pregunta y una decisión.",
-      "imageAlt": "Mujer presentando un gráfico ante un público",
+      "imageAlt": "Pantalla con tablas de datos y gráficos",
       "lede": "A la mayoría de las organizaciones no les faltan datos. Les faltan datos organizados, accesibles y disponibles en el momento en que hay que tomar una decisión.",
       "body": [
         {
@@ -115,7 +115,7 @@ const insights: InsightsContent = {
       "readTime": "Lectura de 3 min",
       "title": "De los procesos manuales a flujos de trabajo más inteligentes",
       "excerpt": "En toda organización se esconden pasos repetitivos. Identificarlos y estandarizarlos es el primer paso hacia una automatización con sentido.",
-      "imageAlt": "Brazo robótico blanco en una sala de exposición luminosa",
+      "imageAlt": "Pizarra blanca con columnas de notas adhesivas",
       "lede": "Toda organización tiene procesos que se realizan de la misma manera, a mano, una y otra vez. Ese es el mejor punto de partida para la automatización.",
       "body": [
         {

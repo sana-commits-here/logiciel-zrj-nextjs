@@ -7,7 +7,6 @@ import type { CommonContent } from '@/content/types';
 import { COMPANY, LOGO } from '@/content/site';
 import { Link } from '@/components/ui/Link';
 import { Button } from '@/components/ui/Button';
-import { Icon } from '@/components/ui/Icon';
 import { cn } from '@/components/ui/cn';
 import { localize, stripLocale } from '@/lib/i18n';
 import { useLocale } from '@/components/animations/PageTransition';
@@ -17,8 +16,9 @@ import { MobileMenu } from './MobileMenu';
 import { navItems } from './nav';
 
 /**
- * Sticky header: transparent over the dark hero, solid once scrolled; slides away when scrolling
- * down and comes back when scrolling up. A lime line under it shows reading progress.
+ * Floating header: a glass pill with the navigation in a centred capsule (the current page is a
+ * filled pill). Clear at the top of the page, frosted once scrolled; slides away when scrolling
+ * down and comes back when scrolling up. A hairline along its bottom shows reading progress.
  */
 export function Header({ t }: { t: CommonContent }) {
   const locale = useLocale();
@@ -66,42 +66,23 @@ export function Header({ t }: { t: CommonContent }) {
     <>
       <header
         className={cn(
-          'fixed inset-x-0 top-0 z-50 transition-[transform,background-color,box-shadow] duration-500 ease-out-expo',
-          hidden && !menuOpen ? '-translate-y-full' : 'translate-y-0',
-          atTop ? 'dark bg-transparent' : 'bg-bg/85 shadow-[0_1px_0_var(--line)] backdrop-blur-xl',
+          'fixed inset-x-0 top-0 z-50 px-3 pt-3 transition-transform duration-700 ease-out-expo md:px-5 md:pt-4',
+          hidden && !menuOpen ? '-translate-y-[130%]' : 'translate-y-0',
         )}
       >
-        {/* Top bar: contact details, only at the top of the page */}
         <div
           className={cn(
-            'hidden overflow-hidden border-b border-white/10 text-[0.8rem] text-gray-300 transition-[max-height,opacity] duration-500 ease-out-expo lg:block',
-            atTop ? 'max-h-10 opacity-100' : 'max-h-0 opacity-0',
+            'relative mx-auto flex h-16 max-w-[1500px] items-center justify-between gap-4 rounded-full border ps-3 pe-2 text-fg transition-[background-color,border-color,box-shadow] duration-700 ease-out-expo',
+            atTop
+              ? 'border-transparent bg-transparent'
+              : 'border-line bg-surface/70 shadow-[0_20px_50px_-30px_rgb(26_24_21/0.35)] backdrop-blur-xl',
           )}
         >
-          <div className="container-wide flex h-10 items-center justify-between gap-6">
-            <span className="flex items-center gap-2">
-              <Icon name="pin" size={15} className="text-lime" />
-              {t.topbar_head_office}
-            </span>
-            <div className="flex items-center gap-6">
-              <a href={COMPANY.phone.href} className="flex items-center gap-2 hover:text-white">
-                <Icon name="phone" size={15} className="text-lime" />
-                <bdi>{COMPANY.phone.display}</bdi>
-              </a>
-              <a href={`mailto:${COMPANY.email}`} className="flex items-center gap-2 hover:text-white">
-                <Icon name="mail" size={15} className="text-lime" />
-                {COMPANY.email}
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div className="container-wide flex h-[72px] items-center justify-between gap-6 text-fg">
-          <Link href="/" className="group flex shrink-0 items-center gap-3">
-            <Image src={LOGO.mark.src} alt="" width={40} height={40} priority className="transition-transform duration-700 ease-out-expo group-hover:rotate-[30deg]" />
+          <Link href="/" className="group flex shrink-0 items-center gap-3 rounded-full pe-2">
+            <Image src={LOGO.mark.src} alt="" width={40} height={40} priority className="transition-transform duration-1000 ease-out-expo group-hover:rotate-[60deg]" />
             <span className="flex flex-col leading-none" dir="ltr">
-              <span className="font-display text-[1.05rem] font-bold tracking-tight">{COMPANY.name}</span>
-              <span className="mt-1 font-mono text-[0.62rem] uppercase tracking-[0.14em] text-fg-muted" dir="auto">
+              <span className="font-display text-[1rem] font-semibold tracking-tight">{COMPANY.name}</span>
+              <span className="mt-1 text-[0.68rem] tracking-wide text-fg-muted" dir="auto">
                 {t.intelligence_automation}
               </span>
             </span>
@@ -109,8 +90,8 @@ export function Header({ t }: { t: CommonContent }) {
             <span className="sr-only"> — {t.home}</span>
           </Link>
 
-          <nav aria-label={t.nav_main_label} className="hidden xl:block">
-            <ul className="flex items-center gap-1">
+          <nav aria-label={t.nav_main_label} className="absolute start-1/2 hidden -translate-x-1/2 xl:block rtl:translate-x-1/2">
+            <ul className="flex items-center gap-0.5 rounded-full border border-line bg-surface/60 p-1 backdrop-blur-md">
               {items.map((item) => {
                 const active = current === item.href;
                 return (
@@ -119,9 +100,8 @@ export function Header({ t }: { t: CommonContent }) {
                       href={item.href}
                       aria-current={active ? 'page' : undefined}
                       className={cn(
-                        'relative block whitespace-nowrap px-2.5 py-2 text-[0.9rem] font-medium 2xl:px-3 transition-colors hover:text-accent',
-                        'after:absolute after:inset-x-3 after:bottom-0.5 after:h-0.5 after:origin-left after:bg-lime after:transition-transform after:duration-500 after:ease-out-expo rtl:after:origin-right',
-                        active ? 'after:scale-x-100' : 'after:scale-x-0 hover:after:scale-x-100',
+                        'block whitespace-nowrap rounded-full px-3.5 py-2 text-[0.86rem] transition-colors duration-500 2xl:px-4',
+                        active ? 'bg-fg text-bg' : 'text-fg-muted hover:bg-bg-muted hover:text-fg',
                       )}
                     >
                       {item.label}
@@ -132,32 +112,32 @@ export function Header({ t }: { t: CommonContent }) {
             </ul>
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5">
             <LanguageMenu t={t} />
             <ThemeToggle t={t} />
-            {/* Hidden from xl to 2xl: with the full nav showing there isn't room in the longer languages. */}
             <span className="hidden md:block xl:hidden 2xl:block">
-              <Button href="/contact?reason=demo#contact-form" arrow className="!min-h-10 whitespace-nowrap !px-4 text-sm">
+              <Button href="/contact?reason=demo#contact-form" arrow className="!min-h-11 whitespace-nowrap text-sm">
                 {t.request_a_demo}
               </Button>
             </span>
             <button
               type="button"
-              className="flex h-10 w-10 items-center justify-center rounded-sm border border-line xl:hidden"
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-fg text-bg xl:hidden"
               aria-expanded={menuOpen}
               aria-controls="mobile-menu"
               aria-label={t.open_menu}
               onClick={() => setMenuOpen(true)}
             >
-              <span className="flex w-5 flex-col gap-[5px]" aria-hidden="true">
-                <span className="h-0.5 w-full bg-current" />
-                <span className="h-0.5 w-3/4 bg-lime" />
-                <span className="h-0.5 w-full bg-current" />
+              <span className="flex w-4 flex-col gap-[5px]" aria-hidden="true">
+                <span className="h-px w-full bg-current" />
+                <span className="h-px w-full bg-current" />
               </span>
             </button>
           </div>
+          <span aria-hidden="true" className="pointer-events-none absolute inset-x-8 bottom-0 h-px overflow-hidden">
+            <span ref={progress} className="block h-full origin-left scale-x-0 bg-lime rtl:origin-right" />
+          </span>
         </div>
-        <span ref={progress} aria-hidden="true" className="absolute inset-x-0 bottom-0 block h-0.5 origin-left scale-x-0 bg-lime rtl:origin-right" />
       </header>
 
       <MobileMenu

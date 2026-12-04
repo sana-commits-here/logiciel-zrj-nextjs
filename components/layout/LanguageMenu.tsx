@@ -34,7 +34,7 @@ export function LanguageMenu({ t }: { t: CommonContent }) {
         aria-expanded={open}
         aria-label={t.lang_menu_label}
         onClick={() => setOpen((o) => !o)}
-        className="flex h-10 items-center gap-1.5 rounded-sm border border-line px-2.5 text-sm font-semibold transition-colors hover:border-line-strong"
+        className="flex h-11 items-center gap-1.5 rounded-full border border-line px-3.5 text-sm font-medium transition-colors hover:border-fg"
       >
         <Icon name="globe" size={17} />
         <span>{LOCALE_INFO[locale].short}</span>
@@ -43,7 +43,7 @@ export function LanguageMenu({ t }: { t: CommonContent }) {
       <ul
         inert={!open}
         className={cn(
-          'absolute end-0 top-12 w-44 origin-top overflow-hidden rounded-sm border border-line bg-surface py-1 text-fg shadow-xl transition-[opacity,translate,scale,visibility] duration-300 ease-out-expo',
+          'absolute end-0 top-14 w-44 origin-top overflow-hidden rounded-md border border-line bg-surface py-1 text-fg shadow-xl transition-[opacity,translate,scale,visibility] duration-300 ease-out-expo',
           open ? 'visible translate-y-0 scale-100 opacity-100' : 'invisible -translate-y-2 scale-[0.98] opacity-0',
         )}
       >

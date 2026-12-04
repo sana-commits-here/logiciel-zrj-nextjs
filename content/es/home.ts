@@ -27,7 +27,7 @@ const home: HomeContent = {
       "Automatización de flujos de trabajo",
       "Integraciones personalizadas"
     ],
-    "imageAlt": "Pantalla de un portátil con gráficos de análisis de rendimiento",
+    "imageAlt": "Primer plano de una pantalla luminosa con tablas de datos y un gráfico",
     "cardBarsLabel": "Resumen del proceso",
     "cardFlowLabel": "Evaluación automatizada",
     "flowSteps": [
@@ -110,7 +110,7 @@ const home: HomeContent = {
         }
       ]
     },
-    "imageAlt": "Altas pilas de documentos en papel y carpetas en una oficina",
+    "imageAlt": "Hojas de papel blanco y clips sobre un escritorio",
     "quote": "«Creemos que la automatización debe tener un propósito y estar bien pensada.»",
     "quoteSource": "Logiciel ZRJ Inc"
   },
@@ -150,17 +150,17 @@ const home: HomeContent = {
       {
         "title": "Controles de cumplimiento automatizados",
         "text": "Realice evaluaciones documentales automatizadas basadas en reglas.",
-        "imageAlt": "Mano marcando los elementos de una lista de verificación"
+        "imageAlt": "Portátil y cuaderno abierto sobre un escritorio blanco"
       },
       {
         "title": "Automatización de flujos de trabajo",
         "text": "Automatice los procesos repetitivos con agentes de IA fiables, integraciones e informes programados.",
-        "imageAlt": "Brazo robótico industrial azul en una línea de producción"
+        "imageAlt": "Mano fijando tarjetas en un mapa de procesos en la pared"
       },
       {
         "title": "Integraciones personalizadas",
         "text": "Conecte sistemas SIEM, herramientas de gestión de tickets y plataformas en la nube para centralizar sus flujos de seguridad.",
-        "imageAlt": "Código JavaScript con resaltado de sintaxis en una pantalla oscura"
+        "imageAlt": "Cables blancos y grises enrollados"
       }
     ]
   },
@@ -192,7 +192,7 @@ const home: HomeContent = {
         "text": "Los revisores pueden examinar y validar los resultados de evaluación."
       }
     ],
-    "imageAlt": "Tres compañeros sonrientes conversando alrededor de un portátil",
+    "imageAlt": "Dos compañeros trabajando con portátiles en una oficina luminosa",
     "quote": "Nuestras soluciones están hechas para ayudar a las empresas a prosperar.",
     "quoteSource": "Logiciel ZRJ Inc"
   },
@@ -232,14 +232,14 @@ const home: HomeContent = {
         "name": "JUDIXIA",
         "subtitle": "Asistente jurídico con IA para jueces, abogados y asistentes jurídicos",
         "text": "Relaciona los hechos de un caso con la legislación y la jurisprudencia aplicables, y ofrece asesoramiento y una propuesta de sentencia motivada.",
-        "imageAlt": "Mazo de juez de madera sobre un libro cerrado"
+        "imageAlt": "Largo pasillo entre estanterías de madera llenas de libros"
       },
       {
         "meta": "03 · Salud y seguros",
         "name": "SANTIXIA",
         "subtitle": "Sistema de IA para la certificación sanitaria y las decisiones sobre expedientes de pacientes",
         "text": "Apoya la certificación sanitaria y las decisiones sobre expedientes de pacientes y reclamaciones de seguros.",
-        "imageAlt": "Médico mostrando imágenes médicas a un paciente en una tableta"
+        "imageAlt": "Médica atendiendo a un paciente en una consulta luminosa"
       }
     ]
   },

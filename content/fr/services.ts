@@ -6,7 +6,7 @@ const services: ServicesContent = {
     "description": "Contrôles de conformité automatisés, automatisation des flux de travail et intégrations personnalisées : Logiciel ZRJ Inc aide les organisations à remplacer le travail manuel par une automatisation fiable."
   },
   "hero": {
-    "imageAlt": "Rangées d’armoires de serveurs dans un centre de données lumineux",
+    "imageAlt": "Bâtiment moderne blanc sur fond de ciel bleu",
     "breadcrumbHome": "Accueil",
     "eyebrow": "Services et solutions",
     "title": [
@@ -32,7 +32,7 @@ const services: ServicesContent = {
       "problem": "Les évaluations de conformité exigent de lire de grands volumes de documentation et de chercher manuellement des preuves pour chaque exigence : un processus lent et répétitif.",
       "solutionLabel": "La solution",
       "solution": "Des évaluations automatisées fondées sur des règles qui analysent les documents, repèrent les preuves pertinentes et aident à présenter les constats et les écarts de conformité potentiels, avec une révision humaine des résultats.",
-      "imageAlt": "Main cochant les éléments d’une liste de contrôle",
+      "imageAlt": "Ordinateur portable et carnet ouvert sur un bureau blanc",
       "relatedProjects": "Voir les projets associés"
     },
     {
@@ -44,7 +44,7 @@ const services: ServicesContent = {
       "problem": "Les tâches répétitives, les mises à jour de tableurs et les rapports assemblés manuellement prennent du temps et dépendent de la mémoire de chacun.",
       "solutionLabel": "La solution",
       "solution": "Des agents IA fondés sur des règles qui automatisent les flux et les tâches opérationnelles, combinés à des intégrations et à des rapports planifiés qui font circuler l’information.",
-      "imageAlt": "Bras robotique industriel bleu sur une ligne de production"
+      "imageAlt": "Main épinglant des fiches sur une carte de processus murale"
     },
     {
       "id": "custom-integrations",
@@ -55,7 +55,7 @@ const services: ServicesContent = {
       "problem": "Lorsque les outils de sécurité, les billets et les plateformes infonuagiques sont déconnectés, l’information est fragmentée et les équipes passent d’un système à l’autre pour avoir une vue d’ensemble.",
       "solutionLabel": "La solution",
       "solution": "Des intégrations personnalisées qui relient ces systèmes afin de centraliser les flux de sécurité en un seul endroit.",
-      "imageAlt": "Code JavaScript avec coloration syntaxique sur un écran sombre"
+      "imageAlt": "Câbles blancs et gris enroulés"
     }
   ],
   "approach": {

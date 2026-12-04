@@ -1,4 +1,4 @@
-/** How long the first-visit preloader covers the page. */
+/** How long the logo curtain (first visit and every refresh) runs before it has lifted. */
 export const PRELOADER_MS = 1900;
 
 let end = -1;

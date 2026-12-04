@@ -6,7 +6,7 @@ const services: ServicesContent = {
     "description": "Automated compliance checks, workflow automation and custom integrations from Logiciel ZRJ Inc, helping organizations replace manual work with reliable automation."
   },
   "hero": {
-    "imageAlt": "Rows of server cabinets in a bright data centre",
+    "imageAlt": "White modern building against a blue sky",
     "breadcrumbHome": "Home",
     "eyebrow": "Services & Solutions",
     "title": [
@@ -32,7 +32,7 @@ const services: ServicesContent = {
       "problem": "Compliance assessments mean reading large volumes of documentation and manually searching for evidence against each requirement, a slow and repetitive process.",
       "solutionLabel": "The solution",
       "solution": "Automated, rule-based assessments that analyze documents, identify relevant evidence and help present findings and potential compliance gaps, with human review of the results.",
-      "imageAlt": "Hand ticking off items on a checklist",
+      "imageAlt": "Laptop and open notebook on a white desk",
       "relatedProjects": "See related projects"
     },
     {
@@ -44,7 +44,7 @@ const services: ServicesContent = {
       "problem": "Repetitive tasks, spreadsheet updates and manually assembled reports consume time and depend on people remembering every step.",
       "solutionLabel": "The solution",
       "solution": "Rule-based AI agents that automate flows and operational tasks, combined with integrations and scheduled reports that keep information moving.",
-      "imageAlt": "Blue industrial robot arm on a production line"
+      "imageAlt": "Hand pinning cards to a process map on a wall"
     },
     {
       "id": "custom-integrations",
@@ -55,7 +55,7 @@ const services: ServicesContent = {
       "problem": "When security tools, tickets and cloud platforms are disconnected, information is fragmented and teams switch between systems to get the full picture.",
       "solutionLabel": "The solution",
       "solution": "Custom integrations that connect these systems so security workflows are centralized in one place.",
-      "imageAlt": "JavaScript code with syntax highlighting on a dark screen"
+      "imageAlt": "Coiled white and grey cables"
     }
   ],
   "approach": {

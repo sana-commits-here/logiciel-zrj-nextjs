@@ -38,7 +38,7 @@ export function ProjectRail({ label, items }: { label: string; items: { id: stri
               data-rail={it.id}
               className="group flex flex-col gap-2 py-3 pe-4 text-fg-muted transition-colors hover:text-fg data-[active]:text-fg"
             >
-              <span className="flex items-baseline gap-2 text-xs font-semibold sm:text-sm">
+              <span className="flex items-baseline gap-2 text-xs font-medium sm:text-sm">
                 <span className="font-mono text-accent">0{i + 1}</span>
                 {it.name}
               </span>

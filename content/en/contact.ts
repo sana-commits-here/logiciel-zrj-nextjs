@@ -6,7 +6,7 @@ const contact: ContactContent = {
     "description": "Contact Logiciel ZRJ Inc or request a demo. Head office: Montréal, Canada. Phone: +1 514-416-9098. Locations in North America, Europe, Morocco and India."
   },
   "hero": {
-    "imageAlt": "Modern office hallway between glass-walled rooms",
+    "imageAlt": "Modern office interior with glass walls and plants",
     "breadcrumbHome": "Home",
     "eyebrow": "Contact us",
     "title": [

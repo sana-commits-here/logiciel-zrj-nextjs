@@ -6,9 +6,9 @@ import { Hero } from '@/components/sections/home/Hero';
 import { Ticker } from '@/components/sections/home/Ticker';
 import { Challenge } from '@/components/sections/home/Challenge';
 import { LiveDemo } from '@/components/sections/home/LiveDemo';
-import { ServicesScrolly } from '@/components/sections/home/ServicesScrolly';
+import { ServicesStack } from '@/components/sections/home/ServicesStack';
 import { Why } from '@/components/sections/home/Why';
-import { ProjectsShowcase } from '@/components/sections/home/ProjectsShowcase';
+import { ProjectsList } from '@/components/sections/home/ProjectsList';
 import { Clients } from '@/components/sections/home/Clients';
 import { CtaBand } from '@/components/sections/CtaBand';
 import { Footer } from '@/components/layout/Footer';
@@ -30,13 +30,13 @@ export default async function HomePage({ params }: Props) {
         <Ticker items={home.ticker} />
         <Challenge content={home.challenge} />
         <LiveDemo content={home.demo} data={demo} />
-        <ServicesScrolly content={home.services} />
+        <ServicesStack content={home.services} />
         <Why content={home.why} stats={home.stats} />
-        <ProjectsShowcase content={home.projects} t={common.carousel} dragLabel={common.drag} />
+        <ProjectsList content={home.projects} />
         <Clients content={home.clients} />
         <CtaBand content={home.cta} demoLabel={common.request_a_demo} contactLabel={common.contact_us} />
       </main>
-      <Footer t={common} locale={locale} page="" credit />
+      <Footer t={common} locale={locale} page="" />
     </>
   );
 }

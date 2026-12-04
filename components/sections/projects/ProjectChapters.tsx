@@ -30,7 +30,7 @@ export function ProjectChapters({ items }: { items: ProjectsContent['items'] }) 
                   0{i + 1}
                 </span>
                 <div className="flex flex-wrap gap-2" data-reveal="fade">
-                  <span className="rounded-full bg-lime px-3 py-1 font-mono text-[0.7rem] font-semibold uppercase tracking-wider text-ink-deep">{p.category}</span>
+                  <span className="rounded-full bg-lime px-3 py-1 font-mono text-[0.7rem] font-medium uppercase tracking-wider text-ink-deep">{p.category}</span>
                   {p.status && (
                     <span className="flex items-center gap-2 rounded-full border border-line-strong/40 px-3 py-1 font-mono text-[0.7rem] uppercase tracking-wider text-fg-muted">
                       <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-warning" />
@@ -41,7 +41,7 @@ export function ProjectChapters({ items }: { items: ProjectsContent['items'] }) 
                 <h2 id={`p${i + 1}-title`} className="mt-6 font-display text-[clamp(3.5rem,11vw,10rem)] font-extrabold leading-[0.9] tracking-[-0.04em]" data-split="">
                   {p.name}
                 </h2>
-                <p className="mt-6 max-w-2xl text-xl font-semibold md:text-2xl" data-reveal>{p.subtitle}</p>
+                <p className="mt-6 max-w-2xl text-xl font-medium md:text-2xl" data-reveal>{p.subtitle}</p>
               </header>
 
               <div className={cn('grid gap-12 lg:grid-cols-2 lg:gap-20', i % 2 === 1 && 'lg:[&>*:first-child]:order-2')}>
@@ -52,7 +52,7 @@ export function ProjectChapters({ items }: { items: ProjectsContent['items'] }) 
                 </figure>
 
                 <div className="flex flex-col gap-6">
-                  <p className="font-display text-[clamp(1.3rem,2vw,1.7rem)] font-semibold leading-snug" data-reveal>{p.lede}</p>
+                  <p className="font-display text-[clamp(1.3rem,2vw,1.7rem)] font-light leading-snug" data-reveal>{p.lede}</p>
                   {p.paragraphs.map((t) => (
                     <p key={t.slice(0, 32)} className="text-lg leading-relaxed text-fg-muted" data-reveal>{t}</p>
                   ))}
@@ -68,7 +68,7 @@ export function ProjectChapters({ items }: { items: ProjectsContent['items'] }) 
                           <li key={f.title} className="glow-card flex gap-3 rounded-sm border border-line bg-surface p-4" data-tilt="3">
                             <Icon name="checkCircle" size={20} className="mt-0.5 shrink-0 text-accent" />
                             <span className="text-sm">
-                              <strong className="block font-semibold">{f.title}</strong>
+                              <strong className="block font-medium">{f.title}</strong>
                               <span className="text-fg-muted">{f.text}</span>
                             </span>
                           </li>

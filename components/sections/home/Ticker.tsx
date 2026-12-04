@@ -3,7 +3,7 @@
 import { useRef } from 'react';
 import { gsap, ScrollTrigger, useIdleGSAP } from '@/lib/gsap';
 
-/** Lime band of keywords. Scrolls continuously; scrolling the page speeds it up and flips its direction. */
+/** Quiet band of keywords in thin type, fading out at both edges. Scrolls continuously; scrolling the page speeds it up and flips its direction. */
 export function Ticker({ items }: { items: string[] }) {
   const root = useRef<HTMLDivElement>(null);
 
@@ -32,14 +32,14 @@ export function Ticker({ items }: { items: string[] }) {
 
   const row = [...items, ...items];
   return (
-    <div ref={root} aria-hidden="true" className="relative z-10 -mt-px overflow-hidden border-y border-ink-deep/10 bg-lime py-4 text-ink-deep">
+    <div ref={root} aria-hidden="true" className="relative z-10 overflow-hidden border-y border-line py-7 text-fg [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
       <div data-track className="flex w-max">
         {[0, 1].map((k) => (
           <div key={k} className="flex shrink-0">
             {row.map((t, i) => (
-              <span key={`${k}-${i}`} className="flex items-center gap-8 px-8 font-display text-lg font-bold tracking-tight md:text-xl">
+              <span key={`${k}-${i}`} className="flex items-center gap-10 px-10 font-display text-2xl font-extralight tracking-tight text-fg-muted transition-colors duration-500 hover:text-fg md:text-4xl">
                 {t}
-                <svg width="14" height="14" viewBox="0 0 14 14" className="shrink-0"><path d="M7 0 8.6 5.4 14 7 8.6 8.6 7 14 5.4 8.6 0 7 5.4 5.4Z" fill="currentColor" /></svg>
+                <span className="h-2 w-2 shrink-0 rounded-full bg-lime" />
               </span>
             ))}
           </div>

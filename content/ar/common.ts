@@ -56,9 +56,6 @@ const common: CommonContent = {
   "back_to_top": "العودة إلى الأعلى",
   "og_locale": "ar_MA",
   "og_image_alt": "شعار Logiciel ZRJ Inc على لوحة معلومات تحليلية",
-  "credit_autoxia_photo": "الصور:",
-  "arrow_2": "،",
-  "credit_cropped": "",
   "form": {
     "required": "هذا الحقل مطلوب.",
     "email": "يرجى إدخال عنوان بريد إلكتروني صالح (مثال: name@company.com).",

@@ -42,9 +42,13 @@
   --font-display: var(--font-manrope), var(--font-inter), system-ui, sans-serif;
   --font-mono: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', 'Segoe UI Mono', Consolas, monospace;
 
-  --radius-xs: 2px;
-  --radius-sm: 3px;
-  --radius-md: 6px;
+  /* Soft, rounded shapes throughout (rounded-xs / -sm / -md / -lg / -xl / -2xl). */
+  --radius-xs: 0.5rem;
+  --radius-sm: 1rem;
+  --radius-md: 1.5rem;
+  --radius-lg: 2rem;
+  --radius-xl: 2.5rem;
+  --radius-2xl: 3rem;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
@@ -161,21 +165,27 @@
   .eyebrow {
     display: inline-flex;
     align-items: center;
-    gap: 0.75rem;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
+    gap: 0.6rem;
+    padding: 0.4rem 0.85rem 0.4rem 0.7rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
     color: var(--fg-muted);
+    background: color-mix(in srgb, var(--surface) 55%, transparent);
+    backdrop-filter: blur(8px);
   }
   .eyebrow::before {
     content: '';
-    width: 1.5rem;
-    height: 2px;
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 999px;
     background: var(--color-lime);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-lime) 25%, transparent);
     flex: none;
   }
-  :lang(ar) .eyebrow { letter-spacing: 0; font-family: var(--font-sans); font-size: 0.875rem; }
+  :lang(ar) .eyebrow { letter-spacing: 0; font-size: 0.875rem; }
 
   /* Blueprint grid used behind dark sections */
   .grid-backdrop {
@@ -192,12 +202,30 @@
     background-size: 64px 64px;
   }
 
-  .display-xl { font-size: clamp(2.6rem, 7vw, 6.25rem); line-height: 0.98; font-weight: 700; }
-  .display-lg { font-size: clamp(2.2rem, 5vw, 4.25rem); line-height: 1.04; font-weight: 700; }
-  .display-md { font-size: clamp(1.8rem, 3.4vw, 3rem); line-height: 1.08; font-weight: 700; }
+  /* Light, airy display type: large sizes, thin weights, tight tracking. */
+  .display-xl { font-size: clamp(2.7rem, 7.4vw, 7rem); line-height: 1.02; font-weight: 300; letter-spacing: -0.045em; }
+  .display-lg { font-size: clamp(2.2rem, 5vw, 4.5rem); line-height: 1.08; font-weight: 300; letter-spacing: -0.04em; }
+  .display-md { font-size: clamp(1.7rem, 3.2vw, 2.8rem); line-height: 1.1; font-weight: 400; letter-spacing: -0.03em; }
+  /* Second tone inside a heading ("accent" lines): lighter and quieter, not louder. */
+  .accent-line { color: var(--fg-muted); font-weight: 200; }
+  .dark .accent-line { color: var(--color-lime-300); }
   :lang(ar) :is(.display-xl, .display-lg, .display-md) { line-height: 1.3; }
 
-  .lead { font-size: clamp(1.05rem, 1.4vw, 1.25rem); line-height: 1.6; }
+  .lead { font-size: clamp(1.05rem, 1.35vw, 1.2rem); line-height: 1.65; font-weight: 400; }
+
+  /* Pill button text that rolls up on hover (a second copy slides in from below). */
+  .roll { display: inline-grid; overflow: hidden; line-height: 1.25; }
+  .roll > span { grid-area: 1 / 1; transition: transform 0.6s var(--ease-out-expo); }
+  .roll > span + span { transform: translateY(105%); }
+  .group:hover .roll > span:first-child, .group:focus-visible .roll > span:first-child { transform: translateY(-105%); }
+  .group:hover .roll > span + span, .group:focus-visible .roll > span + span { transform: none; }
+
+  /* Soft film grain over the page, for warmth (very faint). */
+  .grain::after {
+    content: '';
+    position: fixed; inset: 0; z-index: 80; pointer-events: none; opacity: 0.035;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
 
   /* Underline that draws in on hover */
   .link-draw {
@@ -238,6 +266,21 @@
     mix-blend-mode: screen;
   }
 
+  /* Range slider used by the home "chaos to clarity" board. */
+  .clarity-range { appearance: none; height: 2.25rem; background: transparent; cursor: ew-resize; }
+  .clarity-range::-webkit-slider-runnable-track { height: 2px; border-radius: 999px; background: var(--line-strong); }
+  .clarity-range::-moz-range-track { height: 2px; border-radius: 999px; background: var(--line-strong); }
+  .clarity-range::-webkit-slider-thumb {
+    appearance: none; width: 2.25rem; height: 2.25rem; margin-top: calc(-1.125rem + 1px); border-radius: 999px;
+    background: var(--color-lime); border: 6px solid var(--surface); box-shadow: 0 6px 20px -6px rgb(26 24 21 / 0.45);
+    transition: transform 0.4s var(--ease-out-expo);
+  }
+  .clarity-range::-moz-range-thumb {
+    width: 1.5rem; height: 1.5rem; border-radius: 999px; background: var(--color-lime);
+    border: 6px solid var(--surface); box-shadow: 0 6px 20px -6px rgb(26 24 21 / 0.45);
+  }
+  .clarity-range:hover::-webkit-slider-thumb, .clarity-range:active::-webkit-slider-thumb { transform: scale(1.15); }
+
   .sr-only-focusable:not(:focus):not(:focus-within) {
     position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
     overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
@@ -260,6 +303,27 @@
 html.js.motion-ok [data-reveal],
 html.js.motion-ok [data-split]:not(.is-split) {
   visibility: hidden;
+}
+
+/* Photo wall: columns of photos drifting up or down forever (home hero). */
+@keyframes drift-up { to { transform: translate3d(0, -50%, 0); } }
+@keyframes drift-down { from { transform: translate3d(0, -50%, 0); } to { transform: none; } }
+.drift-up { animation: drift-up var(--drift, 60s) linear infinite; }
+.drift-down { animation: drift-down var(--drift, 60s) linear infinite; }
+.photo-wall:hover .drift-up, .photo-wall:hover .drift-down { animation-play-state: paused; }
+@keyframes drift-x { to { transform: translate3d(-50%, 0, 0); } }
+.drift-x { animation: drift-x var(--drift, 60s) linear infinite; }
+[dir='rtl'] .drift-x { animation-direction: reverse; }
+
+@keyframes aura {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  33% { transform: translate3d(6%, -8%, 0) scale(1.08); }
+  66% { transform: translate3d(-5%, 6%, 0) scale(0.95); }
+}
+@keyframes scroll-dot {
+  0% { transform: translate(-50%, 0); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translate(-50%, 14px); opacity: 0; }
 }
 
 /* Marquee */
@@ -306,5 +370,58 @@ html.show-preloader .hero-in { animation-play-state: paused; }
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
   }
-  .marquee-track { animation: none; }
+  .marquee-track, .drift-up, .drift-down, .drift-x { animation: none; }
 }
+
+/* Live photo (CTA band): a slow push-in and drift, plus a soft band of light passing over.
+   Runs only while the band has .is-live (on screen); still with reduced motion. */
+@keyframes live-photo {
+  0% { transform: scale(1.04) translate3d(0, 0, 0); }
+  50% { transform: scale(1.12) translate3d(-1.6%, -1.2%, 0); }
+  100% { transform: scale(1.07) translate3d(1.4%, 0.8%, 0); }
+}
+@keyframes live-sheen {
+  0% { transform: translateX(-60%) skewX(-12deg); opacity: 0; }
+  20% { opacity: 1; }
+  60% { opacity: 1; }
+  100% { transform: translateX(160%) skewX(-12deg); opacity: 0; }
+}
+.live-photo {
+  transform-origin: 60% 40%;
+  will-change: transform;
+  animation: live-photo 38s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+.live-sheen {
+  overflow: hidden;
+  pointer-events: none;
+  mix-blend-mode: soft-light;
+}
+.live-sheen::before {
+  content: '';
+  position: absolute;
+  inset: -10% auto -10% 0;
+  width: 45%;
+  background: linear-gradient(90deg, transparent, rgb(255 248 230 / 0.55), transparent);
+  filter: blur(30px);
+  animation: live-sheen 14s ease-in-out infinite;
+  animation-play-state: paused;
+}
+.is-live .live-photo,
+.is-live .live-sheen::before { animation-play-state: running; }
+@media (prefers-reduced-motion: reduce) {
+  .live-photo, .live-sheen::before { animation: none; }
+}
+
+/* Banner pull-up: on every page load (and refresh) the opening banner rises into place from
+   below. Transform only, so it runs on the compositor without repainting the banner each frame
+   (smooth on phones too). Waits for the preloader; off with reduced motion (no .motion-ok). */
+@keyframes banner-pull-up {
+  from { transform: translate3d(0, 18vh, 0) scale(0.94); }
+  to { transform: translate3d(0, 0, 0) scale(1); }
+}
+html.motion-ok main > section:first-child {
+  transform-origin: 50% 0%;
+  animation: banner-pull-up 1.3s var(--ease-out-expo) 0.05s backwards;
+}
+html.show-preloader main > section:first-child { animation-play-state: paused; }

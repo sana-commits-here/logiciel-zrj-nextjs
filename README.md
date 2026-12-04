@@ -104,9 +104,8 @@ All colours are design tokens at the top of `app/globals.css`, in the `@theme` b
 ```
 
 These are a slightly softer, warmer version of the logo's colours (the logo image itself is
-unchanged). The 3D scenes (`components/sections/home/HeroCanvas.tsx`,
-`components/sections/contact/Globe.tsx`) repeat a few of these hex values at the top of the file,
-because WebGL cannot read CSS variables.
+unchanged). The contact globe (`components/sections/contact/Globe.tsx`) repeats a few of these
+hex values at the top of the file, because WebGL cannot read CSS variables.
 
 Change a value there and every use updates (Tailwind classes such as `bg-lime` or `text-ink`
 are generated from these names). Light and dark mode map them to semantic variables
@@ -160,13 +159,12 @@ new ones, so existing links and search results keep working.
 ## 7. Accessibility and motion
 
 - Every animation respects the visitor's **reduced motion** setting: content is shown
-  immediately; smooth scrolling, the preloader, the 3D scenes, the cursor and the page
-  transitions are switched off, and the contact page shows the flat map instead of the globe.
+  immediately; smooth scrolling, the preloader, the drifting hero photo wall, the cursor and the
+  page transitions are switched off, and the contact page shows the flat map instead of the globe.
 - The custom cursor, magnetic buttons, tilt, liquid image hover and the cursor spotlight only
   run with a mouse or trackpad. The About values print their text on the card on touch screens
   instead of flipping, and flip on keyboard focus too.
-- The two WebGL scenes (home hero, contact globe) only load on capable desktop devices
-  (no phones, no data-saver, enough memory and CPU cores); everyone else sees the static
-  gradient and the flat map. Both are hidden from screen readers: all their information is also
-  in the page text.
+- The WebGL globe on the contact page only loads on capable desktop devices (no phones, no
+  data-saver, enough memory and CPU cores); everyone else sees the flat map. It is hidden from
+  screen readers: all its information is also in the page text.
 - Keyboard: skip link, visible focus styles, focus trapped in the mobile menu, Escape closes menus.

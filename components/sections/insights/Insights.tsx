@@ -48,11 +48,11 @@ export function InsightCards({ content }: { content: InsightsContent }) {
                 </div>
                 <div className="flex flex-col gap-3 p-7">
                   <Meta a={a} />
-                  <h3 className={cn('font-display font-bold leading-tight', i === 0 ? 'text-3xl' : 'text-2xl')}>
+                  <h3 className={cn('font-display font-light leading-tight', i === 0 ? 'text-3xl' : 'text-2xl')}>
                     <a href={`#article-${a.id}`} className="after:absolute after:inset-0">{a.title}</a>
                   </h3>
                   <p className="text-fg-muted">{a.excerpt}</p>
-                  <span className="mt-2 inline-flex items-center gap-2 font-semibold">
+                  <span className="mt-2 inline-flex items-center gap-2 font-medium">
                     {list.readMore}
                     <Icon name="arrow" size={16} className="text-accent transition-transform duration-500 group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
                   </span>
@@ -78,7 +78,7 @@ export function Articles({ content }: { content: InsightsContent }) {
           </aside>
           <div className="max-w-2xl">
             <h2 id={`a${i + 1}-title`} className="display-md" data-split="">{a.title}</h2>
-            <p className="mt-8 font-display text-xl font-semibold leading-relaxed" data-reveal>{a.lede}</p>
+            <p className="mt-8 font-display text-xl font-light leading-relaxed" data-reveal>{a.lede}</p>
             <div className="prose-zrj mt-6 text-lg leading-relaxed text-fg-muted" data-reveal>
               {a.body.map((b, k) =>
                 b.type === 'h' ? (
@@ -94,7 +94,7 @@ export function Articles({ content }: { content: InsightsContent }) {
                 ),
               )}
             </div>
-            <a href="#latest-title" className="group mt-10 inline-flex items-center gap-2 font-semibold">
+            <a href="#latest-title" className="group mt-10 inline-flex items-center gap-2 font-medium">
               {list.backToArticles}
               <Icon name="arrowUp" size={16} className="text-accent transition-transform group-hover:-translate-y-1" />
             </a>
