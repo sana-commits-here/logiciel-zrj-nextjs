@@ -1,6 +1,9 @@
 import type { MetadataRoute } from 'next';
 import { LOCALES, LOCALE_INFO, PAGES, absoluteUrl } from '@/lib/i18n';
 
+/** Written once at build time (static export). */
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return PAGES.flatMap((page) =>
     LOCALES.map((locale) => ({

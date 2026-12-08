@@ -1,49 +1,38 @@
 import type { NextConfig } from 'next';
+import { PHASE_DEVELOPMENT_SERVER } from 'next/constants';
 
-const PAGES = ['about', 'services', 'projects', 'faq', 'insights', 'contact'];
-const LOCALES = ['fr', 'ar', 'it', 'es'];
-
-const nextConfig: NextConfig = {
+/**
+ * The site is exported as plain files (`npm run build` writes them to out/) and hosted on IONOS
+ * web space, which runs Apache and PHP but no Node server. Everything a server used to do lives in
+ * public/ and is copied into out/ unchanged:
+ * - public/.htaccess: English at the root (/about serves en/about.html), redirects from the old
+ *   static site's *.html addresses, the 404 pages and the security and cache headers.
+ * - public/api/contact.php: the contact form, which emails each message.
+ */
+const base: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   images: {
-    formats: ['image/avif', 'image/webp'],
-    deviceSizes: [480, 640, 828, 1080, 1280, 1600, 1920, 2560, 3840],
-    qualities: [75, 90],
-    minimumCacheTTL: 2592000,
+    // No image server on static hosting: images are served as they are in public/.
+    unoptimized: true,
     remotePatterns: [{ protocol: 'https', hostname: 'images.unsplash.com' }],
   },
   experimental: {
     optimizePackageImports: ['gsap', 'motion'],
   },
-  /** Old static-site URLs (about.html, fr/index.html, …) move permanently to the new routes. */
-  async redirects() {
-    return [
-      { source: '/index.html', destination: '/', permanent: true },
-      ...PAGES.map((p) => ({ source: `/${p}.html`, destination: `/${p}`, permanent: true })),
-      ...LOCALES.flatMap((l) => [
-        { source: `/${l}/index.html`, destination: `/${l}`, permanent: true },
-        ...PAGES.map((p) => ({ source: `/${l}/${p}.html`, destination: `/${l}/${p}`, permanent: true })),
-      ]),
-    ];
-  },
-  async headers() {
-    return [
-      {
-        source: '/(images|brand|fonts|videos)/(.*)',
-        headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' }],
-      },
-      {
-        source: '/(.*)',
-        headers: [
-          { key: 'X-Content-Type-Options', value: 'nosniff' },
-          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
-          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
-        ],
-      },
-    ];
-  },
 };
 
-export default nextConfig;
+export default function config(phase: string): NextConfig {
+  if (phase !== PHASE_DEVELOPMENT_SERVER) return { ...base, output: 'export' };
+
+  // `npm run dev`: do what public/.htaccess does on the server, so English pages live at the root.
+  return {
+    ...base,
+    async rewrites() {
+      return [
+        { source: '/', destination: '/en' },
+        { source: '/:path((?!(?:en|fr|ar|it|es)(?:/|$)).*)', destination: '/en/:path' },
+      ];
+    },
+  };
+}

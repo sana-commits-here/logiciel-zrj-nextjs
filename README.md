@@ -26,8 +26,7 @@ Other commands:
 
 | Command | What it does |
 | --- | --- |
-| `npm run build` | Production build (checks types, pre-renders every page) |
-| `npm run start` | Serves the production build on <http://localhost:3000> |
+| `npm run build` | Builds the site as plain files into `out/` (see section 7) |
 | `npm run lint` | ESLint |
 | `npm run typecheck` | TypeScript check only |
 
@@ -42,7 +41,6 @@ app/                        Routes (Next.js App Router)
     page.tsx                Home
     about/ services/ projects/ faq/ insights/ contact/
     not-found.tsx           404 page (in the visitor's language)
-  api/contact/route.ts      Contact form endpoint (see section 5)
   globals.css               Design tokens (colours, fonts), base styles, keyframes
   sitemap.ts, robots.ts     /sitemap.xml (with hreflang alternates) and /robots.txt
   fonts/                    Inter and Manrope (self-hosted through next/font)
@@ -59,8 +57,9 @@ lib/                        Helpers: languages and URLs, SEO, GSAP setup, motion
 public/
   brand/                    The logo files, unchanged originals
   images/                   Photos (WebP), client logos, world map, videos, Open Graph image
-proxy.ts                    Language routing (English without prefix, others with)
-next.config.ts              Image settings, old .html URL redirects, caching and security headers
+public/.htaccess            Server rules: English at the root, old .html redirects, 404s, headers
+public/api/contact.php      Contact form endpoint: emails each message (see section 5)
+next.config.ts              Static export settings; language rewrites for `npm run dev`
 ```
 
 ---
@@ -121,22 +120,17 @@ The logo files in `public/brand/` are the client's originals and must not be edi
 
 ---
 
-## 5. Connecting the contact form
+## 5. The contact form
 
-The form validates in the browser and posts to `/api/contact`, which validates again and
-filters bots (a hidden honeypot field).
+The form validates in the browser and posts to `/api/contact.php` (`public/api/contact.php`), which
+validates again, filters bots (a hidden honeypot field) and emails the message with PHP's `mail()`
+on the IONOS web space. The visitor's address is set as Reply-To, so replying answers them.
 
-Until a delivery service is configured, the form runs in **demo mode**: the visitor is told
-clearly that the message was not sent and is given the phone number and email address.
+The recipient (`TO_ADDRESS`) and sender (`FROM_ADDRESS`) are set at the top of `contact.php`.
+IONOS only delivers mail whose sender is an address on one of your own domains.
 
-To deliver messages, set the environment variable `CONTACT_FORWARD_URL` to an endpoint that
-accepts a JSON `POST` (for example a Formspree or Basin form endpoint, or your own mail
-function). The fields `firstName, lastName, company, email, phone, subject, message` are
-forwarded to it. Locally, put it in `.env.local`:
-
-```
-CONTACT_FORWARD_URL=https://formspree.io/f/xxxxxxx
-```
+PHP does not run under `npm run dev`, so submitting the form locally shows the error message with
+the phone number and email address. Test it on the server.
 
 ---
 
@@ -152,3 +146,15 @@ CONTACT_FORWARD_URL=https://formspree.io/f/xxxxxxx
   data-saver, enough memory and CPU cores); everyone else sees the flat map. It is hidden from
   screen readers: all its information is also in the page text.
 - Keyboard: skip link, visible focus styles, focus trapped in the mobile menu, Escape closes menus.
+
+---
+
+## 7. Publishing on IONOS
+
+The site is hosted on IONOS web space (Apache + PHP, no Node.js). `npm run build` writes the
+whole site to `out/`: the pages, `_next/` (scripts and styles), the files from `public/`, and the
+hidden `.htaccess` file. Upload **everything inside `out/`**, including `.htaccess`, to the root
+folder of the web space over SFTP (WinSCP, FileZilla or `sftp`), replacing what is there.
+
+After each change: `npm run build`, then upload `out/` again. Old files in `_next/` can stay; they
+are never used again.

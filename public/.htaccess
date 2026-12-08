@@ -1,0 +1,110 @@
+# Apache rules for the static export on IONOS web space (copied into out/ by `npm run build`).
+# They do what the Node server did: English lives at the root (/about serves en/about.html),
+# other languages under their prefix (/fr/about serves fr/about.html), old addresses redirect,
+# unknown addresses get the 404 page of their language.
+
+Options -Indexes -MultiViews
+DirectorySlash Off
+DirectoryIndex disabled
+AddDefaultCharset utf-8
+
+<If "%{REQUEST_URI} =~ m#^/fr(/|$)#">
+  ErrorDocument 404 /fr/404.html
+</If>
+<ElseIf "%{REQUEST_URI} =~ m#^/ar(/|$)#">
+  ErrorDocument 404 /ar/404.html
+</ElseIf>
+<ElseIf "%{REQUEST_URI} =~ m#^/it(/|$)#">
+  ErrorDocument 404 /it/404.html
+</ElseIf>
+<ElseIf "%{REQUEST_URI} =~ m#^/es(/|$)#">
+  ErrorDocument 404 /es/404.html
+</ElseIf>
+<Else>
+  ErrorDocument 404 /en/404.html
+</Else>
+
+RewriteEngine On
+RewriteBase /
+
+# ---------------------------------------------------------------------------------------------
+# Redirects, applied only to the address the visitor asked for (not to the internal rewrites below)
+# ---------------------------------------------------------------------------------------------
+
+# Old static site: /about.html -> /about, /fr/index.html -> /fr, /fr/about.html -> /fr/about
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^(about|services|projects|faq|insights|contact)\.html$ /$1 [R=301,L]
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^(fr|ar|it|es)/index\.html$ /$1 [R=301,L]
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^(fr|ar|it|es)/(about|services|projects|faq|insights|contact)\.html$ /$1/$2 [R=301,L]
+
+# English has no prefix: /en -> /, /en/about -> /about
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^en(\.html)?/?$ / [R=301,L]
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^en/(.+?)(\.html)?$ /$1 [R=301,L]
+
+# One address per page: /fr.html -> /fr, /about/ -> /about
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^(fr|ar|it|es)\.html$ /$1 [R=301,L]
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+# ---------------------------------------------------------------------------------------------
+# Serving pages
+# ---------------------------------------------------------------------------------------------
+
+# Existing files (scripts, images, videos, page data) are served as they are.
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [END]
+
+# English home page and its page data.
+RewriteRule ^$ en.html [END]
+RewriteRule ^index\.txt$ en.txt [END]
+
+# English pages: /about -> en/about(.html), /about.txt -> en/about.txt, ...
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^((?!(?:en|fr|ar|it|es|_next|api)(?:/|\.|$)).+)$ en/$1 [L]
+
+# Prefetch data: the browser asks for about/__next.$d$locale.about.__PAGE__.txt, but the export
+# writes it to about/__next.$d$locale/about/__PAGE__.txt.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*?)__next\.([^./]+)\.([^./]+)\.__PAGE__\.txt$ $1__next.$2/$3/__PAGE__.txt [END]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*?)__next\.([^./]+)\.__PAGE__\.txt$ $1__next.$2/__PAGE__.txt [END]
+
+# Pages without .html: /fr/about -> fr/about.html, /fr -> fr.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [END]
+
+# ---------------------------------------------------------------------------------------------
+# Headers
+# ---------------------------------------------------------------------------------------------
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
+  # Pages and page data change with every upload: always check for a newer copy.
+  <FilesMatch "\.(html|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # Images, videos and fonts: 30 days.
+  <FilesMatch "\.(png|jpe?g|webp|avif|gif|svg|ico|mp4|webm|woff2?)$">
+    Header set Cache-Control "public, max-age=2592000, stale-while-revalidate=86400"
+  </FilesMatch>
+  # Build files have a content hash in their name, so they never change.
+  <If "%{REQUEST_URI} =~ m#^/_next/static/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/javascript application/json application/xml image/svg+xml
+</IfModule>

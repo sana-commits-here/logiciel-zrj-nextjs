@@ -18,7 +18,7 @@ const EMPTY: Values = { firstName: '', lastName: '', company: '', email: '', pho
 
 /**
  * Contact form with live validation: a field is checked when you leave it, then on every keystroke
- * until it's valid. Posts to /api/contact, which runs in demo mode until a delivery service is set.
+ * until it's valid. Posts to /api/contact.php (public/api/contact.php), which emails the message.
  */
 export function ContactForm({ content, t }: { content: ContactContent['form']; t: CommonContent }) {
   const [values, setValues] = useState<Values>(EMPTY);
@@ -57,7 +57,7 @@ export function ContactForm({ content, t }: { content: ContactContent['form']; t
     setStatus({ kind: 'sending' });
     const honeypot = (formRef.current?.elements.namedItem('website') as HTMLInputElement | null)?.value ?? '';
     try {
-      const res = await fetch('/api/contact', {
+      const res = await fetch('/api/contact.php', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ ...values, website: honeypot }),
