@@ -25,7 +25,6 @@ export function ServicesStack({ content }: { content: HomeContent['services'] })
           if (!next) return;
           gsap.to(card, {
             scale: 0.92,
-            filter: 'brightness(0.94)',
             ease: 'none',
             scrollTrigger: { trigger: next, start: 'top bottom', end: 'top 20%', scrub: true },
           });

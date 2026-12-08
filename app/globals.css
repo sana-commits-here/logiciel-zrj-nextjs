@@ -395,15 +395,15 @@ html.show-preloader .hero-in { animation-play-state: paused; }
 .live-sheen {
   overflow: hidden;
   pointer-events: none;
-  mix-blend-mode: soft-light;
 }
 .live-sheen::before {
   content: '';
   position: absolute;
   inset: -10% auto -10% 0;
   width: 45%;
-  background: linear-gradient(90deg, transparent, rgb(255 248 230 / 0.55), transparent);
-  filter: blur(30px);
+  /* Plain soft gradient, moved with transform only: no blend mode or blur, which would make the
+     GPU redraw the whole video band every frame. */
+  background: linear-gradient(90deg, transparent, rgb(255 248 230 / 0.07) 30%, rgb(255 248 230 / 0.14) 50%, rgb(255 248 230 / 0.07) 70%, transparent);
   animation: live-sheen 14s ease-in-out infinite;
   animation-play-state: paused;
 }

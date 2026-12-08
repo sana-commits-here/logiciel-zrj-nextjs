@@ -55,13 +55,14 @@ export function MotionOrchestrator() {
 
           /* ---------- reveals ---------- */
           const FROM: Record<string, gsap.TweenVars> = {
-            // Default entrance: rises softly out of a light blur.
-            up: { autoAlpha: 0, y: 48, filter: 'blur(8px)' },
-            flip: { autoAlpha: 0, y: 30, rotationY: rtl ? 12 : -12, transformPerspective: 1400, transformOrigin: rtl ? '100% 50%' : '0% 50%', filter: 'blur(6px)' },
+            // Default entrance: rises softly into place (transform and opacity only, no blur: animating
+            // a blur on large blocks makes the GPU redraw them every frame and causes scroll lag).
+            up: { autoAlpha: 0, y: 48 },
+            flip: { autoAlpha: 0, y: 30, rotationY: rtl ? 12 : -12, transformPerspective: 1400, transformOrigin: rtl ? '100% 50%' : '0% 50%' },
             fade: { autoAlpha: 0 },
             left: { autoAlpha: 0, x: rtl ? 64 : -64 },
             right: { autoAlpha: 0, x: rtl ? -64 : 64 },
-            scale: { autoAlpha: 0, scale: 0.94, filter: 'blur(8px)' },
+            scale: { autoAlpha: 0, scale: 0.94 },
             mask: { autoAlpha: 1, clipPath: 'inset(100% 0% 0% 0%)' },
             'mask-x': { autoAlpha: 1, clipPath: rtl ? 'inset(0% 0% 0% 100%)' : 'inset(0% 100% 0% 0%)' },
           };
@@ -88,14 +89,13 @@ export function MotionOrchestrator() {
                 rotationX: 0,
                 rotationY: 0,
                 scale: 1,
-                filter: 'blur(0px)',
                 clipPath: 'inset(0% 0% 0% 0%)',
                 duration: 1.4,
                 ease: 'expo.out',
                 stagger: 0.09,
                 delay,
                 overwrite: true,
-                clearProps: 'transform,clipPath,filter',
+                clearProps: 'transform,clipPath',
               });
               batch.forEach((el, i) => {
                 const media = el.querySelector('img, video');

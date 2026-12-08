@@ -10,8 +10,8 @@ import { Button } from '@/components/ui/Button';
 import { Link } from '@/components/ui/Link';
 
 /**
- * Closing call to action: a 4K photo card that opens out to the full width (and loses its rounded
- * corners) as it scrolls into view, with a slowly turning circular badge that links to the form.
+ * Closing call to action: a rounded 4K photo card that grows to the full width as it scrolls into
+ * view, with a slowly turning circular badge that links to the form.
  * Behind it plays a real 4K video (720p / 1080p / 2160p, picked by screen resolution), loaded only
  * as the band nears the screen and faded in over its own first frame (a 4K still) once it can play. A soft band of
  * light passes over it, and with a mouse it shifts a little toward the pointer. All of it pauses
@@ -30,14 +30,30 @@ export function CtaBand({ content, demoLabel, contactLabel }: { content: Cta; de
     // Pick the file by the screen's real pixel width.
     const px = window.screen.width * Math.min(window.devicePixelRatio || 1, 2);
     const src = px >= 2400 ? CTA_VIDEO[2160] : px >= 1100 ? CTA_VIDEO[1080] : CTA_VIDEO[720];
+    // Starting a video sets up the browser's decoder, which stalls the GPU for a moment. Do it
+    // in a pause between scrolls (or after at most 2s), never in the middle of one.
+    let idle = 0;
+    let started = false;
+    const start = () => {
+      if (started) return;
+      started = true;
+      removeEventListener('scroll', onScroll);
+      v.src = src;
+      v.load();
+    };
+    const onScroll = () => {
+      clearTimeout(idle);
+      idle = window.setTimeout(start, 350);
+    };
     const near = new IntersectionObserver(
       ([e]) => {
         if (!e.isIntersecting) return;
         near.disconnect();
-        v.src = src;
-        v.load();
+        addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+        window.setTimeout(start, 2000);
       },
-      { rootMargin: '800px 0px' },
+      { rootMargin: '1400px 0px' },
     );
     const seen = new IntersectionObserver(([e]) => {
       if (!v.src) return;
@@ -54,6 +70,9 @@ export function CtaBand({ content, demoLabel, contactLabel }: { content: Cta; de
     return () => {
       near.disconnect();
       seen.disconnect();
+      clearTimeout(idle);
+      removeEventListener('scroll', onScroll);
+      started = true;
       v.removeEventListener('canplay', ready);
     };
   }, []);
@@ -62,10 +81,12 @@ export function CtaBand({ content, demoLabel, contactLabel }: { content: Cta; de
     () => {
       const mm = gsap.matchMedia();
       mm.add('(prefers-reduced-motion: no-preference)', () => {
+        // Grows to full width as it scrolls in. Scale only (not an animated clip-path), so the GPU
+        // moves the finished layer instead of redrawing the video band on every frame.
         gsap.fromTo(
           '[data-cta-card]',
-          { clipPath: 'inset(6% 5% 6% 5% round 3rem)' },
-          { clipPath: 'inset(0% 0% 0% 0% round 0rem)', ease: 'none', scrollTrigger: { trigger: root.current, start: 'top bottom', end: 'top 15%', scrub: true } },
+          { scale: 0.9 },
+          { scale: 1, ease: 'none', scrollTrigger: { trigger: root.current, start: 'top bottom', end: 'top 15%', scrub: true } },
         );
         gsap.fromTo('[data-cta-img]', { scale: 1.2 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: root.current, start: 'top bottom', end: 'bottom top', scrub: true } });
 
@@ -104,7 +125,7 @@ export function CtaBand({ content, demoLabel, contactLabel }: { content: Cta; de
 
   return (
     <section ref={root} aria-labelledby="cta-title" className="relative pt-10">
-      <div data-cta-card className="dark relative isolate overflow-hidden bg-ink-deep text-fg" style={{ clipPath: 'inset(0 round 2rem)' }}>
+      <div data-cta-card className="dark relative isolate overflow-hidden rounded-[2rem] bg-ink-deep text-fg">
         <div className="absolute inset-0 -z-10" aria-hidden="true">
           <div data-cta-img className="absolute inset-0">
             <div data-cta-pan className="absolute inset-[-4%]">

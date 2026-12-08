@@ -75,7 +75,7 @@ export function Header({ t }: { t: CommonContent }) {
             'relative mx-auto flex h-16 max-w-[1500px] items-center justify-between gap-4 rounded-full border ps-3 pe-2 text-fg transition-[background-color,border-color,box-shadow] duration-700 ease-out-expo',
             atTop
               ? 'border-transparent bg-transparent'
-              : 'border-line bg-surface/70 shadow-[0_20px_50px_-30px_rgb(26_24_21/0.35)] backdrop-blur-xl',
+              : 'border-line bg-surface/85 shadow-[0_20px_50px_-30px_rgb(26_24_21/0.35)] backdrop-blur-md',
           )}
         >
           <Link href="/" className="group flex shrink-0 items-center gap-3 rounded-full pe-2">

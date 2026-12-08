@@ -117,7 +117,6 @@ export function Challenge({ content }: { content: HomeContent['challenge'] }) {
                     className="relative rounded-md border bg-surface px-5 py-4 shadow-[0_18px_40px_-28px_rgb(26_24_21/0.4)]"
                     style={{
                       transform: `translate(calc(${c.x}px * (1 - var(--t))), calc(${c.y}px * (1 - var(--t)))) rotate(calc(${c.r}deg * (1 - var(--t))))`,
-                      filter: `blur(calc(1.2px * (1 - var(--t))))`,
                       borderColor: 'color-mix(in srgb, var(--color-lime) calc(var(--t) * 70%), var(--line))',
                     }}
                   >
