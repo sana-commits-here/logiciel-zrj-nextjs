@@ -1,4 +1,6 @@
 @import 'tailwindcss';
+/* The static site in static-site/ has its own stylesheet; keep its classes out of this build. */
+@source not '../static-site';
 
 /* Dark mode follows the `dark` class on <html> (set before first paint, see lib/head-script.ts). */
 @custom-variant dark (&:where(.dark, .dark *));
