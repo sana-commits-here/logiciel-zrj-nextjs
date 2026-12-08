@@ -3,7 +3,7 @@ import type { ProjectsContent } from '../types';
 const projects: ProjectsContent = {
   "meta": {
     "title": "Projects | Logiciel ZRJ",
-    "description": "Autoxia, Judixia and Santixia: AI solutions by Logiciel ZRJ Inc for automotive quality (IATF 16949), law, and healthcare and insurance."
+    "description": "Autoxia, Judixia, Santixia and Conduxia: AI solutions by Logiciel ZRJ Inc for automotive quality (IATF 16949), law, healthcare and insurance, and human resources."
   },
   "hero": {
     "imageAlt": "White curved concrete building seen from below",
@@ -14,7 +14,7 @@ const projects: ProjectsContent = {
         "text": "Our projects"
       }
     ],
-    "lead": "Explore our AI solutions. Each one is a separate product, built for its own field: automotive quality, law, and healthcare and insurance.",
+    "lead": "Explore our AI solutions. Each one is a separate product, built for its own field: automotive quality, law, healthcare and insurance, and human resources.",
     "indexLabel": "Projects on this page"
   },
   "railLabel": "Project progress",
@@ -116,6 +116,38 @@ const projects: ProjectsContent = {
       "objective": "Help hospitals, clinics and insurers prepare for healthcare certification, make faster and more consistent decisions on patient files and insurance claims, and reduce manual review work.",
       "features": [],
       "imageAlt": "Doctor consulting a patient in a bright clinic office"
+    },
+    {
+      "id": "conduxia",
+      "category": "Human resources",
+      "name": "CONDUXIA",
+      "subtitle": "AI Resume Screening for HR Teams",
+      "lede": "An AI-assisted HR platform that reads candidates’ resumes and compares them with the description of the job.",
+      "paragraphs": [
+        "Conduxia is an AI-powered solution for human resources teams. You give it the description of the job and the candidates’ resumes, and it analyzes each resume against the requirements of the role."
+      ],
+      "objectiveLabel": "Objective",
+      "objective": "Save HR teams time on screening applications and help them focus on the candidates who best fit the role.",
+      "featuresLabel": "Main features",
+      "features": [
+        {
+          "title": "Resume intake",
+          "text": "Takes in candidates’ resumes."
+        },
+        {
+          "title": "Job description",
+          "text": "Used as the reference for reviewing every application."
+        },
+        {
+          "title": "Candidate matching",
+          "text": "Compares each resume with the requirements of the role."
+        },
+        {
+          "title": "Human review",
+          "text": "The HR team reviews the results and makes every decision."
+        }
+      ],
+      "imageAlt": "Person reading a printed resume at a desk"
     }
   ],
   "cta": {

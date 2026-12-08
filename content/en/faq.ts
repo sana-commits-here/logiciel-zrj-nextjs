@@ -67,7 +67,7 @@ const faq: FaqContent = {
     {
       "question": "Which types of organizations can benefit?",
       "answer": [
-        "Any organization that spends significant time on manual checks, repetitive processes or disconnected systems. Our solutions so far cover automotive quality management (Autoxia), legal work for judges, lawyers and paralegals (Judixia), and healthcare certification, patient files and insurance (Santixia)."
+        "Any organization that spends significant time on manual checks, repetitive processes or disconnected systems. Our solutions so far cover automotive quality management (Autoxia), legal work for judges, lawyers and paralegals (Judixia), healthcare certification, patient files and insurance (Santixia), and recruitment, by screening resumes against job descriptions (Conduxia)."
       ]
     }
   ]

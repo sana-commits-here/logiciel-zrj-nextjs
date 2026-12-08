@@ -27,7 +27,7 @@ const about: AboutContent = {
     "lede": "Logiciel ZRJ Inc is a boutique technology firm combining elegant design and trustworthy automation. Our solutions are made to help businesses flourish.",
     "paragraphs": [
       "We blend intelligence with automation. We help organizations automate flows, integrations and operational tasks using rule-based AI agents, so that the time spent on repetitive, manual work can go back into running the business.",
-      "Our work focuses on the processes that slow organizations down: assessing documents against requirements, coordinating repetitive tasks, and bringing information from separate systems together. Our solutions apply this to three fields: automotive quality management (Autoxia), law (Judixia), and healthcare certification and insurance (Santixia).",
+      "Our work focuses on the processes that slow organizations down: assessing documents against requirements, coordinating repetitive tasks, and bringing information from separate systems together. Our solutions apply this to four fields: automotive quality management (Autoxia), law (Judixia), healthcare certification and insurance (Santixia), and human resources (Conduxia).",
       "We believe automation should feel purposeful and refined. That is why we design compliance solutions for the requirements of each industry, and keep people in control with human review of the findings."
     ],
     "imageAlt": "Laptop, open book and glasses on a desk"

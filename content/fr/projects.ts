@@ -3,7 +3,7 @@ import type { ProjectsContent } from '../types';
 const projects: ProjectsContent = {
   "meta": {
     "title": "Projets | Logiciel ZRJ",
-    "description": "Autoxia, Judixia et Santixia : solutions d’IA de Logiciel ZRJ Inc pour la qualité automobile (IATF 16949), le droit, ainsi que la santé et l’assurance."
+    "description": "Autoxia, Judixia, Santixia et Conduxia : solutions d’IA de Logiciel ZRJ Inc pour la qualité automobile (IATF 16949), le droit, la santé et l’assurance, ainsi que les ressources humaines."
   },
   "hero": {
     "imageAlt": "Bâtiment en béton blanc aux formes courbes, vu d’en bas",
@@ -14,7 +14,7 @@ const projects: ProjectsContent = {
         "text": "Nos projets"
       }
     ],
-    "lead": "Découvrez nos solutions d’IA. Chacune est un produit distinct, conçu pour son propre domaine : la qualité automobile, le droit, ainsi que la santé et l’assurance.",
+    "lead": "Découvrez nos solutions d’IA. Chacune est un produit distinct, conçu pour son propre domaine : la qualité automobile, le droit, la santé et l’assurance, ainsi que les ressources humaines.",
     "indexLabel": "Projets sur cette page"
   },
   "railLabel": "Progression des projets",
@@ -116,6 +116,38 @@ const projects: ProjectsContent = {
       "objective": "Aider les hôpitaux, les cliniques et les assureurs à se préparer à la certification en santé, à prendre des décisions plus rapides et plus cohérentes sur les dossiers patients et les réclamations d’assurance, et à réduire le travail de révision manuelle.",
       "features": [],
       "imageAlt": "Médecin en consultation avec un patient dans un cabinet lumineux"
+    },
+    {
+      "id": "conduxia",
+      "category": "Ressources humaines",
+      "name": "CONDUXIA",
+      "subtitle": "Tri de CV par IA pour les équipes RH",
+      "lede": "Une plateforme RH assistée par l’IA qui lit les CV des candidats et les compare à la description du poste.",
+      "paragraphs": [
+        "Conduxia est une solution d’IA destinée aux équipes de ressources humaines. Vous lui fournissez la description du poste et les CV des candidats, et elle analyse chaque CV au regard des exigences du poste."
+      ],
+      "objectiveLabel": "Objectif",
+      "objective": "Faire gagner du temps aux équipes RH dans le tri des candidatures et les aider à se concentrer sur les candidats les mieux adaptés au poste.",
+      "featuresLabel": "Fonctionnalités principales",
+      "features": [
+        {
+          "title": "Réception des CV",
+          "text": "Reçoit les CV des candidats."
+        },
+        {
+          "title": "Description du poste",
+          "text": "Sert de référence pour l’examen de chaque candidature."
+        },
+        {
+          "title": "Correspondance des candidats",
+          "text": "Compare chaque CV aux exigences du poste."
+        },
+        {
+          "title": "Validation humaine",
+          "text": "L’équipe RH examine les résultats et prend chaque décision."
+        }
+      ],
+      "imageAlt": "Personne lisant un CV imprimé à un bureau"
     }
   ],
   "cta": {

@@ -67,7 +67,7 @@ const faq: FaqContent = {
     {
       "question": "Quali tipi di organizzazioni possono trarne vantaggio?",
       "answer": [
-        "Qualsiasi organizzazione che dedica molto tempo a verifiche manuali, processi ripetitivi o sistemi non collegati tra loro. Le nostre soluzioni finora coprono la gestione della qualità automotive (Autoxia), il lavoro giuridico di giudici, avvocati e paralegali (Judixia) e la certificazione sanitaria, le cartelle dei pazienti e le assicurazioni (Santixia)."
+        "Qualsiasi organizzazione che dedica molto tempo a verifiche manuali, processi ripetitivi o sistemi non collegati tra loro. Le nostre soluzioni finora coprono la gestione della qualità automotive (Autoxia), il lavoro giuridico di giudici, avvocati e paralegali (Judixia), la certificazione sanitaria, le cartelle dei pazienti e le assicurazioni (Santixia) e la selezione del personale, con l’analisi dei CV rispetto alle descrizioni dei ruoli (Conduxia)."
       ]
     }
   ]

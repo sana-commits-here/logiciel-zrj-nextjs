@@ -27,7 +27,7 @@ const about: AboutContent = {
     "lede": "Logiciel ZRJ Inc es una empresa tecnológica especializada que combina un diseño elegante con una automatización fiable. Nuestras soluciones ayudan a las empresas a prosperar.",
     "paragraphs": [
       "Combinamos inteligencia y automatización. Ayudamos a las organizaciones a automatizar flujos, integraciones y tareas operativas mediante agentes de IA basados en reglas, para que el tiempo dedicado al trabajo repetitivo y manual pueda reinvertirse en la gestión del negocio.",
-      "Nuestro trabajo se centra en los procesos que frenan a las organizaciones: la evaluación de documentos frente a requisitos, la coordinación de tareas repetitivas y la consolidación de información procedente de sistemas distintos. Nuestras soluciones aplican este enfoque a tres ámbitos: la gestión de la calidad automotriz (Autoxia), el derecho (Judixia), y la certificación sanitaria y los seguros (Santixia).",
+      "Nuestro trabajo se centra en los procesos que frenan a las organizaciones: la evaluación de documentos frente a requisitos, la coordinación de tareas repetitivas y la consolidación de información procedente de sistemas distintos. Nuestras soluciones aplican este enfoque a cuatro ámbitos: la gestión de la calidad automotriz (Autoxia), el derecho (Judixia), la certificación sanitaria y los seguros (Santixia), y los recursos humanos (Conduxia).",
       "Creemos que la automatización debe tener un propósito y estar bien pensada. Por eso diseñamos soluciones de cumplimiento adaptadas a los requisitos de cada sector, en las que las personas mantienen el control gracias a la revisión humana de los resultados."
     ],
     "imageAlt": "Portátil, libro abierto y gafas sobre un escritorio"

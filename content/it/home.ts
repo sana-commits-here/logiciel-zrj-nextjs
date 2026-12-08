@@ -216,7 +216,7 @@ const home: HomeContent = {
   ],
   "projects": {
     "eyebrow": "Portfolio di progetti",
-    "title": "Tre soluzioni di IA per la qualità, il diritto e la sanità",
+    "title": "Quattro soluzioni di IA per la qualità, il diritto, la sanità e le risorse umane",
     "viewAll": "Vedi tutti i progetti",
     "viewProject": "Vedi il progetto",
     "items": [
@@ -240,6 +240,13 @@ const home: HomeContent = {
         "subtitle": "Sistema basato sull’IA per la certificazione sanitaria e le decisioni sulle cartelle dei pazienti",
         "text": "Supporta la certificazione sanitaria e le decisioni sulle cartelle dei pazienti e sui sinistri assicurativi.",
         "imageAlt": "Medico che visita un paziente in un ambulatorio luminoso"
+      },
+      {
+        "meta": "04 · Risorse umane",
+        "name": "CONDUXIA",
+        "subtitle": "Selezione dei CV con l’IA per i team HR",
+        "text": "Riceve i CV dei candidati e la descrizione del ruolo, poi confronta ogni CV con i requisiti della posizione.",
+        "imageAlt": "Persona che legge un CV stampato a una scrivania"
       }
     ]
   },

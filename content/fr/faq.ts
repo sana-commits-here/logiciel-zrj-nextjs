@@ -67,7 +67,7 @@ const faq: FaqContent = {
     {
       "question": "Quels types d’organisations peuvent en bénéficier?",
       "answer": [
-        "Toute organisation qui consacre beaucoup de temps aux vérifications manuelles, aux processus répétitifs ou à des systèmes déconnectés. Nos solutions couvrent à ce jour la gestion de la qualité automobile (Autoxia), le travail juridique des juges, des avocats et des parajuristes (Judixia), ainsi que la certification en santé, les dossiers patients et l’assurance (Santixia)."
+        "Toute organisation qui consacre beaucoup de temps aux vérifications manuelles, aux processus répétitifs ou à des systèmes déconnectés. Nos solutions couvrent à ce jour la gestion de la qualité automobile (Autoxia), le travail juridique des juges, des avocats et des parajuristes (Judixia), la certification en santé, les dossiers patients et l’assurance (Santixia), ainsi que le recrutement, avec l’analyse des CV au regard des descriptions de poste (Conduxia)."
       ]
     }
   ]

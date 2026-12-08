@@ -3,7 +3,7 @@ import type { ProjectsContent } from '../types';
 const projects: ProjectsContent = {
   "meta": {
     "title": "Proyectos | Logiciel ZRJ",
-    "description": "Autoxia, Judixia y Santixia: soluciones de IA de Logiciel ZRJ Inc para la calidad automotriz (IATF 16949), el ámbito jurídico, y la salud y los seguros."
+    "description": "Autoxia, Judixia, Santixia y Conduxia: soluciones de IA de Logiciel ZRJ Inc para la calidad automotriz (IATF 16949), el ámbito jurídico, la salud y los seguros, y los recursos humanos."
   },
   "hero": {
     "imageAlt": "Edificio curvo de hormigón blanco visto desde abajo",
@@ -14,7 +14,7 @@ const projects: ProjectsContent = {
         "text": "Nuestros proyectos"
       }
     ],
-    "lead": "Descubra nuestras soluciones de IA. Cada una es un producto independiente, diseñado para su propio ámbito: la calidad automotriz, el derecho, y la salud y los seguros.",
+    "lead": "Descubra nuestras soluciones de IA. Cada una es un producto independiente, diseñado para su propio ámbito: la calidad automotriz, el derecho, la salud y los seguros, y los recursos humanos.",
     "indexLabel": "Proyectos en esta página"
   },
   "railLabel": "Progreso de los proyectos",
@@ -116,6 +116,38 @@ const projects: ProjectsContent = {
       "objective": "Ayudar a hospitales, clínicas y aseguradoras a prepararse para la certificación sanitaria, tomar decisiones más rápidas y coherentes sobre los expedientes de pacientes y las reclamaciones de seguros, y reducir el trabajo de revisión manual.",
       "features": [],
       "imageAlt": "Médica atendiendo a un paciente en una consulta luminosa"
+    },
+    {
+      "id": "conduxia",
+      "category": "Recursos humanos",
+      "name": "CONDUXIA",
+      "subtitle": "Selección de currículums con IA para equipos de RR. HH.",
+      "lede": "Una plataforma de RR. HH. asistida por IA que lee los currículums de los candidatos y los compara con la descripción del puesto.",
+      "paragraphs": [
+        "Conduxia es una solución de IA para equipos de recursos humanos. Usted le facilita la descripción del puesto y los currículums de los candidatos, y Conduxia analiza cada currículum según los requisitos del puesto."
+      ],
+      "objectiveLabel": "Objetivo",
+      "objective": "Ahorrar tiempo a los equipos de RR. HH. en la selección de candidaturas y ayudarles a centrarse en los candidatos que mejor encajan con el puesto.",
+      "featuresLabel": "Funcionalidades principales",
+      "features": [
+        {
+          "title": "Recepción de currículums",
+          "text": "Recibe los currículums de los candidatos."
+        },
+        {
+          "title": "Descripción del puesto",
+          "text": "Sirve de referencia para revisar cada candidatura."
+        },
+        {
+          "title": "Comparación de candidatos",
+          "text": "Compara cada currículum con los requisitos del puesto."
+        },
+        {
+          "title": "Revisión humana",
+          "text": "El equipo de RR. HH. revisa los resultados y toma cada decisión."
+        }
+      ],
+      "imageAlt": "Persona leyendo un currículum impreso en un escritorio"
     }
   ],
   "cta": {

@@ -69,6 +69,7 @@ car, as requested.
 | **Autoxia** | `photo-1697461132284-7f1110d1f061` | **Front of a blue Dacia with the Dacia logo** |
 | Judixia | `photo-1620342217727-32395770ea17` | Aisle between wooden library shelves |
 | Santixia | `photo-1758691462878-6edc3d3da1be` | Doctor consulting a patient in a clinic office |
+| Conduxia | `photo-1698047681432-006d2449c631` | Person reading a printed resume at a desk |
 | About hero | `photo-1774853094610-89be6f1a7690` | Modern office with two desks and plants |
 | About story | `photo-1724598340855-5a13537f67ac` | Laptop, open book and glasses on a desk |
 | About office | `photo-1505860422494-8782515c5341` | Daylight through a skylight on white walls |

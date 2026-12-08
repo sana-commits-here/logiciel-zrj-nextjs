@@ -3,7 +3,7 @@ import type { ProjectsContent } from '../types';
 const projects: ProjectsContent = {
   "meta": {
     "title": "Progetti | Logiciel ZRJ",
-    "description": "Autoxia, Judixia e Santixia: soluzioni di IA di Logiciel ZRJ Inc per la qualità automotive (IATF 16949), il diritto, la sanità e le assicurazioni."
+    "description": "Autoxia, Judixia, Santixia e Conduxia: soluzioni di IA di Logiciel ZRJ Inc per la qualità automotive (IATF 16949), il diritto, la sanità, le assicurazioni e le risorse umane."
   },
   "hero": {
     "imageAlt": "Edificio curvo in cemento bianco visto dal basso",
@@ -14,7 +14,7 @@ const projects: ProjectsContent = {
         "text": "I nostri progetti"
       }
     ],
-    "lead": "Scoprite le nostre soluzioni di IA. Ognuna è un prodotto a sé, pensato per il proprio ambito: qualità automotive, diritto, sanità e assicurazioni.",
+    "lead": "Scoprite le nostre soluzioni di IA. Ognuna è un prodotto a sé, pensato per il proprio ambito: qualità automotive, diritto, sanità e assicurazioni, risorse umane.",
     "indexLabel": "Progetti in questa pagina"
   },
   "railLabel": "Avanzamento dei progetti",
@@ -116,6 +116,38 @@ const projects: ProjectsContent = {
       "objective": "Aiutare ospedali, cliniche e compagnie assicurative a prepararsi alla certificazione sanitaria, prendere decisioni più rapide e coerenti sulle cartelle dei pazienti e sui sinistri assicurativi e ridurre il lavoro di revisione manuale.",
       "features": [],
       "imageAlt": "Medico che visita un paziente in un ambulatorio luminoso"
+    },
+    {
+      "id": "conduxia",
+      "category": "Risorse umane",
+      "name": "CONDUXIA",
+      "subtitle": "Selezione dei CV con l’IA per i team HR",
+      "lede": "Una piattaforma HR assistita dall’IA che legge i CV dei candidati e li confronta con la descrizione del ruolo.",
+      "paragraphs": [
+        "Conduxia è una soluzione di IA per i team delle risorse umane. Le fornite la descrizione del ruolo e i CV dei candidati, e Conduxia analizza ogni CV rispetto ai requisiti della posizione."
+      ],
+      "objectiveLabel": "Obiettivo",
+      "objective": "Far risparmiare tempo ai team HR nella selezione delle candidature e aiutarli a concentrarsi sui candidati più adatti al ruolo.",
+      "featuresLabel": "Funzionalità principali",
+      "features": [
+        {
+          "title": "Raccolta dei CV",
+          "text": "Riceve i CV dei candidati."
+        },
+        {
+          "title": "Descrizione del ruolo",
+          "text": "Fa da riferimento per l’esame di ogni candidatura."
+        },
+        {
+          "title": "Abbinamento dei candidati",
+          "text": "Confronta ogni CV con i requisiti della posizione."
+        },
+        {
+          "title": "Revisione umana",
+          "text": "Il team HR esamina i risultati e prende ogni decisione."
+        }
+      ],
+      "imageAlt": "Persona che legge un CV stampato a una scrivania"
     }
   ],
   "cta": {

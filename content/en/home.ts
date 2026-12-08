@@ -216,7 +216,7 @@ const home: HomeContent = {
   ],
   "projects": {
     "eyebrow": "Project portfolio",
-    "title": "Three AI solutions for quality, law and healthcare",
+    "title": "Four AI solutions for quality, law, healthcare and HR",
     "viewAll": "View All Projects",
     "viewProject": "View Project",
     "items": [
@@ -240,6 +240,13 @@ const home: HomeContent = {
         "subtitle": "AI Healthcare Certification and Patient File Decision System",
         "text": "Supports healthcare certification and decisions on patient files and insurance claims.",
         "imageAlt": "Doctor consulting a patient in a bright clinic office"
+      },
+      {
+        "meta": "04 · Human resources",
+        "name": "CONDUXIA",
+        "subtitle": "AI Resume Screening for HR Teams",
+        "text": "Takes candidates’ resumes and the job description, then compares each resume with the requirements of the role.",
+        "imageAlt": "Person reading a printed resume at a desk"
       }
     ]
   },

@@ -55,6 +55,7 @@ export const IMAGES = {
     autoxia: photo('photo-1697461132284-7f1110d1f061'),
     judixia: photo('photo-1620342217727-32395770ea17'),
     santixia: photo('photo-1758691462878-6edc3d3da1be'),
+    conduxia: photo('photo-1698047681432-006d2449c631'),
   },
   about: {
     hero: photo('photo-1774853094610-89be6f1a7690'),
@@ -100,7 +101,7 @@ export const VIDEOS = {
 } as const;
 
 export const SERVICE_IDS = ['compliance-checks', 'workflow-automation', 'custom-integrations'] as const;
-export const PROJECT_IDS = ['autoxia', 'judixia', 'santixia'] as const;
+export const PROJECT_IDS = ['autoxia', 'judixia', 'santixia', 'conduxia'] as const;
 
 export const CLIENTS = [
   { id: 'intelliskills', name: 'IntelliSkills Inc.', badge: { src: '/images/clients/intelliskills-brain.webp', width: 192, height: 192 } },
